@@ -1,0 +1,13423 @@
+{
+"source": "Icons - Platforms Code (Figma Community, DGA)",
+"exported": "2026-12-22",
+"styles": [
+"stroke",
+"solid"
+],
+"groups": {
+"AI": {
+"ar": "الذكاء الاصطناعي"
+},
+"Access": {
+"ar": "تسجيل الدخول والخروج"
+},
+"Achievements": {
+"ar": "الإنجازات"
+},
+"Actions": {
+"ar": "الإضافة والحذف"
+},
+"Alerts": {
+"ar": "التنبيهات والإشعارات"
+},
+"Arrows": {
+"ar": "الأسهم"
+},
+"Brands": {
+"ar": "العلامات التجارية"
+},
+"Business": {
+"ar": "المال والأعمال"
+},
+"Calendar & Time": {
+"ar": "التقويم والوقت"
+},
+"Code": {
+"ar": "البرمجة"
+},
+"Communication": {
+"ar": "المراسلة والتواصل"
+},
+"Community Icons": {
+"ar": "أيقونات من المجتمع"
+},
+"Connectivity": {
+"ar": "الشبكات والاتصال"
+},
+"Cooking": {
+"ar": "الطهي"
+},
+"Cryptocurrency": {
+"ar": "العملات الرقمية"
+},
+"Cursor": {
+"ar": "مؤشر الفأرة"
+},
+"Editing": {
+"ar": "التحرير والتنسيق"
+},
+"Electronics": {
+"ar": "الأجهزة الإلكترونية"
+},
+"Emojis": {
+"ar": "الوجوه التعبيرية"
+},
+"Fashion": {
+"ar": "الملابس والأزياء"
+},
+"Files": {
+"ar": "الملفات"
+},
+"Filter & Sort": {
+"ar": "التصفية والفرز"
+},
+"Find": {
+"ar": "البحث"
+},
+"Fitness": {
+"ar": "اللياقة البدنية"
+},
+"Food & Beverage": {
+"ar": "المأكولات والمشروبات"
+},
+"Furniture": {
+"ar": "الأثاث"
+},
+"Games & Sports": {
+"ar": "الألعاب والرياضة"
+},
+"Gestures": {
+"ar": "إيماءات اللمس"
+},
+"Git": {
+"ar": "Git"
+},
+"Healthcare": {
+"ar": "الصحة"
+},
+"Home": {
+"ar": "المنزل"
+},
+"Law": {
+"ar": "القانون"
+},
+"Layout": {
+"ar": "تخطيط الصفحة"
+},
+"Learning": {
+"ar": "التعليم"
+},
+"Links": {
+"ar": "الروابط والمشاركة"
+},
+"Maps": {
+"ar": "الخرائط والمواقع"
+},
+"Math": {
+"ar": "الرياضيات"
+},
+"Media Capture": {
+"ar": "التصوير"
+},
+"Menu": {
+"ar": "القوائم"
+},
+"Motion": {
+"ar": "التحريك"
+},
+"Notes & Tasks": {
+"ar": "الملاحظات والمهام"
+},
+"Overview": {
+"ar": "لوحات المعلومات"
+},
+"People": {
+"ar": "الأشخاص"
+},
+"Places": {
+"ar": "الأماكن والمعالم"
+},
+"Playback": {
+"ar": "الصوت والتشغيل"
+},
+"Power": {
+"ar": "الطاقة والبيئة"
+},
+"Preferences": {
+"ar": "الإعدادات"
+},
+"Protection": {
+"ar": "الأمان والحماية"
+},
+"Religion": {
+"ar": "إسلاميات"
+},
+"Saudi Culture": {
+"ar": "الثقافة السعودية"
+},
+"Saved": {
+"ar": "المفضلة والوسوم"
+},
+"Shapes": {
+"ar": "الأشكال"
+},
+"Shopping": {
+"ar": "التسوق"
+},
+"Slides": {
+"ar": "العروض التقديمية"
+},
+"Space": {
+"ar": "الفضاء"
+},
+"Structure": {
+"ar": "المخططات الهيكلية"
+},
+"Tech": {
+"ar": "العلوم والتقنية"
+},
+"Transfer": {
+"ar": "الرفع والتنزيل"
+},
+"Travel": {
+"ar": "السفر والتنقل"
+},
+"Verification": {
+"ar": "التحقق والتأكيد"
+},
+"Weather": {
+"ar": "الطقس"
+}
+},
+"icons": {
+"1st-bracket": {
+"group": "Math"
+},
+"1st-bracket-circle": {
+"group": "Math"
+},
+"1st-bracket-square": {
+"group": "Math"
+},
+"2nd-bracket": {
+"group": "Math"
+},
+"2nd-bracket-circle": {
+"group": "Math"
+},
+"2nd-bracket-square": {
+"group": "Math"
+},
+"3-d-view": {
+"group": "Electronics"
+},
+"3d-move": {
+"group": "Editing"
+},
+"3d-rotate": {
+"group": "Editing"
+},
+"3d-scale": {
+"group": "Editing"
+},
+"3rd-bracket": {
+"group": "Math"
+},
+"3rd-bracket-circle": {
+"group": "Math"
+},
+"3rd-bracket-square": {
+"group": "Math"
+},
+"4k": {
+"group": "Media Capture"
+},
+"7z-01": {
+"group": "Files"
+},
+"7z-02": {
+"group": "Files"
+},
+"abacus": {
+"group": "Math"
+},
+"absolute": {
+"group": "Math"
+},
+"acceleration": {
+"group": "Tech"
+},
+"access": {
+"group": "Protection"
+},
+"accident": {
+"group": "Travel"
+},
+"account-setting-01": {
+"group": "Preferences"
+},
+"account-setting-02": {
+"group": "Preferences"
+},
+"account-setting-03": {
+"group": "Preferences"
+},
+"activity-01": {
+"group": "Business"
+},
+"activity-02": {
+"group": "Business"
+},
+"activity-03": {
+"group": "Business"
+},
+"activity-04": {
+"group": "Business"
+},
+"acute": {
+"group": "Math"
+},
+"add-01": {
+"group": "Actions"
+},
+"add-02": {
+"group": "Actions"
+},
+"add-circle": {
+"group": "Actions"
+},
+"add-circle-half-dot": {
+"group": "Actions"
+},
+"add-female": {
+"group": "People"
+},
+"add-male": {
+"group": "People"
+},
+"add-square": {
+"group": "Actions"
+},
+"add-team": {
+"group": "People"
+},
+"add-team-02": {
+"group": "People"
+},
+"add-to-list": {
+"group": "Notes & Tasks"
+},
+"address-book": {
+"group": "Business"
+},
+"adobe-after-effect": {
+"group": "Brands"
+},
+"adobe-illustrator": {
+"group": "Brands"
+},
+"adobe-indesign": {
+"group": "Brands"
+},
+"adobe-photoshop": {
+"group": "Brands"
+},
+"adobe-premier": {
+"group": "Brands"
+},
+"adobe-xd": {
+"group": "Brands"
+},
+"adventure": {
+"group": "Games & Sports"
+},
+"advertisiment": {
+"group": "Business"
+},
+"adzan": {
+"group": "Religion"
+},
+"affiliate": {
+"group": "Shopping"
+},
+"agreement-01": {
+"group": "Law"
+},
+"agreement-02": {
+"group": "Law"
+},
+"agreement-03": {
+"group": "Law"
+},
+"ai-audio": {
+"group": "AI"
+},
+"ai-beautify": {
+"group": "AI"
+},
+"ai-book": {
+"group": "AI"
+},
+"ai-brain-01": {
+"group": "AI"
+},
+"ai-brain-02": {
+"group": "AI"
+},
+"ai-brain-03": {
+"group": "AI"
+},
+"ai-brain-04": {
+"group": "AI"
+},
+"ai-brain-05": {
+"group": "AI"
+},
+"ai-browser": {
+"group": "AI"
+},
+"ai-chat-01": {
+"group": "AI"
+},
+"ai-chat-02": {
+"group": "AI"
+},
+"ai-chemistry-01": {
+"group": "AI"
+},
+"ai-chemistry-02": {
+"group": "AI"
+},
+"ai-chemistry-03": {
+"group": "AI"
+},
+"ai-chip": {
+"group": "AI"
+},
+"ai-cloud": {
+"group": "AI"
+},
+"ai-cloud-01": {
+"group": "AI"
+},
+"ai-cloud-02": {
+"group": "AI"
+},
+"ai-computer": {
+"group": "AI"
+},
+"ai-content-generator-01": {
+"group": "AI"
+},
+"ai-content-generator-02": {
+"group": "AI"
+},
+"ai-dna": {
+"group": "AI"
+},
+"ai-editing": {
+"group": "AI"
+},
+"ai-eraser": {
+"group": "AI"
+},
+"ai-file": {
+"group": "AI"
+},
+"ai-folder-01": {
+"group": "AI"
+},
+"ai-folder-02": {
+"group": "AI"
+},
+"ai-game": {
+"group": "AI"
+},
+"ai-generative": {
+"group": "AI"
+},
+"ai-idea": {
+"group": "AI"
+},
+"ai-image": {
+"group": "AI"
+},
+"ai-innovation-01": {
+"group": "AI"
+},
+"ai-innovation-02": {
+"group": "AI"
+},
+"ai-innovation-03": {
+"group": "AI"
+},
+"ai-laptop": {
+"group": "AI"
+},
+"ai-learning": {
+"group": "AI"
+},
+"ai-lock": {
+"group": "AI"
+},
+"ai-magic": {
+"group": "AI"
+},
+"ai-mail": {
+"group": "AI"
+},
+"ai-mail-01": {
+"group": "AI"
+},
+"ai-mail-02": {
+"group": "AI"
+},
+"ai-mic": {
+"group": "AI"
+},
+"ai-network": {
+"group": "AI"
+},
+"ai-phone-01": {
+"group": "AI"
+},
+"ai-phone-02": {
+"group": "AI"
+},
+"ai-programming": {
+"group": "AI"
+},
+"ai-scan": {
+"group": "AI"
+},
+"ai-scheduling": {
+"group": "AI"
+},
+"ai-search": {
+"group": "AI"
+},
+"ai-search-02": {
+"group": "AI"
+},
+"ai-security-01": {
+"group": "AI"
+},
+"ai-security-02": {
+"group": "AI"
+},
+"ai-security-03": {
+"group": "AI"
+},
+"ai-setting": {
+"group": "AI"
+},
+"ai-sheets": {
+"group": "AI"
+},
+"ai-smartwatch": {
+"group": "AI"
+},
+"ai-user": {
+"group": "AI"
+},
+"ai-video": {
+"group": "AI"
+},
+"ai-view": {
+"group": "AI"
+},
+"ai-vision-recognition": {
+"group": "AI"
+},
+"ai-voice": {
+"group": "AI"
+},
+"ai-voice-generator": {
+"group": "AI"
+},
+"ai-web-browsing": {
+"group": "AI"
+},
+"aids": {
+"group": "Healthcare"
+},
+"airbnb": {
+"group": "Brands"
+},
+"aircraft-game": {
+"group": "Games & Sports"
+},
+"airdrop": {
+"group": "Electronics"
+},
+"airplane-01": {
+"group": "Travel"
+},
+"airplane-02": {
+"group": "Travel"
+},
+"airplane-landing-01": {
+"group": "Travel"
+},
+"airplane-landing-02": {
+"group": "Travel"
+},
+"airplane-mode": {
+"group": "Electronics"
+},
+"airplane-mode-off": {
+"group": "Electronics"
+},
+"airplane-seat": {
+"group": "Travel"
+},
+"airplane-take-off-01": {
+"group": "Travel"
+},
+"airplane-take-off-02": {
+"group": "Travel"
+},
+"airplay-line": {
+"group": "Electronics"
+},
+"airpod-01": {
+"group": "Electronics"
+},
+"airpod-02": {
+"group": "Electronics"
+},
+"airpod-03": {
+"group": "Electronics"
+},
+"airport": {
+"group": "Travel"
+},
+"al-aqsa-mosque": {
+"group": "Religion"
+},
+"al-faisaliyyah": {
+"group": "Saudi Culture",
+"figma": "alFaisaliyyah"
+},
+"al-masmak-palace-01": {
+"group": "Saudi Culture"
+},
+"al-masmak-palace-02": {
+"group": "Community Icons"
+},
+"al-masmak-palace-03": {
+"group": "Community Icons"
+},
+"alarm-clock": {
+"group": "Calendar & Time"
+},
+"album-01": {
+"group": "Media Capture"
+},
+"album-02": {
+"group": "Media Capture"
+},
+"album-not-found-01": {
+"group": "Media Capture"
+},
+"album-not-found-02": {
+"group": "Media Capture"
+},
+"alert-01": {
+"group": "Alerts"
+},
+"alert-02": {
+"group": "Alerts"
+},
+"alert-circle": {
+"group": "Alerts"
+},
+"alert-diamond": {
+"group": "Alerts"
+},
+"alert-square": {
+"group": "Alerts"
+},
+"algorithm": {
+"group": "AI"
+},
+"alien-01": {
+"group": "Space"
+},
+"alien-02": {
+"group": "Space"
+},
+"align-bottom": {
+"group": "Editing"
+},
+"align-box-bottom-center": {
+"group": "Editing"
+},
+"align-box-bottom-left": {
+"group": "Editing"
+},
+"align-box-bottom-right": {
+"group": "Editing"
+},
+"align-box-middle-center": {
+"group": "Editing"
+},
+"align-box-middle-left": {
+"group": "Editing"
+},
+"align-box-middle-right": {
+"group": "Editing"
+},
+"align-box-top-center": {
+"group": "Editing"
+},
+"align-box-top-left": {
+"group": "Editing"
+},
+"align-box-top-right": {
+"group": "Editing"
+},
+"align-horizontal-center": {
+"group": "Editing"
+},
+"align-key-object": {
+"group": "Editing"
+},
+"align-left": {
+"group": "Editing"
+},
+"align-right": {
+"group": "Editing"
+},
+"align-selection": {
+"group": "Editing"
+},
+"align-top": {
+"group": "Editing"
+},
+"align-vertical-center": {
+"group": "Editing"
+},
+"alkharj-water-tower": {
+"group": "Saudi Culture"
+},
+"all-bookmark": {
+"group": "Saved"
+},
+"allah": {
+"group": "Religion"
+},
+"alms": {
+"group": "Religion"
+},
+"alpha": {
+"group": "Math"
+},
+"alpha-circle": {
+"group": "Math"
+},
+"alpha-square": {
+"group": "Math"
+},
+"alphabet-arabic": {
+"group": "Editing"
+},
+"alphabet-bangla": {
+"group": "Editing"
+},
+"alphabet-chinese": {
+"group": "Editing"
+},
+"alphabet-greek": {
+"group": "Editing"
+},
+"alphabet-hebrew": {
+"group": "Editing"
+},
+"alphabet-hindi": {
+"group": "Editing"
+},
+"alphabet-japanese": {
+"group": "Editing"
+},
+"alphabet-korean": {
+"group": "Editing"
+},
+"alphabet-thai": {
+"group": "Editing"
+},
+"alula": {
+"group": "Saudi Culture"
+},
+"alula-heritage": {
+"group": "Saudi Culture"
+},
+"amazon": {
+"group": "Brands"
+},
+"ambulance": {
+"group": "Travel"
+},
+"american-football": {
+"group": "Games & Sports"
+},
+"amie": {
+"group": "Brands"
+},
+"ampoule": {
+"group": "Healthcare"
+},
+"analysis-text-link": {
+"group": "Business"
+},
+"analytics-01": {
+"group": "Business"
+},
+"analytics-02": {
+"group": "Business"
+},
+"analytics-03": {
+"group": "Connectivity"
+},
+"analytics-down": {
+"group": "Business"
+},
+"analytics-up": {
+"group": "Business"
+},
+"anchor": {
+"group": "Travel"
+},
+"anchor-point": {
+"group": "Editing"
+},
+"android": {
+"group": "Brands"
+},
+"angel": {
+"group": "Emojis"
+},
+"angle": {
+"group": "Math"
+},
+"angle-01": {
+"group": "Math"
+},
+"angry": {
+"group": "Emojis"
+},
+"anonymous": {
+"group": "Cryptocurrency"
+},
+"api": {
+"group": "Code"
+},
+"app-store": {
+"group": "Brands"
+},
+"apple": {
+"group": "Brands"
+},
+"apple-01": {
+"group": "Food & Beverage"
+},
+"apple-finder": {
+"group": "Brands"
+},
+"apple-intelligence": {
+"group": "AI"
+},
+"apple-music": {
+"group": "Brands"
+},
+"apple-news": {
+"group": "Brands"
+},
+"apple-pie": {
+"group": "Food & Beverage"
+},
+"apple-reminder": {
+"group": "Brands"
+},
+"apple-stocks": {
+"group": "Brands"
+},
+"apple-vision-pro": {
+"group": "Brands"
+},
+"appointment-01": {
+"group": "Calendar & Time"
+},
+"appointment-02": {
+"group": "Calendar & Time"
+},
+"approximately-equal": {
+"group": "Math"
+},
+"approximately-equal-circle": {
+"group": "Math"
+},
+"approximately-equal-square": {
+"group": "Math"
+},
+"apricot": {
+"group": "Food & Beverage"
+},
+"apron": {
+"group": "Cooking"
+},
+"arabian-horse": {
+"group": "Saudi Culture"
+},
+"aramco-tower": {
+"group": "Saudi Culture",
+"figma": "aramco-tower"
+},
+"arc-browser": {
+"group": "Brands"
+},
+"archer": {
+"group": "Games & Sports"
+},
+"archive": {
+"group": "Business"
+},
+"archive-01": {
+"group": "Files"
+},
+"archive-02": {
+"group": "Files"
+},
+"armored-boot": {
+"group": "Games & Sports"
+},
+"arrange": {
+"group": "Editing"
+},
+"arrange-by-letters-a-z": {
+"group": "Editing"
+},
+"arrange-by-letters-z-a": {
+"group": "Editing"
+},
+"arrange-by-numbers-1-9": {
+"group": "Editing"
+},
+"arrange-by-numbers-9-1": {
+"group": "Editing"
+},
+"arrow-all-direction": {
+"group": "Arrows"
+},
+"arrow-data-transfer-diagonal": {
+"group": "Arrows"
+},
+"arrow-data-transfer-horizontal": {
+"group": "Arrows"
+},
+"arrow-data-transfer-vertical": {
+"group": "Arrows"
+},
+"arrow-diagonal": {
+"group": "Arrows"
+},
+"arrow-down-01": {
+"group": "Arrows"
+},
+"arrow-down-02": {
+"group": "Arrows"
+},
+"arrow-down-03": {
+"group": "Arrows"
+},
+"arrow-down-04": {
+"group": "Arrows"
+},
+"arrow-down-05": {
+"group": "Arrows"
+},
+"arrow-down-double": {
+"group": "Arrows"
+},
+"arrow-down-left-01": {
+"group": "Arrows"
+},
+"arrow-down-left-02": {
+"group": "Arrows"
+},
+"arrow-down-right-01": {
+"group": "Arrows"
+},
+"arrow-down-right-02": {
+"group": "Arrows"
+},
+"arrow-expand": {
+"group": "Arrows"
+},
+"arrow-expand-01": {
+"group": "Arrows"
+},
+"arrow-expand-02": {
+"group": "Arrows"
+},
+"arrow-expand-diagonal-01": {
+"group": "Arrows"
+},
+"arrow-expand-diagonal-02": {
+"group": "Arrows"
+},
+"arrow-horizontal": {
+"group": "Arrows"
+},
+"arrow-left-01": {
+"group": "Arrows"
+},
+"arrow-left-02": {
+"group": "Arrows"
+},
+"arrow-left-03": {
+"group": "Arrows"
+},
+"arrow-left-04": {
+"group": "Arrows"
+},
+"arrow-left-05": {
+"group": "Arrows"
+},
+"arrow-left-double": {
+"group": "Arrows"
+},
+"arrow-left-right": {
+"group": "Arrows"
+},
+"arrow-move-down-left": {
+"group": "Arrows"
+},
+"arrow-move-down-right": {
+"group": "Arrows"
+},
+"arrow-move-left-down": {
+"group": "Arrows"
+},
+"arrow-move-right-down": {
+"group": "Arrows"
+},
+"arrow-move-up-left": {
+"group": "Arrows"
+},
+"arrow-move-up-right": {
+"group": "Arrows"
+},
+"arrow-reload-horizontal": {
+"group": "Arrows"
+},
+"arrow-reload-vertical": {
+"group": "Arrows"
+},
+"arrow-right-01": {
+"group": "Arrows"
+},
+"arrow-right-02": {
+"group": "Arrows"
+},
+"arrow-right-03": {
+"group": "Arrows"
+},
+"arrow-right-04": {
+"group": "Arrows"
+},
+"arrow-right-05": {
+"group": "Arrows"
+},
+"arrow-right-double": {
+"group": "Arrows"
+},
+"arrow-shrink": {
+"group": "Arrows"
+},
+"arrow-shrink-01": {
+"group": "Arrows"
+},
+"arrow-shrink-02": {
+"group": "Arrows"
+},
+"arrow-turn-backward": {
+"group": "Arrows"
+},
+"arrow-turn-down": {
+"group": "Arrows"
+},
+"arrow-turn-forward": {
+"group": "Arrows"
+},
+"arrow-turn-up": {
+"group": "Arrows"
+},
+"arrow-up-01": {
+"group": "Arrows"
+},
+"arrow-up-02": {
+"group": "Arrows"
+},
+"arrow-up-03": {
+"group": "Arrows"
+},
+"arrow-up-04": {
+"group": "Arrows"
+},
+"arrow-up-05": {
+"group": "Arrows"
+},
+"arrow-up-double": {
+"group": "Arrows"
+},
+"arrow-up-down": {
+"group": "Arrows"
+},
+"arrow-up-left-01": {
+"group": "Arrows"
+},
+"arrow-up-left-02": {
+"group": "Arrows"
+},
+"arrow-up-right-01": {
+"group": "Arrows"
+},
+"arrow-up-right-02": {
+"group": "Arrows"
+},
+"arrow-vertical": {
+"group": "Arrows"
+},
+"artboard": {
+"group": "Editing"
+},
+"artboard-tool": {
+"group": "Editing"
+},
+"artificial-intelligence-01": {
+"group": "AI"
+},
+"artificial-intelligence-02": {
+"group": "AI"
+},
+"artificial-intelligence-03": {
+"group": "AI"
+},
+"artificial-intelligence-04": {
+"group": "AI"
+},
+"artificial-intelligence-05": {
+"group": "AI"
+},
+"artificial-intelligence-06": {
+"group": "AI"
+},
+"artificial-intelligence-07": {
+"group": "AI"
+},
+"artificial-intelligence-08": {
+"group": "AI"
+},
+"aspect-ratio": {
+"group": "Editing"
+},
+"assignments": {
+"group": "Learning"
+},
+"asteroid-01": {
+"group": "Space"
+},
+"asteroid-02": {
+"group": "Space"
+},
+"astronaut-01": {
+"group": "Space"
+},
+"astronaut-02": {
+"group": "Space"
+},
+"at": {
+"group": "Business"
+},
+"at-turaif-district-01": {
+"group": "Community Icons"
+},
+"at-turaif-district-02": {
+"group": "Community Icons"
+},
+"atm-01": {
+"group": "Business"
+},
+"atm-02": {
+"group": "Business"
+},
+"atom-01": {
+"group": "Tech"
+},
+"atom-02": {
+"group": "Tech"
+},
+"atomic-power": {
+"group": "Power"
+},
+"attachment": {
+"group": "Business"
+},
+"attachment-01": {
+"group": "Editing"
+},
+"attachment-02": {
+"group": "Editing"
+},
+"attachment-circle": {
+"group": "Editing"
+},
+"attachment-square": {
+"group": "Editing"
+},
+"auction": {
+"group": "Law"
+},
+"audio-book-01": {
+"group": "Learning"
+},
+"audio-book-02": {
+"group": "Learning"
+},
+"audio-book-03": {
+"group": "Learning"
+},
+"audio-book-04": {
+"group": "Learning"
+},
+"audio-wave-01": {
+"group": "Playback"
+},
+"audio-wave-02": {
+"group": "Playback"
+},
+"audit-01": {
+"group": "Law"
+},
+"audit-02": {
+"group": "Law"
+},
+"augmented-reality-ar": {
+"group": "Electronics"
+},
+"authorized": {
+"group": "Protection"
+},
+"auto-conversations": {
+"group": "Business"
+},
+"automotive-battery-01": {
+"group": "Power"
+},
+"automotive-battery-02": {
+"group": "Power"
+},
+"avalanche": {
+"group": "Weather"
+},
+"avocado": {
+"group": "Food & Beverage"
+},
+"award-01": {
+"group": "Achievements"
+},
+"award-02": {
+"group": "Achievements"
+},
+"award-03": {
+"group": "Achievements"
+},
+"award-04": {
+"group": "Achievements"
+},
+"award-05": {
+"group": "Achievements"
+},
+"baby-01": {
+"group": "Fashion"
+},
+"baby-02": {
+"group": "Fashion"
+},
+"baby-bed-01": {
+"group": "Furniture"
+},
+"baby-bed-02": {
+"group": "Furniture"
+},
+"baby-bottle": {
+"group": "Fashion"
+},
+"baby-boy-dress": {
+"group": "Fashion"
+},
+"baby-girl-dress": {
+"group": "Fashion"
+},
+"back-muscle-body": {
+"group": "Fitness"
+},
+"background": {
+"group": "Editing"
+},
+"backpack-01": {
+"group": "Learning"
+},
+"backpack-02": {
+"group": "Learning"
+},
+"backpack-03": {
+"group": "Learning"
+},
+"backward-01": {
+"group": "Playback"
+},
+"backward-02": {
+"group": "Playback"
+},
+"bacteria": {
+"group": "Tech"
+},
+"badminton": {
+"group": "Games & Sports"
+},
+"badminton-shuttle": {
+"group": "Games & Sports"
+},
+"balance-scale": {
+"group": "Business"
+},
+"balloons": {
+"group": "Business"
+},
+"banana": {
+"group": "Food & Beverage"
+},
+"bandage": {
+"group": "Healthcare"
+},
+"bank": {
+"group": "Business"
+},
+"bar-chart": {
+"group": "Business"
+},
+"bar-chart-horizontal": {
+"group": "Business"
+},
+"bar-code-01": {
+"group": "Shopping"
+},
+"bar-code-02": {
+"group": "Shopping"
+},
+"barns": {
+"group": "Places"
+},
+"baseball": {
+"group": "Games & Sports"
+},
+"baseball-bat": {
+"group": "Games & Sports"
+},
+"baseball-helmet": {
+"group": "Games & Sports"
+},
+"bash": {
+"group": "Code"
+},
+"basketball-01": {
+"group": "Games & Sports"
+},
+"basketball-02": {
+"group": "Games & Sports"
+},
+"basketball-hoop": {
+"group": "Games & Sports"
+},
+"bathtub-01": {
+"group": "Furniture"
+},
+"bathtub-02": {
+"group": "Furniture"
+},
+"batteries-energy": {
+"group": "Power"
+},
+"battery-charging-01": {
+"group": "Electronics"
+},
+"battery-charging-02": {
+"group": "Electronics"
+},
+"battery-eco-charging": {
+"group": "Electronics"
+},
+"battery-empty": {
+"group": "Electronics"
+},
+"battery-full": {
+"group": "Electronics"
+},
+"battery-low": {
+"group": "Electronics"
+},
+"battery-medium-01": {
+"group": "Electronics"
+},
+"battery-medium-02": {
+"group": "Electronics"
+},
+"bbq-grill": {
+"group": "Food & Beverage"
+},
+"beach": {
+"group": "Places"
+},
+"beach-02": {
+"group": "Power"
+},
+"beater": {
+"group": "Cooking"
+},
+"bebo": {
+"group": "Brands"
+},
+"bed": {
+"group": "Furniture"
+},
+"bed-bunk": {
+"group": "Furniture"
+},
+"bed-double": {
+"group": "Furniture"
+},
+"bed-single-01": {
+"group": "Furniture"
+},
+"bed-single-02": {
+"group": "Furniture"
+},
+"behance-01": {
+"group": "Brands"
+},
+"behance-02": {
+"group": "Brands"
+},
+"belt": {
+"group": "Fashion"
+},
+"bend-tool": {
+"group": "Editing"
+},
+"berlin": {
+"group": "Places"
+},
+"berlin-tower": {
+"group": "Places"
+},
+"beta": {
+"group": "Math"
+},
+"bicycle": {
+"group": "Games & Sports"
+},
+"bicycle-01": {
+"group": "Travel"
+},
+"billiard-01": {
+"group": "Games & Sports"
+},
+"billiard-02": {
+"group": "Games & Sports"
+},
+"binary-code": {
+"group": "Code"
+},
+"bing": {
+"group": "Brands"
+},
+"binoculars": {
+"group": "Learning"
+},
+"bio-energy": {
+"group": "Power"
+},
+"biomass-energy": {
+"group": "Power"
+},
+"biometric-access": {
+"group": "Protection"
+},
+"biometric-device": {
+"group": "Protection"
+},
+"birthday-cake": {
+"group": "Food & Beverage"
+},
+"biscuit": {
+"group": "Food & Beverage"
+},
+"bisht": {
+"group": "Saudi Culture"
+},
+"bitcoin": {
+"group": "Business"
+},
+"bitcoin-01": {
+"group": "Cryptocurrency"
+},
+"bitcoin-02": {
+"group": "Cryptocurrency"
+},
+"bitcoin-03": {
+"group": "Cryptocurrency"
+},
+"bitcoin-04": {
+"group": "Cryptocurrency"
+},
+"bitcoin-bag": {
+"group": "Cryptocurrency"
+},
+"bitcoin-circle": {
+"group": "Business"
+},
+"bitcoin-cloud": {
+"group": "Cryptocurrency"
+},
+"bitcoin-cpu": {
+"group": "Cryptocurrency"
+},
+"bitcoin-credit-card": {
+"group": "Cryptocurrency"
+},
+"bitcoin-database": {
+"group": "Cryptocurrency"
+},
+"bitcoin-down-01": {
+"group": "Cryptocurrency"
+},
+"bitcoin-down-02": {
+"group": "Cryptocurrency"
+},
+"bitcoin-ellipse": {
+"group": "Cryptocurrency"
+},
+"bitcoin-eye": {
+"group": "Cryptocurrency"
+},
+"bitcoin-filter": {
+"group": "Cryptocurrency"
+},
+"bitcoin-flashdisk": {
+"group": "Cryptocurrency"
+},
+"bitcoin-graph": {
+"group": "Cryptocurrency"
+},
+"bitcoin-invoice": {
+"group": "Cryptocurrency"
+},
+"bitcoin-key": {
+"group": "Cryptocurrency"
+},
+"bitcoin-location": {
+"group": "Cryptocurrency"
+},
+"bitcoin-lock": {
+"group": "Cryptocurrency"
+},
+"bitcoin-mail": {
+"group": "Cryptocurrency"
+},
+"bitcoin-mind": {
+"group": "Cryptocurrency"
+},
+"bitcoin-money-01": {
+"group": "Cryptocurrency"
+},
+"bitcoin-money-02": {
+"group": "Cryptocurrency"
+},
+"bitcoin-pie-chart": {
+"group": "Cryptocurrency"
+},
+"bitcoin-presentation": {
+"group": "Cryptocurrency"
+},
+"bitcoin-receipt": {
+"group": "Cryptocurrency"
+},
+"bitcoin-receive": {
+"group": "Business"
+},
+"bitcoin-rectangle": {
+"group": "Cryptocurrency"
+},
+"bitcoin-safe": {
+"group": "Cryptocurrency"
+},
+"bitcoin-search": {
+"group": "Cryptocurrency"
+},
+"bitcoin-send": {
+"group": "Business"
+},
+"bitcoin-setting": {
+"group": "Cryptocurrency"
+},
+"bitcoin-shield": {
+"group": "Cryptocurrency"
+},
+"bitcoin-shopping": {
+"group": "Cryptocurrency"
+},
+"bitcoin-smartphone-01": {
+"group": "Cryptocurrency"
+},
+"bitcoin-smartphone-02": {
+"group": "Cryptocurrency"
+},
+"bitcoin-square": {
+"group": "Business"
+},
+"bitcoin-store": {
+"group": "Cryptocurrency"
+},
+"bitcoin-tag": {
+"group": "Cryptocurrency"
+},
+"bitcoin-target": {
+"group": "Cryptocurrency"
+},
+"bitcoin-transaction": {
+"group": "Cryptocurrency"
+},
+"bitcoin-up-01": {
+"group": "Cryptocurrency"
+},
+"bitcoin-up-02": {
+"group": "Cryptocurrency"
+},
+"bitcoin-wallet": {
+"group": "Cryptocurrency"
+},
+"bitcoin-withdraw": {
+"group": "Cryptocurrency"
+},
+"black-hole": {
+"group": "Space"
+},
+"black-hole-01": {
+"group": "Tech"
+},
+"blend": {
+"group": "Editing"
+},
+"blender": {
+"group": "Cooking"
+},
+"block-game": {
+"group": "Games & Sports"
+},
+"blockchain-01": {
+"group": "Cryptocurrency"
+},
+"blockchain-02": {
+"group": "Cryptocurrency"
+},
+"blockchain-03": {
+"group": "Cryptocurrency"
+},
+"blockchain-04": {
+"group": "Cryptocurrency"
+},
+"blockchain-05": {
+"group": "Cryptocurrency"
+},
+"blockchain-06": {
+"group": "Cryptocurrency"
+},
+"blockchain-07": {
+"group": "Cryptocurrency"
+},
+"blocked": {
+"group": "Protection"
+},
+"blogger": {
+"group": "Brands"
+},
+"blood": {
+"group": "Healthcare"
+},
+"blood-bag": {
+"group": "Healthcare"
+},
+"blood-bottle": {
+"group": "Healthcare"
+},
+"blood-pressure": {
+"group": "Healthcare"
+},
+"blood-type": {
+"group": "Healthcare"
+},
+"bluesky": {
+"group": "Brands"
+},
+"bluetooth": {
+"group": "Electronics"
+},
+"bluetooth-circle": {
+"group": "Electronics"
+},
+"bluetooth-not-connected": {
+"group": "Electronics"
+},
+"bluetooth-search": {
+"group": "Electronics"
+},
+"bluetooth-square": {
+"group": "Electronics"
+},
+"blur": {
+"group": "Editing"
+},
+"blush-brush-01": {
+"group": "Fashion"
+},
+"blush-brush-02": {
+"group": "Fashion"
+},
+"board-math": {
+"group": "Learning"
+},
+"boat": {
+"group": "Travel"
+},
+"body-armor": {
+"group": "Games & Sports"
+},
+"body-part-leg": {
+"group": "Fitness"
+},
+"body-part-muscle": {
+"group": "Fitness"
+},
+"body-part-six-pack": {
+"group": "Fitness"
+},
+"body-soap": {
+"group": "Fashion"
+},
+"body-weight": {
+"group": "Fitness"
+},
+"bomb": {
+"group": "Games & Sports"
+},
+"bone-01": {
+"group": "Healthcare"
+},
+"bone-02": {
+"group": "Healthcare"
+},
+"book-01": {
+"group": "Learning"
+},
+"book-02": {
+"group": "Learning"
+},
+"book-03": {
+"group": "Learning"
+},
+"book-04": {
+"group": "Learning"
+},
+"book-bookmark-01": {
+"group": "Learning"
+},
+"book-bookmark-02": {
+"group": "Learning"
+},
+"book-download": {
+"group": "Learning"
+},
+"book-edit": {
+"group": "Learning"
+},
+"book-open-01": {
+"group": "Learning"
+},
+"book-open-02": {
+"group": "Learning"
+},
+"book-upload": {
+"group": "Learning"
+},
+"bookmark-01": {
+"group": "Saved"
+},
+"bookmark-02": {
+"group": "Saved"
+},
+"bookmark-03": {
+"group": "Saved"
+},
+"bookmark-add-01": {
+"group": "Saved"
+},
+"bookmark-add-02": {
+"group": "Saved"
+},
+"bookmark-block-01": {
+"group": "Saved"
+},
+"bookmark-block-02": {
+"group": "Saved"
+},
+"bookmark-check-01": {
+"group": "Saved"
+},
+"bookmark-check-02": {
+"group": "Saved"
+},
+"bookmark-minus-01": {
+"group": "Saved"
+},
+"bookmark-minus-02": {
+"group": "Saved"
+},
+"bookmark-off-01": {
+"group": "Saved"
+},
+"bookmark-off-02": {
+"group": "Saved"
+},
+"bookmark-remove-01": {
+"group": "Saved"
+},
+"bookmark-remove-02": {
+"group": "Saved"
+},
+"books-01": {
+"group": "Learning"
+},
+"books-02": {
+"group": "Learning"
+},
+"bookshelf-01": {
+"group": "Furniture"
+},
+"bookshelf-02": {
+"group": "Furniture"
+},
+"bookshelf-03": {
+"group": "Furniture"
+},
+"bootstrap": {
+"group": "Brands"
+},
+"border-all-01": {
+"group": "Layout"
+},
+"border-all-02": {
+"group": "Layout"
+},
+"border-bottom-01": {
+"group": "Layout"
+},
+"border-bottom-02": {
+"group": "Layout"
+},
+"border-full": {
+"group": "Editing"
+},
+"border-horizontal": {
+"group": "Layout"
+},
+"border-inner": {
+"group": "Layout"
+},
+"border-left-01": {
+"group": "Layout"
+},
+"border-left-02": {
+"group": "Layout"
+},
+"border-none-01": {
+"group": "Layout"
+},
+"border-none-02": {
+"group": "Layout"
+},
+"border-right-01": {
+"group": "Layout"
+},
+"border-right-02": {
+"group": "Layout"
+},
+"border-top-01": {
+"group": "Layout"
+},
+"border-top-02": {
+"group": "Layout"
+},
+"border-vertical": {
+"group": "Layout"
+},
+"borobudur": {
+"group": "Places"
+},
+"bot": {
+"group": "Tech"
+},
+"bounce-left": {
+"group": "Motion"
+},
+"bounce-right": {
+"group": "Motion"
+},
+"bounding-box": {
+"group": "Tech"
+},
+"bow-tie": {
+"group": "Fashion"
+},
+"bowling": {
+"group": "Games & Sports"
+},
+"bowling-ball": {
+"group": "Games & Sports"
+},
+"bowling-pins": {
+"group": "Games & Sports"
+},
+"boxing-bag": {
+"group": "Fitness"
+},
+"boxing-glove": {
+"group": "Games & Sports"
+},
+"boxing-glove-01": {
+"group": "Fitness"
+},
+"brain": {
+"group": "Learning"
+},
+"brain-01": {
+"group": "Healthcare"
+},
+"brain-02": {
+"group": "Healthcare"
+},
+"brain-03": {
+"group": "Business"
+},
+"brandfetch": {
+"group": "Brands"
+},
+"bread-01": {
+"group": "Food & Beverage"
+},
+"bread-02": {
+"group": "Food & Beverage"
+},
+"bread-03": {
+"group": "Food & Beverage"
+},
+"bread-04": {
+"group": "Food & Beverage"
+},
+"breast-pump": {
+"group": "Fashion"
+},
+"bridge": {
+"group": "Places"
+},
+"briefcase-01": {
+"group": "Business"
+},
+"briefcase-02": {
+"group": "Business"
+},
+"briefcase-03": {
+"group": "Business"
+},
+"briefcase-04": {
+"group": "Business"
+},
+"briefcase-05": {
+"group": "Business"
+},
+"briefcase-06": {
+"group": "Business"
+},
+"briefcase-07": {
+"group": "Business"
+},
+"briefcase-08": {
+"group": "Business"
+},
+"briefcase-09": {
+"group": "Business"
+},
+"briefcase-dollar": {
+"group": "Business"
+},
+"broccoli": {
+"group": "Food & Beverage"
+},
+"brochure": {
+"group": "Business"
+},
+"broken-bone": {
+"group": "Healthcare"
+},
+"browser": {
+"group": "Learning"
+},
+"brush": {
+"group": "Editing"
+},
+"bubble-chat": {
+"group": "Communication"
+},
+"bubble-chat-add": {
+"group": "Communication"
+},
+"bubble-chat-blocked": {
+"group": "Communication"
+},
+"bubble-chat-cancel": {
+"group": "Communication"
+},
+"bubble-chat-delay": {
+"group": "Communication"
+},
+"bubble-chat-done": {
+"group": "Communication"
+},
+"bubble-chat-download-01": {
+"group": "Communication"
+},
+"bubble-chat-download-02": {
+"group": "Communication"
+},
+"bubble-chat-edit": {
+"group": "Communication"
+},
+"bubble-chat-favourite": {
+"group": "Communication"
+},
+"bubble-chat-income": {
+"group": "Communication"
+},
+"bubble-chat-lock": {
+"group": "Communication"
+},
+"bubble-chat-notification": {
+"group": "Communication"
+},
+"bubble-chat-outcome": {
+"group": "Communication"
+},
+"bubble-chat-preview": {
+"group": "Communication"
+},
+"bubble-chat-question": {
+"group": "Communication"
+},
+"bubble-chat-search": {
+"group": "Communication"
+},
+"bubble-chat-secure": {
+"group": "Communication"
+},
+"bubble-chat-translate": {
+"group": "Communication"
+},
+"bubble-chat-unlock": {
+"group": "Communication"
+},
+"bubble-chat-upload": {
+"group": "Communication"
+},
+"bubble-chat-user": {
+"group": "Communication"
+},
+"bubble-tea-01": {
+"group": "Food & Beverage"
+},
+"bubble-tea-02": {
+"group": "Food & Beverage"
+},
+"bug-01": {
+"group": "Code"
+},
+"bug-02": {
+"group": "Code"
+},
+"building-01": {
+"group": "Places"
+},
+"building-02": {
+"group": "Places"
+},
+"building-03": {
+"group": "Places"
+},
+"building-04": {
+"group": "Places"
+},
+"building-05": {
+"group": "Places"
+},
+"building-06": {
+"group": "Places"
+},
+"bulb": {
+"group": "Electronics"
+},
+"bulb-charging": {
+"group": "Electronics"
+},
+"bulletproof-vest": {
+"group": "Games & Sports"
+},
+"burning-cd": {
+"group": "Playback"
+},
+"bus-01": {
+"group": "Travel"
+},
+"bus-02": {
+"group": "Travel"
+},
+"bus-03": {
+"group": "Travel"
+},
+"c-plus-plus": {
+"group": "Code",
+"figma": "c++"
+},
+"c-programming": {
+"group": "Code"
+},
+"cabinet-01": {
+"group": "Furniture"
+},
+"cabinet-02": {
+"group": "Furniture"
+},
+"cabinet-03": {
+"group": "Furniture"
+},
+"cabinet-04": {
+"group": "Furniture"
+},
+"cable-car": {
+"group": "Travel"
+},
+"cactus": {
+"group": "Furniture"
+},
+"caduceus": {
+"group": "Healthcare"
+},
+"cafe": {
+"group": "Business"
+},
+"calculate": {
+"group": "Business"
+},
+"calculator": {
+"group": "Math"
+},
+"calculator-01": {
+"group": "Business"
+},
+"calendar-01": {
+"group": "Calendar & Time"
+},
+"calendar-02": {
+"group": "Calendar & Time"
+},
+"calendar-03": {
+"group": "Calendar & Time"
+},
+"calendar-04": {
+"group": "Calendar & Time"
+},
+"calendar-add-01": {
+"group": "Calendar & Time"
+},
+"calendar-add-02": {
+"group": "Calendar & Time"
+},
+"calendar-block-01": {
+"group": "Calendar & Time"
+},
+"calendar-block-02": {
+"group": "Calendar & Time"
+},
+"calendar-check-in-01": {
+"group": "Calendar & Time"
+},
+"calendar-check-in-02": {
+"group": "Calendar & Time"
+},
+"calendar-check-out-01": {
+"group": "Calendar & Time"
+},
+"calendar-check-out-02": {
+"group": "Calendar & Time"
+},
+"calendar-download-01": {
+"group": "Calendar & Time"
+},
+"calendar-download-02": {
+"group": "Calendar & Time"
+},
+"calendar-favorite-01": {
+"group": "Calendar & Time"
+},
+"calendar-favorite-02": {
+"group": "Calendar & Time"
+},
+"calendar-lock-01": {
+"group": "Calendar & Time"
+},
+"calendar-lock-02": {
+"group": "Calendar & Time"
+},
+"calendar-love-01": {
+"group": "Calendar & Time"
+},
+"calendar-love-02": {
+"group": "Calendar & Time"
+},
+"calendar-minus-01": {
+"group": "Calendar & Time"
+},
+"calendar-minus-02": {
+"group": "Calendar & Time"
+},
+"calendar-remove-01": {
+"group": "Calendar & Time"
+},
+"calendar-remove-02": {
+"group": "Calendar & Time"
+},
+"calendar-setting-01": {
+"group": "Calendar & Time"
+},
+"calendar-setting-02": {
+"group": "Calendar & Time"
+},
+"calendar-upload-01": {
+"group": "Calendar & Time"
+},
+"calendar-upload-02": {
+"group": "Calendar & Time"
+},
+"call": {
+"group": "Communication"
+},
+"call-02": {
+"group": "Communication"
+},
+"call-add": {
+"group": "Communication"
+},
+"call-add-02": {
+"group": "Communication"
+},
+"call-blocked": {
+"group": "Communication"
+},
+"call-blocked-02": {
+"group": "Communication"
+},
+"call-disabled": {
+"group": "Communication"
+},
+"call-disabled-02": {
+"group": "Communication"
+},
+"call-done": {
+"group": "Communication"
+},
+"call-end-01": {
+"group": "Communication"
+},
+"call-end-02": {
+"group": "Communication"
+},
+"call-end-03": {
+"group": "Communication"
+},
+"call-end-04": {
+"group": "Communication"
+},
+"call-incoming-01": {
+"group": "Communication"
+},
+"call-incoming-02": {
+"group": "Communication"
+},
+"call-incoming-03": {
+"group": "Communication"
+},
+"call-incoming-04": {
+"group": "Communication"
+},
+"call-internal": {
+"group": "Communication"
+},
+"call-internal-02": {
+"group": "Communication"
+},
+"call-locked": {
+"group": "Communication"
+},
+"call-locked-02": {
+"group": "Communication"
+},
+"call-minus": {
+"group": "Communication"
+},
+"call-minus-02": {
+"group": "Communication"
+},
+"call-missed-01": {
+"group": "Communication"
+},
+"call-missed-02": {
+"group": "Communication"
+},
+"call-missed-03": {
+"group": "Communication"
+},
+"call-missed-04": {
+"group": "Communication"
+},
+"call-outgoing-01": {
+"group": "Communication"
+},
+"call-outgoing-02": {
+"group": "Communication"
+},
+"call-outgoing-03": {
+"group": "Communication"
+},
+"call-outgoing-04": {
+"group": "Communication"
+},
+"call-paused": {
+"group": "Communication"
+},
+"call-paused-02": {
+"group": "Communication"
+},
+"call-received": {
+"group": "Communication"
+},
+"call-received-02": {
+"group": "Communication"
+},
+"call-ringing-01": {
+"group": "Communication"
+},
+"call-ringing-02": {
+"group": "Communication"
+},
+"call-ringing-03": {
+"group": "Communication"
+},
+"call-ringing-04": {
+"group": "Communication"
+},
+"call-unlocked": {
+"group": "Communication"
+},
+"call-unlocked-02": {
+"group": "Communication"
+},
+"calling": {
+"group": "Communication"
+},
+"calling-02": {
+"group": "Communication"
+},
+"camel": {
+"group": "Saudi Culture"
+},
+"camel-left": {
+"group": "Religion",
+"figma": "camel"
+},
+"camera-01": {
+"group": "Media Capture"
+},
+"camera-02": {
+"group": "Media Capture"
+},
+"camera-add-01": {
+"group": "Media Capture"
+},
+"camera-add-02": {
+"group": "Media Capture"
+},
+"camera-automatically-01": {
+"group": "Media Capture"
+},
+"camera-automatically-02": {
+"group": "Media Capture"
+},
+"camera-lens": {
+"group": "Media Capture"
+},
+"camera-microphone-01": {
+"group": "Media Capture"
+},
+"camera-microphone-02": {
+"group": "Media Capture"
+},
+"camera-night-mode-01": {
+"group": "Media Capture"
+},
+"camera-night-mode-02": {
+"group": "Media Capture"
+},
+"camera-off-01": {
+"group": "Media Capture"
+},
+"camera-off-02": {
+"group": "Media Capture"
+},
+"camera-rotated-01": {
+"group": "Media Capture"
+},
+"camera-rotated-02": {
+"group": "Media Capture"
+},
+"camera-smile-01": {
+"group": "Media Capture"
+},
+"camera-smile-02": {
+"group": "Media Capture"
+},
+"camera-tripod": {
+"group": "Media Capture"
+},
+"camera-video": {
+"group": "Media Capture"
+},
+"camper": {
+"group": "Travel"
+},
+"campfire": {
+"group": "Power"
+},
+"cancel-01": {
+"group": "Actions"
+},
+"cancel-02": {
+"group": "Actions"
+},
+"cancel-circle": {
+"group": "Actions"
+},
+"cancel-circle-half-dot": {
+"group": "Actions"
+},
+"cancel-square": {
+"group": "Actions"
+},
+"candelier-01": {
+"group": "Furniture"
+},
+"candelier-02": {
+"group": "Furniture"
+},
+"canvas": {
+"group": "Learning"
+},
+"cap": {
+"group": "Fashion"
+},
+"cap-projecting": {
+"group": "Editing"
+},
+"cap-round": {
+"group": "Editing"
+},
+"cap-straight": {
+"group": "Editing"
+},
+"capcut": {
+"group": "Brands"
+},
+"capcut-rectangle": {
+"group": "Brands"
+},
+"car-01": {
+"group": "Travel"
+},
+"car-02": {
+"group": "Travel"
+},
+"car-03": {
+"group": "Travel"
+},
+"car-04": {
+"group": "Travel"
+},
+"car-05": {
+"group": "Travel"
+},
+"car-alert": {
+"group": "Travel"
+},
+"car-parking-01": {
+"group": "Travel"
+},
+"car-parking-02": {
+"group": "Travel"
+},
+"car-signal": {
+"group": "Travel"
+},
+"car-time": {
+"group": "Travel"
+},
+"caravan": {
+"group": "Travel"
+},
+"card-exchange-01": {
+"group": "Business"
+},
+"card-exchange-02": {
+"group": "Business"
+},
+"cardigan": {
+"group": "Fashion"
+},
+"cardiogram-01": {
+"group": "Healthcare"
+},
+"cardiogram-02": {
+"group": "Healthcare"
+},
+"cards-01": {
+"group": "Games & Sports"
+},
+"cards-02": {
+"group": "Games & Sports"
+},
+"cargo-ship": {
+"group": "Shopping"
+},
+"carousel-horizontal": {
+"group": "Editing"
+},
+"carousel-horizontal-02": {
+"group": "Playback"
+},
+"carousel-vertical": {
+"group": "Editing"
+},
+"carrot": {
+"group": "Food & Beverage"
+},
+"cash-01": {
+"group": "Business"
+},
+"cash-02": {
+"group": "Business"
+},
+"cashback": {
+"group": "Business"
+},
+"cashier": {
+"group": "Business"
+},
+"cashier-02": {
+"group": "Business"
+},
+"castle": {
+"group": "Games & Sports"
+},
+"castle-01": {
+"group": "Places"
+},
+"castle-02": {
+"group": "Places"
+},
+"catalogue": {
+"group": "Files"
+},
+"cayan-tower": {
+"group": "Places"
+},
+"cctv-camera": {
+"group": "Protection"
+},
+"cd": {
+"group": "Electronics"
+},
+"cells": {
+"group": "Tech"
+},
+"cellular-network": {
+"group": "Connectivity"
+},
+"cellular-network-offline": {
+"group": "Connectivity"
+},
+"celsius": {
+"group": "Weather"
+},
+"center-focus": {
+"group": "Media Capture"
+},
+"central-shaheed-minar": {
+"group": "Places"
+},
+"centralized": {
+"group": "Cryptocurrency"
+},
+"certificate-01": {
+"group": "Achievements"
+},
+"certificate-02": {
+"group": "Learning"
+},
+"chair-01": {
+"group": "Furniture"
+},
+"chair-02": {
+"group": "Furniture"
+},
+"chair-03": {
+"group": "Furniture"
+},
+"chair-04": {
+"group": "Furniture"
+},
+"chair-05": {
+"group": "Furniture"
+},
+"chair-barber": {
+"group": "Furniture"
+},
+"champion": {
+"group": "Achievements"
+},
+"change-screen-mode": {
+"group": "Editing"
+},
+"character-phonetic": {
+"group": "Editing"
+},
+"charity": {
+"group": "Religion"
+},
+"chart": {
+"group": "Business"
+},
+"chart-01": {
+"group": "Business"
+},
+"chart-02": {
+"group": "Business"
+},
+"chart-03": {
+"group": "Business"
+},
+"chart-average": {
+"group": "Business"
+},
+"chart-bar-line": {
+"group": "Business"
+},
+"chart-breakout-circle": {
+"group": "Business"
+},
+"chart-breakout-square": {
+"group": "Business"
+},
+"chart-bubble-01": {
+"group": "Business"
+},
+"chart-bubble-02": {
+"group": "Business"
+},
+"chart-column": {
+"group": "Business"
+},
+"chart-decrease": {
+"group": "Business"
+},
+"chart-down": {
+"group": "Business"
+},
+"chart-evaluation": {
+"group": "Business"
+},
+"chart-high-low": {
+"group": "Business"
+},
+"chart-histogram": {
+"group": "Business"
+},
+"chart-increase": {
+"group": "Business"
+},
+"chart-line-data-01": {
+"group": "Business"
+},
+"chart-line-data-02": {
+"group": "Business"
+},
+"chart-line-data-03": {
+"group": "Business"
+},
+"chart-maximum": {
+"group": "Business"
+},
+"chart-medium": {
+"group": "Business"
+},
+"chart-minimum": {
+"group": "Business"
+},
+"chart-radar": {
+"group": "Business"
+},
+"chart-relationship": {
+"group": "Business"
+},
+"chart-ring": {
+"group": "Business"
+},
+"chart-rose": {
+"group": "Business"
+},
+"chart-scatter": {
+"group": "Business"
+},
+"chart-up": {
+"group": "Business"
+},
+"chat-bot": {
+"group": "AI"
+},
+"chat-gpt": {
+"group": "Brands"
+},
+"chatting-01": {
+"group": "Communication"
+},
+"check-list": {
+"group": "Editing"
+},
+"check-unread-01": {
+"group": "Verification"
+},
+"check-unread-02": {
+"group": "Verification"
+},
+"check-unread-03": {
+"group": "Verification"
+},
+"check-unread-04": {
+"group": "Verification"
+},
+"checkmark-badge-01": {
+"group": "Verification"
+},
+"checkmark-badge-02": {
+"group": "Verification"
+},
+"checkmark-badge-03": {
+"group": "Verification"
+},
+"checkmark-badge-04": {
+"group": "Verification"
+},
+"checkmark-circle-01": {
+"group": "Verification"
+},
+"checkmark-circle-02": {
+"group": "Verification"
+},
+"checkmark-circle-03": {
+"group": "Verification"
+},
+"checkmark-circle-04": {
+"group": "Verification"
+},
+"checkmark-square-01": {
+"group": "Verification"
+},
+"checkmark-square-02": {
+"group": "Verification"
+},
+"checkmark-square-03": {
+"group": "Verification"
+},
+"checkmark-square-04": {
+"group": "Verification"
+},
+"cheese": {
+"group": "Food & Beverage"
+},
+"cheese-cake-01": {
+"group": "Food & Beverage"
+},
+"cheese-cake-02": {
+"group": "Food & Beverage"
+},
+"chef": {
+"group": "Cooking"
+},
+"chef-hat": {
+"group": "Cooking"
+},
+"chemistry-01": {
+"group": "Learning"
+},
+"chemistry-02": {
+"group": "Learning"
+},
+"chemistry-03": {
+"group": "Learning"
+},
+"cherry": {
+"group": "Food & Beverage"
+},
+"chess-01": {
+"group": "Games & Sports"
+},
+"chess-02": {
+"group": "Games & Sports"
+},
+"chess-pawn": {
+"group": "Games & Sports"
+},
+"chicken-thighs": {
+"group": "Food & Beverage"
+},
+"child": {
+"group": "Fashion"
+},
+"chimney": {
+"group": "Power"
+},
+"china-temple": {
+"group": "Places"
+},
+"chip": {
+"group": "AI"
+},
+"chip-02": {
+"group": "Games & Sports"
+},
+"chocolate": {
+"group": "Food & Beverage"
+},
+"chopsticks": {
+"group": "Food & Beverage"
+},
+"chrome": {
+"group": "Brands"
+},
+"chrysler": {
+"group": "Places"
+},
+"cinnamon-roll": {
+"group": "Food & Beverage"
+},
+"circle": {
+"group": "Shapes"
+},
+"circle-arrow-data-transfer-diagonal": {
+"group": "Arrows"
+},
+"circle-arrow-data-transfer-horizontal": {
+"group": "Arrows"
+},
+"circle-arrow-data-transfer-vertical": {
+"group": "Arrows"
+},
+"circle-arrow-diagonal-01": {
+"group": "Arrows"
+},
+"circle-arrow-diagonal-02": {
+"group": "Arrows"
+},
+"circle-arrow-down-01": {
+"group": "Arrows"
+},
+"circle-arrow-down-02": {
+"group": "Arrows"
+},
+"circle-arrow-down-03": {
+"group": "Arrows"
+},
+"circle-arrow-down-double": {
+"group": "Arrows"
+},
+"circle-arrow-down-left": {
+"group": "Arrows"
+},
+"circle-arrow-down-right": {
+"group": "Arrows"
+},
+"circle-arrow-expand-01": {
+"group": "Arrows"
+},
+"circle-arrow-expand-02": {
+"group": "Arrows"
+},
+"circle-arrow-horizontal": {
+"group": "Arrows"
+},
+"circle-arrow-left-01": {
+"group": "Arrows"
+},
+"circle-arrow-left-02": {
+"group": "Arrows"
+},
+"circle-arrow-left-03": {
+"group": "Arrows"
+},
+"circle-arrow-left-double": {
+"group": "Arrows"
+},
+"circle-arrow-left-right": {
+"group": "Arrows"
+},
+"circle-arrow-move-down-left": {
+"group": "Arrows"
+},
+"circle-arrow-move-down-right": {
+"group": "Arrows"
+},
+"circle-arrow-move-left-down": {
+"group": "Arrows"
+},
+"circle-arrow-move-right-down": {
+"group": "Arrows"
+},
+"circle-arrow-move-up-left": {
+"group": "Arrows"
+},
+"circle-arrow-move-up-right": {
+"group": "Arrows"
+},
+"circle-arrow-reload-01": {
+"group": "Arrows"
+},
+"circle-arrow-reload-02": {
+"group": "Arrows"
+},
+"circle-arrow-right-01": {
+"group": "Arrows"
+},
+"circle-arrow-right-02": {
+"group": "Arrows"
+},
+"circle-arrow-right-03": {
+"group": "Arrows"
+},
+"circle-arrow-right-double": {
+"group": "Arrows"
+},
+"circle-arrow-shrink-01": {
+"group": "Arrows"
+},
+"circle-arrow-shrink-02": {
+"group": "Arrows"
+},
+"circle-arrow-up-01": {
+"group": "Arrows"
+},
+"circle-arrow-up-02": {
+"group": "Arrows"
+},
+"circle-arrow-up-03": {
+"group": "Arrows"
+},
+"circle-arrow-up-double": {
+"group": "Arrows"
+},
+"circle-arrow-up-down": {
+"group": "Arrows"
+},
+"circle-arrow-up-left": {
+"group": "Arrows"
+},
+"circle-arrow-up-right": {
+"group": "Arrows"
+},
+"circle-arrow-vertical": {
+"group": "Arrows"
+},
+"circle-lock-01": {
+"group": "Protection"
+},
+"circle-lock-02": {
+"group": "Protection"
+},
+"circle-lock-add-01": {
+"group": "Protection"
+},
+"circle-lock-add-02": {
+"group": "Protection"
+},
+"circle-lock-check-01": {
+"group": "Protection"
+},
+"circle-lock-check-02": {
+"group": "Protection"
+},
+"circle-lock-minus-01": {
+"group": "Protection"
+},
+"circle-lock-minus-02": {
+"group": "Protection"
+},
+"circle-lock-remove-01": {
+"group": "Protection"
+},
+"circle-lock-remove-02": {
+"group": "Protection"
+},
+"circle-password": {
+"group": "Protection"
+},
+"circle-unlock-01": {
+"group": "Protection"
+},
+"circle-unlock-02": {
+"group": "Protection"
+},
+"city-01": {
+"group": "Places"
+},
+"city-02": {
+"group": "Places"
+},
+"city-03": {
+"group": "Places"
+},
+"clapping-01": {
+"group": "Gestures"
+},
+"clapping-02": {
+"group": "Gestures"
+},
+"clean": {
+"group": "Editing"
+},
+"cleaning-bucket": {
+"group": "Furniture"
+},
+"clinic": {
+"group": "Healthcare"
+},
+"clip": {
+"group": "Learning"
+},
+"cliparts": {
+"group": "Learning"
+},
+"clipboard": {
+"group": "Learning"
+},
+"clock-01": {
+"group": "Calendar & Time"
+},
+"clock-02": {
+"group": "Calendar & Time"
+},
+"clock-03": {
+"group": "Calendar & Time"
+},
+"clock-04": {
+"group": "Calendar & Time"
+},
+"clock-05": {
+"group": "Calendar & Time"
+},
+"clock-tower": {
+"group": "Saudi Culture"
+},
+"closed-caption": {
+"group": "Media Capture"
+},
+"closed-caption-alt": {
+"group": "Media Capture"
+},
+"clothes": {
+"group": "Religion"
+},
+"cloud": {
+"group": "Weather"
+},
+"cloud-angled-rain": {
+"group": "Weather"
+},
+"cloud-angled-rain-zap": {
+"group": "Weather"
+},
+"cloud-angled-zap": {
+"group": "Weather"
+},
+"cloud-big-rain": {
+"group": "Weather"
+},
+"cloud-download": {
+"group": "Transfer"
+},
+"cloud-fast-wind": {
+"group": "Weather"
+},
+"cloud-hailstone": {
+"group": "Weather"
+},
+"cloud-little-rain": {
+"group": "Weather"
+},
+"cloud-little-snow": {
+"group": "Weather"
+},
+"cloud-loading": {
+"group": "Verification"
+},
+"cloud-mid-rain": {
+"group": "Weather"
+},
+"cloud-mid-snow": {
+"group": "Weather"
+},
+"cloud-saving-done-01": {
+"group": "Verification"
+},
+"cloud-saving-done-02": {
+"group": "Verification"
+},
+"cloud-server": {
+"group": "AI"
+},
+"cloud-slow-wind": {
+"group": "Weather"
+},
+"cloud-snow": {
+"group": "Weather"
+},
+"cloud-upload": {
+"group": "Transfer"
+},
+"clubs-01": {
+"group": "Games & Sports"
+},
+"clubs-02": {
+"group": "Games & Sports"
+},
+"co-present": {
+"group": "Slides"
+},
+"code": {
+"group": "Code"
+},
+"code-circle": {
+"group": "Code"
+},
+"code-folder": {
+"group": "Code"
+},
+"code-square": {
+"group": "Code"
+},
+"codesandbox": {
+"group": "Brands"
+},
+"coffee-01": {
+"group": "Food & Beverage"
+},
+"coffee-02": {
+"group": "Food & Beverage"
+},
+"coffee-beans": {
+"group": "Food & Beverage"
+},
+"coinbase": {
+"group": "Brands"
+},
+"coins-01": {
+"group": "Business"
+},
+"coins-02": {
+"group": "Business"
+},
+"coins-bitcoin": {
+"group": "Business"
+},
+"coins-dollar": {
+"group": "Business"
+},
+"coins-euro": {
+"group": "Business"
+},
+"coins-pound": {
+"group": "Business"
+},
+"coins-swap": {
+"group": "Business"
+},
+"coins-yen": {
+"group": "Business"
+},
+"collections-bookmark": {
+"group": "Saved"
+},
+"color-picker": {
+"group": "Editing"
+},
+"colors": {
+"group": "Editing"
+},
+"colosseum": {
+"group": "Places"
+},
+"column-delete": {
+"group": "Editing"
+},
+"column-insert": {
+"group": "Editing"
+},
+"comet-01": {
+"group": "Space"
+},
+"comet-02": {
+"group": "Space"
+},
+"coming-soon-01": {
+"group": "Calendar & Time"
+},
+"coming-soon-02": {
+"group": "Calendar & Time"
+},
+"command": {
+"group": "Editing"
+},
+"command-line": {
+"group": "Code"
+},
+"comment-01": {
+"group": "Communication"
+},
+"comment-02": {
+"group": "Communication"
+},
+"comment-add-01": {
+"group": "Communication"
+},
+"comment-add-02": {
+"group": "Communication"
+},
+"comment-block-01": {
+"group": "Communication"
+},
+"comment-block-02": {
+"group": "Communication"
+},
+"comment-remove-01": {
+"group": "Communication"
+},
+"comment-remove-02": {
+"group": "Communication"
+},
+"compass": {
+"group": "Maps"
+},
+"compass-01": {
+"group": "Math"
+},
+"complaint": {
+"group": "Business"
+},
+"computer": {
+"group": "Electronics"
+},
+"computer-add": {
+"group": "Electronics"
+},
+"computer-check": {
+"group": "Electronics"
+},
+"computer-cloud": {
+"group": "Electronics"
+},
+"computer-desk-01": {
+"group": "Furniture"
+},
+"computer-desk-02": {
+"group": "Furniture"
+},
+"computer-desk-03": {
+"group": "Furniture"
+},
+"computer-dollar": {
+"group": "Business"
+},
+"computer-phone-sync": {
+"group": "Electronics"
+},
+"computer-programming-01": {
+"group": "Code"
+},
+"computer-programming-02": {
+"group": "Code"
+},
+"computer-protection": {
+"group": "Protection"
+},
+"computer-remove": {
+"group": "Electronics"
+},
+"computer-settings": {
+"group": "Electronics"
+},
+"computer-video": {
+"group": "Electronics"
+},
+"computer-video-call": {
+"group": "Learning"
+},
+"cone-01": {
+"group": "Math"
+},
+"cone-02": {
+"group": "Math"
+},
+"conference": {
+"group": "Business"
+},
+"configuration-01": {
+"group": "Preferences"
+},
+"configuration-02": {
+"group": "Preferences"
+},
+"confused": {
+"group": "Emojis"
+},
+"congruent-to": {
+"group": "Math"
+},
+"congruent-to-circle": {
+"group": "Math"
+},
+"congruent-to-square": {
+"group": "Math"
+},
+"connect": {
+"group": "Protection"
+},
+"console": {
+"group": "Code"
+},
+"constellation": {
+"group": "Space"
+},
+"contact": {
+"group": "Business"
+},
+"contact-01": {
+"group": "Communication"
+},
+"contact-02": {
+"group": "Communication"
+},
+"contact-book": {
+"group": "Business"
+},
+"container-truck": {
+"group": "Travel"
+},
+"container-truck-01": {
+"group": "Shopping"
+},
+"container-truck-02": {
+"group": "Shopping"
+},
+"content-writing": {
+"group": "Business"
+},
+"contracts": {
+"group": "Protection"
+},
+"conversation": {
+"group": "Learning"
+},
+"cook-book": {
+"group": "Cooking"
+},
+"cookie": {
+"group": "Food & Beverage"
+},
+"coordinate-01": {
+"group": "Math"
+},
+"coordinate-02": {
+"group": "Math"
+},
+"copilot": {
+"group": "Brands"
+},
+"copy-01": {
+"group": "Editing"
+},
+"copy-02": {
+"group": "Editing"
+},
+"copy-link": {
+"group": "Files"
+},
+"copyright": {
+"group": "Law"
+},
+"corn": {
+"group": "Food & Beverage"
+},
+"corporate": {
+"group": "Business"
+},
+"cos": {
+"group": "Math"
+},
+"cosine-01": {
+"group": "Math"
+},
+"cosine-02": {
+"group": "Math"
+},
+"cottage": {
+"group": "Places"
+},
+"cotton-candy": {
+"group": "Food & Beverage"
+},
+"coupon-01": {
+"group": "Shopping"
+},
+"coupon-02": {
+"group": "Shopping"
+},
+"coupon-03": {
+"group": "Shopping"
+},
+"coupon-percent": {
+"group": "Shopping"
+},
+"course": {
+"group": "Files"
+},
+"court-house": {
+"group": "Law"
+},
+"court-law": {
+"group": "Law"
+},
+"covariate": {
+"group": "Business"
+},
+"covid-info": {
+"group": "Healthcare"
+},
+"cowboy-hat": {
+"group": "Fashion"
+},
+"cpu": {
+"group": "Electronics"
+},
+"cpu-charge": {
+"group": "Electronics"
+},
+"cpu-settings": {
+"group": "Electronics"
+},
+"crab": {
+"group": "Food & Beverage"
+},
+"crane": {
+"group": "Travel"
+},
+"crazy": {
+"group": "Emojis"
+},
+"creative-market": {
+"group": "Brands"
+},
+"credit-card": {
+"group": "Business"
+},
+"credit-card-accept": {
+"group": "Business"
+},
+"credit-card-add": {
+"group": "Business"
+},
+"credit-card-change": {
+"group": "Business"
+},
+"credit-card-defrost": {
+"group": "Business"
+},
+"credit-card-freeze": {
+"group": "Business"
+},
+"credit-card-not-accept": {
+"group": "Business"
+},
+"credit-card-not-found": {
+"group": "Business"
+},
+"credit-card-pos": {
+"group": "Business"
+},
+"credit-card-validation": {
+"group": "Verification"
+},
+"cricket-bat": {
+"group": "Games & Sports"
+},
+"cricket-helmet": {
+"group": "Games & Sports"
+},
+"croissant": {
+"group": "Food & Beverage"
+},
+"crop": {
+"group": "Editing"
+},
+"crowdfunding": {
+"group": "Business"
+},
+"crown": {
+"group": "Achievements"
+},
+"crying": {
+"group": "Emojis"
+},
+"csv-01": {
+"group": "Files"
+},
+"csv-02": {
+"group": "Files"
+},
+"cube": {
+"group": "Math"
+},
+"cupcake-01": {
+"group": "Food & Beverage"
+},
+"cupcake-02": {
+"group": "Food & Beverage"
+},
+"cupcake-03": {
+"group": "Food & Beverage"
+},
+"curling": {
+"group": "Games & Sports"
+},
+"cursor-01": {
+"group": "Cursor"
+},
+"cursor-02": {
+"group": "Cursor"
+},
+"cursor-add-selection-01": {
+"group": "Cursor"
+},
+"cursor-add-selection-02": {
+"group": "Cursor"
+},
+"cursor-circle-selection-01": {
+"group": "Cursor"
+},
+"cursor-circle-selection-02": {
+"group": "Cursor"
+},
+"cursor-disabled-01": {
+"group": "Cursor"
+},
+"cursor-disabled-02": {
+"group": "Cursor"
+},
+"cursor-edit-01": {
+"group": "Cursor"
+},
+"cursor-edit-02": {
+"group": "Cursor"
+},
+"cursor-hold-01": {
+"group": "Cursor"
+},
+"cursor-hold-02": {
+"group": "Cursor"
+},
+"cursor-in-window": {
+"group": "Cursor"
+},
+"cursor-info-01": {
+"group": "Cursor"
+},
+"cursor-info-02": {
+"group": "Cursor"
+},
+"cursor-loading-01": {
+"group": "Cursor"
+},
+"cursor-loading-02": {
+"group": "Cursor"
+},
+"cursor-magic-selection-01": {
+"group": "Cursor"
+},
+"cursor-magic-selection-02": {
+"group": "Cursor"
+},
+"cursor-move-01": {
+"group": "Cursor"
+},
+"cursor-move-02": {
+"group": "Cursor"
+},
+"cursor-pointer-01": {
+"group": "Cursor"
+},
+"cursor-pointer-02": {
+"group": "Cursor"
+},
+"cursor-progress-01": {
+"group": "Cursor"
+},
+"cursor-progress-02": {
+"group": "Cursor"
+},
+"cursor-progress-03": {
+"group": "Cursor"
+},
+"cursor-progress-04": {
+"group": "Cursor"
+},
+"cursor-rectangle-selection-01": {
+"group": "Cursor"
+},
+"cursor-rectangle-selection-02": {
+"group": "Cursor"
+},
+"cursor-remove-selection-01": {
+"group": "Cursor"
+},
+"cursor-remove-selection-02": {
+"group": "Cursor"
+},
+"cursor-text": {
+"group": "Cursor"
+},
+"curtains": {
+"group": "Furniture"
+},
+"curvy-left-direction": {
+"group": "Arrows"
+},
+"curvy-left-right-direction": {
+"group": "Arrows"
+},
+"curvy-right-direction": {
+"group": "Arrows"
+},
+"curvy-up-down-direction": {
+"group": "Arrows"
+},
+"custom-field": {
+"group": "Business"
+},
+"customer-service": {
+"group": "Communication"
+},
+"customer-service-01": {
+"group": "Business"
+},
+"customer-service-02": {
+"group": "Business"
+},
+"customer-support": {
+"group": "Shopping"
+},
+"customize": {
+"group": "Preferences"
+},
+"cylinder-01": {
+"group": "Math"
+},
+"cylinder-02": {
+"group": "Math"
+},
+"cylinder-03": {
+"group": "Math"
+},
+"cylinder-04": {
+"group": "Math"
+},
+"dallah-01": {
+"group": "Saudi Culture"
+},
+"dallah-02": {
+"group": "Community Icons"
+},
+"dallah-03": {
+"group": "Community Icons"
+},
+"dallah-cup-01": {
+"group": "Community Icons"
+},
+"dallah-cup-02": {
+"group": "Community Icons"
+},
+"danger": {
+"group": "Code"
+},
+"dark-mode": {
+"group": "Editing"
+},
+"dart": {
+"group": "Games & Sports"
+},
+"dashboard-browsing": {
+"group": "Overview"
+},
+"dashboard-circle": {
+"group": "Overview"
+},
+"dashboard-circle-add": {
+"group": "Overview"
+},
+"dashboard-circle-edit": {
+"group": "Overview"
+},
+"dashboard-circle-remove": {
+"group": "Overview"
+},
+"dashboard-circle-settings": {
+"group": "Overview"
+},
+"dashboard-speed-01": {
+"group": "Overview"
+},
+"dashboard-speed-02": {
+"group": "Overview"
+},
+"dashboard-square-01": {
+"group": "Overview"
+},
+"dashboard-square-02": {
+"group": "Overview"
+},
+"dashboard-square-03": {
+"group": "Overview"
+},
+"dashboard-square-add": {
+"group": "Overview"
+},
+"dashboard-square-edit": {
+"group": "Overview"
+},
+"dashboard-square-remove": {
+"group": "Overview"
+},
+"dashboard-square-setting": {
+"group": "Overview"
+},
+"dashed-line-01": {
+"group": "Editing"
+},
+"dashed-line-02": {
+"group": "Editing"
+},
+"dashed-line-circle": {
+"group": "Editing"
+},
+"data-recovery": {
+"group": "Electronics"
+},
+"database": {
+"group": "Code"
+},
+"database-01": {
+"group": "Electronics"
+},
+"database-02": {
+"group": "Electronics"
+},
+"database-add": {
+"group": "Electronics"
+},
+"database-export": {
+"group": "Code"
+},
+"database-import": {
+"group": "Code"
+},
+"database-locked": {
+"group": "Code"
+},
+"database-restore": {
+"group": "Code"
+},
+"database-setting": {
+"group": "Code"
+},
+"database-sync": {
+"group": "Electronics"
+},
+"database-sync-01": {
+"group": "Code"
+},
+"date-time": {
+"group": "Calendar & Time"
+},
+"dates": {
+"group": "Religion"
+},
+"dates-plate": {
+"group": "Saudi Culture"
+},
+"datev": {
+"group": "Brands"
+},
+"dead": {
+"group": "Emojis"
+},
+"delete-01": {
+"group": "Actions"
+},
+"delete-02": {
+"group": "Actions"
+},
+"delete-03": {
+"group": "Actions"
+},
+"delete-04": {
+"group": "Actions"
+},
+"delete-column": {
+"group": "Layout"
+},
+"delete-put-back": {
+"group": "Actions"
+},
+"delete-row": {
+"group": "Layout"
+},
+"delete-throw": {
+"group": "Actions"
+},
+"delivered-sent": {
+"group": "Shopping"
+},
+"delivery-box-01": {
+"group": "Shopping"
+},
+"delivery-box-02": {
+"group": "Shopping"
+},
+"delivery-delay-01": {
+"group": "Shopping"
+},
+"delivery-delay-02": {
+"group": "Shopping"
+},
+"delivery-return-01": {
+"group": "Shopping"
+},
+"delivery-return-02": {
+"group": "Shopping"
+},
+"delivery-secure-01": {
+"group": "Shopping"
+},
+"delivery-secure-02": {
+"group": "Shopping"
+},
+"delivery-sent-01": {
+"group": "Shopping"
+},
+"delivery-sent-02": {
+"group": "Shopping"
+},
+"delivery-tracking-01": {
+"group": "Shopping"
+},
+"delivery-tracking-02": {
+"group": "Shopping"
+},
+"delivery-truck-01": {
+"group": "Shopping"
+},
+"delivery-truck-02": {
+"group": "Shopping"
+},
+"delivery-view-01": {
+"group": "Shopping"
+},
+"delivery-view-02": {
+"group": "Shopping"
+},
+"dental-braces": {
+"group": "Healthcare"
+},
+"dental-broken-tooth": {
+"group": "Healthcare"
+},
+"dental-care": {
+"group": "Healthcare"
+},
+"dental-tooth": {
+"group": "Healthcare"
+},
+"departement": {
+"group": "Business"
+},
+"desert": {
+"group": "Weather"
+},
+"desk": {
+"group": "Learning"
+},
+"desk-01": {
+"group": "Furniture"
+},
+"desk-02": {
+"group": "Furniture"
+},
+"developer": {
+"group": "Code"
+},
+"deviantart": {
+"group": "Brands"
+},
+"device-access": {
+"group": "Protection"
+},
+"diagonal-scroll-point-01": {
+"group": "Arrows"
+},
+"diagonal-scroll-point-02": {
+"group": "Arrows"
+},
+"dialpad-circle-01": {
+"group": "Communication"
+},
+"dialpad-circle-02": {
+"group": "Communication"
+},
+"dialpad-square-01": {
+"group": "Communication"
+},
+"dialpad-square-02": {
+"group": "Communication"
+},
+"diameter": {
+"group": "Math"
+},
+"diamond": {
+"group": "Shapes"
+},
+"diamond-01": {
+"group": "Games & Sports"
+},
+"diamond-02": {
+"group": "Business"
+},
+"dice": {
+"group": "Games & Sports"
+},
+"dice-faces-01": {
+"group": "Games & Sports"
+},
+"dice-faces-02": {
+"group": "Games & Sports"
+},
+"dice-faces-03": {
+"group": "Games & Sports"
+},
+"dice-faces-04": {
+"group": "Games & Sports"
+},
+"dice-faces-05": {
+"group": "Games & Sports"
+},
+"dice-faces-06": {
+"group": "Games & Sports"
+},
+"digestion": {
+"group": "Healthcare"
+},
+"digg": {
+"group": "Brands"
+},
+"digital-clock": {
+"group": "Calendar & Time"
+},
+"dim-sum-01": {
+"group": "Food & Beverage"
+},
+"dim-sum-02": {
+"group": "Food & Beverage"
+},
+"dining-table": {
+"group": "Furniture"
+},
+"diploma": {
+"group": "Learning"
+},
+"direction-left-01": {
+"group": "Maps"
+},
+"direction-left-02": {
+"group": "Maps"
+},
+"direction-right-01": {
+"group": "Maps"
+},
+"direction-right-02": {
+"group": "Maps"
+},
+"directions-01": {
+"group": "Maps"
+},
+"directions-02": {
+"group": "Maps"
+},
+"disability-01": {
+"group": "Healthcare"
+},
+"disability-02": {
+"group": "Healthcare"
+},
+"discord": {
+"group": "Brands"
+},
+"discount": {
+"group": "Shopping"
+},
+"discount-01": {
+"group": "Business"
+},
+"discount-tag-01": {
+"group": "Shopping"
+},
+"discount-tag-02": {
+"group": "Shopping"
+},
+"discover-circle": {
+"group": "Overview"
+},
+"discover-square": {
+"group": "Overview"
+},
+"dish-01": {
+"group": "Cooking"
+},
+"dish-02": {
+"group": "Cooking"
+},
+"dish-washer": {
+"group": "Cooking"
+},
+"displeased": {
+"group": "Emojis"
+},
+"distribute-horizontal-center": {
+"group": "Editing"
+},
+"distribute-horizontal-left": {
+"group": "Editing"
+},
+"distribute-horizontal-right": {
+"group": "Editing"
+},
+"distribute-vertical-bottom": {
+"group": "Editing"
+},
+"distribute-vertical-center": {
+"group": "Editing"
+},
+"distribute-vertical-top": {
+"group": "Editing"
+},
+"distribution": {
+"group": "Shopping"
+},
+"divide-sign": {
+"group": "Math"
+},
+"divide-sign-circle": {
+"group": "Math"
+},
+"divide-sign-square": {
+"group": "Math"
+},
+"dna": {
+"group": "Learning"
+},
+"dna-01": {
+"group": "Healthcare"
+},
+"do-not-touch-01": {
+"group": "Gestures"
+},
+"do-not-touch-02": {
+"group": "Gestures"
+},
+"doc-01": {
+"group": "Files"
+},
+"doc-02": {
+"group": "Files"
+},
+"doctor-01": {
+"group": "Healthcare"
+},
+"doctor-02": {
+"group": "Healthcare"
+},
+"doctor-03": {
+"group": "Healthcare"
+},
+"document-attachment": {
+"group": "Files"
+},
+"document-code": {
+"group": "Code"
+},
+"document-validation": {
+"group": "Verification"
+},
+"dollar-01": {
+"group": "Business"
+},
+"dollar-02": {
+"group": "Business"
+},
+"dollar-circle": {
+"group": "Business"
+},
+"dollar-receive-01": {
+"group": "Business"
+},
+"dollar-receive-02": {
+"group": "Business"
+},
+"dollar-send-01": {
+"group": "Business"
+},
+"dollar-send-02": {
+"group": "Business"
+},
+"dollar-square": {
+"group": "Business"
+},
+"dome": {
+"group": "Places"
+},
+"domino": {
+"group": "Games & Sports"
+},
+"door": {
+"group": "Furniture"
+},
+"door-01": {
+"group": "Home"
+},
+"door-02": {
+"group": "Home"
+},
+"door-lock": {
+"group": "Protection"
+},
+"doughnut": {
+"group": "Food & Beverage"
+},
+"download-01": {
+"group": "Transfer"
+},
+"download-02": {
+"group": "Transfer"
+},
+"download-03": {
+"group": "Transfer"
+},
+"download-04": {
+"group": "Transfer"
+},
+"download-05": {
+"group": "Transfer"
+},
+"download-circle-01": {
+"group": "Transfer"
+},
+"download-circle-02": {
+"group": "Transfer"
+},
+"download-square-01": {
+"group": "Transfer"
+},
+"download-square-02": {
+"group": "Transfer"
+},
+"drag-01": {
+"group": "Gestures"
+},
+"drag-02": {
+"group": "Gestures"
+},
+"drag-03": {
+"group": "Gestures"
+},
+"drag-04": {
+"group": "Gestures"
+},
+"drag-drop": {
+"group": "Editing"
+},
+"drag-drop-horizontal": {
+"group": "Editing"
+},
+"drag-drop-vertical": {
+"group": "Editing"
+},
+"drag-left-01": {
+"group": "Gestures"
+},
+"drag-left-02": {
+"group": "Gestures"
+},
+"drag-left-03": {
+"group": "Gestures"
+},
+"drag-left-04": {
+"group": "Gestures"
+},
+"drag-right-01": {
+"group": "Gestures"
+},
+"drag-right-02": {
+"group": "Gestures"
+},
+"drag-right-03": {
+"group": "Gestures"
+},
+"drag-right-04": {
+"group": "Gestures"
+},
+"drawing-compass": {
+"group": "Learning"
+},
+"drawing-mode": {
+"group": "Editing"
+},
+"dress-01": {
+"group": "Fashion"
+},
+"dress-02": {
+"group": "Fashion"
+},
+"dress-03": {
+"group": "Fashion"
+},
+"dress-04": {
+"group": "Fashion"
+},
+"dress-05": {
+"group": "Fashion"
+},
+"dress-06": {
+"group": "Fashion"
+},
+"dress-07": {
+"group": "Fashion"
+},
+"dressing-table-01": {
+"group": "Furniture"
+},
+"dressing-table-02": {
+"group": "Furniture"
+},
+"dressing-table-03": {
+"group": "Furniture"
+},
+"dribbble": {
+"group": "Brands"
+},
+"drink": {
+"group": "Food & Beverage"
+},
+"drone": {
+"group": "Travel"
+},
+"drooling": {
+"group": "Emojis"
+},
+"dropbox": {
+"group": "Brands"
+},
+"droplet": {
+"group": "Editing"
+},
+"dropper": {
+"group": "Healthcare"
+},
+"drum": {
+"group": "Saudi Culture"
+},
+"ds3-tool": {
+"group": "Games & Sports"
+},
+"dua": {
+"group": "Religion"
+},
+"dumbbell-01": {
+"group": "Fitness"
+},
+"dumbbell-02": {
+"group": "Fitness"
+},
+"dumbbell-03": {
+"group": "Fitness"
+},
+"ear": {
+"group": "Healthcare"
+},
+"ear-rings-01": {
+"group": "Fashion"
+},
+"ear-rings-02": {
+"group": "Fashion"
+},
+"ear-rings-03": {
+"group": "Fashion"
+},
+"earth": {
+"group": "Space"
+},
+"ease-curve-control-points": {
+"group": "Motion"
+},
+"ease-in": {
+"group": "Motion"
+},
+"ease-in-control-point": {
+"group": "Motion"
+},
+"ease-in-out": {
+"group": "Motion"
+},
+"ease-out": {
+"group": "Motion"
+},
+"ease-out-control-point": {
+"group": "Motion"
+},
+"eco-energy": {
+"group": "Power"
+},
+"eco-lab": {
+"group": "Power"
+},
+"eco-lab-01": {
+"group": "Power"
+},
+"eco-lab-02": {
+"group": "Power"
+},
+"eco-power": {
+"group": "Power"
+},
+"edge-style": {
+"group": "Editing"
+},
+"edit-01": {
+"group": "Editing"
+},
+"edit-02": {
+"group": "Editing"
+},
+"edit-off": {
+"group": "Editing"
+},
+"edit-road": {
+"group": "Maps"
+},
+"edit-table": {
+"group": "Layout"
+},
+"edit-user-02": {
+"group": "People"
+},
+"eggs": {
+"group": "Food & Beverage"
+},
+"eid-mubarak": {
+"group": "Religion"
+},
+"eiffel-tower": {
+"group": "Places"
+},
+"elearning-exchange": {
+"group": "Learning"
+},
+"electric-home-01": {
+"group": "Power"
+},
+"electric-home-02": {
+"group": "Power"
+},
+"electric-plugs": {
+"group": "Electronics"
+},
+"electric-tower-01": {
+"group": "Power"
+},
+"electric-tower-02": {
+"group": "Power"
+},
+"electric-wire": {
+"group": "Power"
+},
+"elephant-mountain": {
+"group": "Saudi Culture"
+},
+"ellipse-selection": {
+"group": "Editing"
+},
+"encrypt": {
+"group": "Protection"
+},
+"energy": {
+"group": "Power"
+},
+"energy-ellipse": {
+"group": "Power"
+},
+"energy-rectangle": {
+"group": "Power"
+},
+"entering-geo-fence": {
+"group": "Maps"
+},
+"entrance-stairs": {
+"group": "Shopping"
+},
+"envato": {
+"group": "Brands"
+},
+"equal-sign": {
+"group": "Math"
+},
+"equal-sign-circle": {
+"group": "Math"
+},
+"equal-sign-square": {
+"group": "Math"
+},
+"equipment-bench-press": {
+"group": "Fitness"
+},
+"equipment-chest-press": {
+"group": "Fitness"
+},
+"equipment-gym-01": {
+"group": "Fitness"
+},
+"equipment-gym-02": {
+"group": "Fitness"
+},
+"equipment-gym-03": {
+"group": "Fitness"
+},
+"equipment-weightlifting": {
+"group": "Fitness"
+},
+"eraser": {
+"group": "Editing"
+},
+"eraser-01": {
+"group": "Actions"
+},
+"eraser-add": {
+"group": "Actions"
+},
+"eraser-auto": {
+"group": "Editing"
+},
+"estimate-01": {
+"group": "Business"
+},
+"estimate-02": {
+"group": "Business"
+},
+"ethereum": {
+"group": "Cryptocurrency"
+},
+"ethereum-ellipse": {
+"group": "Cryptocurrency"
+},
+"ethereum-rectangle": {
+"group": "Cryptocurrency"
+},
+"euro": {
+"group": "Business"
+},
+"euro-circle": {
+"group": "Business"
+},
+"euro-receive": {
+"group": "Business"
+},
+"euro-send": {
+"group": "Business"
+},
+"euro-square": {
+"group": "Business"
+},
+"ev-charging": {
+"group": "Power"
+},
+"evil": {
+"group": "Emojis"
+},
+"exchange-01": {
+"group": "Cryptocurrency"
+},
+"exchange-02": {
+"group": "Cryptocurrency"
+},
+"exchange-03": {
+"group": "Cryptocurrency"
+},
+"expander": {
+"group": "Fitness"
+},
+"external-drive": {
+"group": "Electronics"
+},
+"eye": {
+"group": "Healthcare"
+},
+"face-id": {
+"group": "Protection"
+},
+"facebook-01": {
+"group": "Brands"
+},
+"facebook-02": {
+"group": "Brands"
+},
+"factory": {
+"group": "Power"
+},
+"factory-01": {
+"group": "Places"
+},
+"factory-02": {
+"group": "Places"
+},
+"fahrenheit": {
+"group": "Weather"
+},
+"falcon": {
+"group": "Saudi Culture"
+},
+"falling-star": {
+"group": "Space"
+},
+"fast-wind": {
+"group": "Weather"
+},
+"favourite": {
+"group": "Saved"
+},
+"favourite-circle": {
+"group": "Saved"
+},
+"favourite-square": {
+"group": "Saved"
+},
+"feather": {
+"group": "Editing"
+},
+"female-02": {
+"group": "People"
+},
+"female-symbol": {
+"group": "People"
+},
+"fencing": {
+"group": "Games & Sports"
+},
+"fencing-mask": {
+"group": "Games & Sports"
+},
+"ferris-wheel": {
+"group": "Places"
+},
+"ferry-boat": {
+"group": "Travel"
+},
+"figma": {
+"group": "Brands"
+},
+"file-01": {
+"group": "Files"
+},
+"file-02": {
+"group": "Files"
+},
+"file-add": {
+"group": "Files"
+},
+"file-attachment": {
+"group": "Files"
+},
+"file-audio": {
+"group": "Files"
+},
+"file-bitcoin": {
+"group": "Business"
+},
+"file-block": {
+"group": "Files"
+},
+"file-bookmark": {
+"group": "Files"
+},
+"file-cloud": {
+"group": "Files"
+},
+"file-corrupt": {
+"group": "Files"
+},
+"file-dollar": {
+"group": "Business"
+},
+"file-download": {
+"group": "Files"
+},
+"file-edit": {
+"group": "Files"
+},
+"file-empty-01": {
+"group": "Files"
+},
+"file-empty-02": {
+"group": "Files"
+},
+"file-euro": {
+"group": "Business"
+},
+"file-export": {
+"group": "Files"
+},
+"file-favourite": {
+"group": "Files"
+},
+"file-import": {
+"group": "Files"
+},
+"file-link": {
+"group": "Files"
+},
+"file-locked": {
+"group": "Files"
+},
+"file-management": {
+"group": "Files"
+},
+"file-minus": {
+"group": "Files"
+},
+"file-music": {
+"group": "Files"
+},
+"file-not-found": {
+"group": "Files"
+},
+"file-paste": {
+"group": "Files"
+},
+"file-pin": {
+"group": "Files"
+},
+"file-pound": {
+"group": "Business"
+},
+"file-remove": {
+"group": "Files"
+},
+"file-script": {
+"group": "Files"
+},
+"file-search": {
+"group": "Files"
+},
+"file-security": {
+"group": "Files"
+},
+"file-shredder": {
+"group": "Files"
+},
+"file-star": {
+"group": "Files"
+},
+"file-sync": {
+"group": "Files"
+},
+"file-unknown": {
+"group": "Files"
+},
+"file-unlocked": {
+"group": "Files"
+},
+"file-upload": {
+"group": "Files"
+},
+"file-validation": {
+"group": "Verification"
+},
+"file-verified": {
+"group": "Files"
+},
+"file-video": {
+"group": "Files"
+},
+"file-view": {
+"group": "Files"
+},
+"file-yen": {
+"group": "Business"
+},
+"file-zip": {
+"group": "Files"
+},
+"files-01": {
+"group": "Files"
+},
+"files-02": {
+"group": "Files"
+},
+"film-01": {
+"group": "Media Capture"
+},
+"film-02": {
+"group": "Media Capture"
+},
+"film-roll-01": {
+"group": "Media Capture"
+},
+"film-roll-02": {
+"group": "Media Capture"
+},
+"filter": {
+"group": "Filter & Sort"
+},
+"filter-add": {
+"group": "Filter & Sort"
+},
+"filter-edit": {
+"group": "Filter & Sort"
+},
+"filter-horizontal": {
+"group": "Filter & Sort"
+},
+"filter-mail-circle": {
+"group": "Filter & Sort"
+},
+"filter-mail-square": {
+"group": "Filter & Sort"
+},
+"filter-remove": {
+"group": "Filter & Sort"
+},
+"filter-reset": {
+"group": "Filter & Sort"
+},
+"filter-vertical": {
+"group": "Filter & Sort"
+},
+"finger-access": {
+"group": "Protection"
+},
+"finger-print": {
+"group": "Protection"
+},
+"finger-print-add": {
+"group": "Protection"
+},
+"finger-print-check": {
+"group": "Protection"
+},
+"finger-print-minus": {
+"group": "Protection"
+},
+"finger-print-remove": {
+"group": "Protection"
+},
+"finger-print-scan": {
+"group": "Protection"
+},
+"fingerprint-scan": {
+"group": "Protection"
+},
+"fins": {
+"group": "Games & Sports"
+},
+"fire": {
+"group": "Power"
+},
+"fire-02": {
+"group": "Power"
+},
+"fire-03": {
+"group": "Power"
+},
+"fire-pit": {
+"group": "Places"
+},
+"fire-security": {
+"group": "Protection"
+},
+"firewall": {
+"group": "Protection"
+},
+"fireworks": {
+"group": "Business"
+},
+"first-aid-kit": {
+"group": "Healthcare"
+},
+"fish-food": {
+"group": "Food & Beverage"
+},
+"fit-to-screen": {
+"group": "Editing"
+},
+"fiverr": {
+"group": "Brands"
+},
+"flag-01": {
+"group": "Maps"
+},
+"flag-02": {
+"group": "Maps"
+},
+"flag-03": {
+"group": "Maps"
+},
+"flash": {
+"group": "Media Capture"
+},
+"flash-off": {
+"group": "Media Capture"
+},
+"flashlight": {
+"group": "Electronics"
+},
+"flaticon": {
+"group": "Brands"
+},
+"flickr": {
+"group": "Brands"
+},
+"flim-slate": {
+"group": "Media Capture"
+},
+"flip-bottom": {
+"group": "Editing"
+},
+"flip-horizontal": {
+"group": "Editing"
+},
+"flip-left": {
+"group": "Editing"
+},
+"flip-phone": {
+"group": "Electronics"
+},
+"flip-right": {
+"group": "Editing"
+},
+"flip-top": {
+"group": "Editing"
+},
+"flip-vertical": {
+"group": "Editing"
+},
+"floor-plan": {
+"group": "Files"
+},
+"floppy-disk": {
+"group": "Electronics"
+},
+"flow": {
+"group": "Structure"
+},
+"flow-circle": {
+"group": "Structure"
+},
+"flow-connection": {
+"group": "Structure"
+},
+"flow-square": {
+"group": "Structure"
+},
+"flowchart-01": {
+"group": "Structure"
+},
+"flowchart-02": {
+"group": "Structure"
+},
+"flower": {
+"group": "Power"
+},
+"flower-pot": {
+"group": "Furniture"
+},
+"flushed": {
+"group": "Emojis"
+},
+"flying-human": {
+"group": "Fitness"
+},
+"focus-point": {
+"group": "Media Capture"
+},
+"folder-01": {
+"group": "Files"
+},
+"folder-02": {
+"group": "Files"
+},
+"folder-03": {
+"group": "Files"
+},
+"folder-add": {
+"group": "Files"
+},
+"folder-attachment": {
+"group": "Files"
+},
+"folder-audio": {
+"group": "Files"
+},
+"folder-block": {
+"group": "Files"
+},
+"folder-check": {
+"group": "Files"
+},
+"folder-cloud": {
+"group": "Files"
+},
+"folder-details": {
+"group": "Files"
+},
+"folder-details-reference": {
+"group": "Files"
+},
+"folder-download": {
+"group": "Files"
+},
+"folder-edit": {
+"group": "Files"
+},
+"folder-export": {
+"group": "Files"
+},
+"folder-favourite": {
+"group": "Files"
+},
+"folder-file-storage": {
+"group": "Files"
+},
+"folder-import": {
+"group": "Files"
+},
+"folder-library": {
+"group": "Files"
+},
+"folder-links": {
+"group": "Files"
+},
+"folder-locked": {
+"group": "Files"
+},
+"folder-management": {
+"group": "Files"
+},
+"folder-minus": {
+"group": "Files"
+},
+"folder-music": {
+"group": "Files"
+},
+"folder-off": {
+"group": "Files"
+},
+"folder-open": {
+"group": "Files"
+},
+"folder-pin": {
+"group": "Files"
+},
+"folder-remove": {
+"group": "Files"
+},
+"folder-search": {
+"group": "Files"
+},
+"folder-security": {
+"group": "Files"
+},
+"folder-shared-01": {
+"group": "Files"
+},
+"folder-shared-02": {
+"group": "Files"
+},
+"folder-shared-03": {
+"group": "Files"
+},
+"folder-sync": {
+"group": "Files"
+},
+"folder-transfer": {
+"group": "Files"
+},
+"folder-unknown": {
+"group": "Files"
+},
+"folder-unlocked": {
+"group": "Files"
+},
+"folder-upload": {
+"group": "Files"
+},
+"folder-video": {
+"group": "Files"
+},
+"folder-view": {
+"group": "Files"
+},
+"folder-zip": {
+"group": "Files"
+},
+"folders": {
+"group": "Files"
+},
+"football": {
+"group": "Games & Sports"
+},
+"football-pitch": {
+"group": "Games & Sports"
+},
+"forgot-password": {
+"group": "Protection"
+},
+"fork": {
+"group": "Cooking"
+},
+"forrst": {
+"group": "Brands"
+},
+"fortress": {
+"group": "Places"
+},
+"forward-01": {
+"group": "Playback"
+},
+"forward-02": {
+"group": "Playback"
+},
+"four-finger-02": {
+"group": "Gestures"
+},
+"four-finger-03": {
+"group": "Gestures"
+},
+"foursquare": {
+"group": "Brands"
+},
+"framer": {
+"group": "Brands"
+},
+"frameworks": {
+"group": "Learning"
+},
+"french-fries-01": {
+"group": "Food & Beverage"
+},
+"french-fries-02": {
+"group": "Food & Beverage"
+},
+"fridge": {
+"group": "Electronics"
+},
+"frisbee": {
+"group": "Games & Sports"
+},
+"fry": {
+"group": "Food & Beverage"
+},
+"fuel-01": {
+"group": "Power"
+},
+"fuel-02": {
+"group": "Power"
+},
+"fuel-station": {
+"group": "Travel"
+},
+"full-screen": {
+"group": "Editing"
+},
+"full-signal": {
+"group": "Connectivity"
+},
+"function": {
+"group": "Math"
+},
+"function-circle": {
+"group": "Math"
+},
+"function-of-x": {
+"group": "Math"
+},
+"function-square": {
+"group": "Math"
+},
+"galaxy": {
+"group": "Space"
+},
+"game": {
+"group": "Electronics"
+},
+"game-controller-01": {
+"group": "Games & Sports"
+},
+"game-controller-02": {
+"group": "Games & Sports"
+},
+"game-controller-03": {
+"group": "Games & Sports"
+},
+"gameboy": {
+"group": "Electronics"
+},
+"garage": {
+"group": "Furniture"
+},
+"garbage-truck": {
+"group": "Travel"
+},
+"garlands": {
+"group": "Business"
+},
+"gas-pipe": {
+"group": "Power"
+},
+"gas-stove": {
+"group": "Cooking"
+},
+"gears": {
+"group": "Preferences"
+},
+"gem": {
+"group": "Games & Sports"
+},
+"geology-crust": {
+"group": "Learning"
+},
+"geometric-shapes-01": {
+"group": "Shapes"
+},
+"geometric-shapes-02": {
+"group": "Shapes"
+},
+"gibbous-moon": {
+"group": "Weather"
+},
+"gif-01": {
+"group": "Files"
+},
+"gif-02": {
+"group": "Files"
+},
+"gift": {
+"group": "Learning"
+},
+"gift-card": {
+"group": "Shopping"
+},
+"gift-card-02": {
+"group": "Business"
+},
+"git-branch": {
+"group": "Git"
+},
+"git-commit": {
+"group": "Git"
+},
+"git-compare": {
+"group": "Git"
+},
+"git-fork": {
+"group": "Git"
+},
+"git-merge": {
+"group": "Git"
+},
+"git-pull-request": {
+"group": "Git"
+},
+"git-pull-request-closed": {
+"group": "Git"
+},
+"git-pull-request-draft": {
+"group": "Git"
+},
+"gitbook": {
+"group": "Brands"
+},
+"github": {
+"group": "Git"
+},
+"github-01": {
+"group": "Brands"
+},
+"gitlab": {
+"group": "Git"
+},
+"give-blood": {
+"group": "Healthcare"
+},
+"give-pill": {
+"group": "Healthcare"
+},
+"give-star": {
+"group": "Community Icons"
+},
+"glasses": {
+"group": "Learning"
+},
+"global": {
+"group": "Maps"
+},
+"global-editing": {
+"group": "Maps"
+},
+"global-education": {
+"group": "Learning"
+},
+"global-refresh": {
+"group": "Maps"
+},
+"global-search": {
+"group": "Maps"
+},
+"globe": {
+"group": "Learning"
+},
+"globe-02": {
+"group": "Learning"
+},
+"glove": {
+"group": "Cooking"
+},
+"go-backward-10-sec": {
+"group": "Playback"
+},
+"go-backward-15-sec": {
+"group": "Playback"
+},
+"go-backward-30-sec": {
+"group": "Playback"
+},
+"go-backward-5-sec": {
+"group": "Playback"
+},
+"go-backward-60-sec": {
+"group": "Playback"
+},
+"go-forward-10-sec": {
+"group": "Playback"
+},
+"go-forward-15-sec": {
+"group": "Playback"
+},
+"go-forward-30-sec": {
+"group": "Playback"
+},
+"go-forward-5-sec": {
+"group": "Playback"
+},
+"go-forward-60-sec": {
+"group": "Playback"
+},
+"gold": {
+"group": "Business"
+},
+"gold-ingots": {
+"group": "Business"
+},
+"golf-ball": {
+"group": "Games & Sports"
+},
+"golf-bat": {
+"group": "Games & Sports"
+},
+"golf-cart": {
+"group": "Travel"
+},
+"golf-hole": {
+"group": "Games & Sports"
+},
+"google": {
+"group": "Brands"
+},
+"google-doc": {
+"group": "Brands"
+},
+"google-drive": {
+"group": "Brands"
+},
+"google-gemini": {
+"group": "Brands"
+},
+"google-home": {
+"group": "Electronics"
+},
+"google-lens": {
+"group": "Brands"
+},
+"google-maps": {
+"group": "Brands"
+},
+"google-photos": {
+"group": "Brands"
+},
+"google-sheet": {
+"group": "Brands"
+},
+"gps-01": {
+"group": "Maps"
+},
+"gps-02": {
+"group": "Maps"
+},
+"gps-disconnected": {
+"group": "Connectivity"
+},
+"gps-off-01": {
+"group": "Maps"
+},
+"gps-off-02": {
+"group": "Maps"
+},
+"gps-signal-01": {
+"group": "Connectivity"
+},
+"gps-signal-02": {
+"group": "Connectivity"
+},
+"gpu": {
+"group": "Electronics"
+},
+"graduate-female": {
+"group": "Learning"
+},
+"graduate-male": {
+"group": "Learning"
+},
+"graduation-scroll": {
+"group": "Learning"
+},
+"grapes": {
+"group": "Food & Beverage"
+},
+"gravity": {
+"group": "Tech"
+},
+"greater-than": {
+"group": "Math"
+},
+"greater-than-circle": {
+"group": "Math"
+},
+"greater-than-square": {
+"group": "Math"
+},
+"greek-helmet": {
+"group": "Games & Sports"
+},
+"green-house": {
+"group": "Power"
+},
+"grid": {
+"group": "Editing"
+},
+"grid-02": {
+"group": "Editing"
+},
+"grid-off": {
+"group": "Editing"
+},
+"grid-table": {
+"group": "Editing"
+},
+"grid-view": {
+"group": "Editing"
+},
+"grimacing": {
+"group": "Emojis"
+},
+"grinning": {
+"group": "Emojis"
+},
+"grok": {
+"group": "Brands"
+},
+"group-01": {
+"group": "Editing"
+},
+"group-items": {
+"group": "Editing"
+},
+"group-layers": {
+"group": "Editing"
+},
+"guest-house": {
+"group": "Places"
+},
+"gun": {
+"group": "Games & Sports"
+},
+"gymnastic": {
+"group": "Games & Sports"
+},
+"gymnastic-rings": {
+"group": "Fitness"
+},
+"hackerrank": {
+"group": "Brands"
+},
+"hair-clips": {
+"group": "Fashion"
+},
+"hair-dryer": {
+"group": "Fashion"
+},
+"haji": {
+"group": "Religion"
+},
+"halal": {
+"group": "Religion"
+},
+"halal-lab": {
+"group": "Brands"
+},
+"hamburger-01": {
+"group": "Food & Beverage"
+},
+"hamburger-02": {
+"group": "Food & Beverage"
+},
+"hand-bag-01": {
+"group": "Fashion"
+},
+"hand-bag-02": {
+"group": "Fashion"
+},
+"hand-beater": {
+"group": "Cooking"
+},
+"hand-grip": {
+"group": "Fitness"
+},
+"hand-pointing-down-01": {
+"group": "Gestures"
+},
+"hand-pointing-down-02": {
+"group": "Gestures"
+},
+"hand-pointing-down-03": {
+"group": "Gestures"
+},
+"hand-pointing-down-04": {
+"group": "Gestures"
+},
+"hand-pointing-left-01": {
+"group": "Gestures"
+},
+"hand-pointing-left-02": {
+"group": "Gestures"
+},
+"hand-pointing-left-03": {
+"group": "Gestures"
+},
+"hand-pointing-left-04": {
+"group": "Gestures"
+},
+"hand-pointing-right-01": {
+"group": "Gestures"
+},
+"hand-pointing-right-02": {
+"group": "Gestures"
+},
+"hand-pointing-right-03": {
+"group": "Gestures"
+},
+"hand-pointing-right-04": {
+"group": "Gestures"
+},
+"hand-prayer": {
+"group": "Gestures"
+},
+"hand-sanitizer": {
+"group": "Healthcare"
+},
+"handcuffs": {
+"group": "Law"
+},
+"hanger": {
+"group": "Fashion"
+},
+"hanging-clock": {
+"group": "Furniture"
+},
+"hangout": {
+"group": "Brands"
+},
+"happy": {
+"group": "Emojis"
+},
+"hard-drive": {
+"group": "Electronics"
+},
+"hat": {
+"group": "Fashion"
+},
+"hdd": {
+"group": "Electronics"
+},
+"hdr-01": {
+"group": "Files"
+},
+"hdr-02": {
+"group": "Files"
+},
+"heading": {
+"group": "Editing"
+},
+"heading-01": {
+"group": "Editing"
+},
+"heading-02": {
+"group": "Editing"
+},
+"heading-03": {
+"group": "Editing"
+},
+"heading-04": {
+"group": "Editing"
+},
+"heading-05": {
+"group": "Editing"
+},
+"heading-06": {
+"group": "Editing"
+},
+"headphone-mute": {
+"group": "Playback"
+},
+"headphones": {
+"group": "Playback"
+},
+"headset": {
+"group": "Electronics"
+},
+"headset-connected": {
+"group": "Connectivity"
+},
+"headset-off": {
+"group": "Electronics"
+},
+"healtcare": {
+"group": "Healthcare"
+},
+"health": {
+"group": "Healthcare"
+},
+"heart-add": {
+"group": "Saved"
+},
+"heart-check": {
+"group": "Saved"
+},
+"heart-remove": {
+"group": "Saved"
+},
+"heartbreak": {
+"group": "Saved"
+},
+"hegra": {
+"group": "Community Icons"
+},
+"helicopter": {
+"group": "Travel"
+},
+"help-circle": {
+"group": "Alerts"
+},
+"help-square": {
+"group": "Alerts"
+},
+"hexagon": {
+"group": "Shapes"
+},
+"hexagon-01": {
+"group": "Math"
+},
+"hierarchy": {
+"group": "Structure"
+},
+"hierarchy-circle-01": {
+"group": "Structure"
+},
+"hierarchy-circle-02": {
+"group": "Structure"
+},
+"hierarchy-circle-03": {
+"group": "Structure"
+},
+"hierarchy-files": {
+"group": "Structure"
+},
+"hierarchy-square-01": {
+"group": "Structure"
+},
+"hierarchy-square-02": {
+"group": "Structure"
+},
+"hierarchy-square-03": {
+"group": "Structure"
+},
+"hierarchy-square-04": {
+"group": "Structure"
+},
+"hierarchy-square-05": {
+"group": "Structure"
+},
+"hierarchy-square-06": {
+"group": "Structure"
+},
+"hierarchy-square-07": {
+"group": "Structure"
+},
+"hierarchy-square-08": {
+"group": "Structure"
+},
+"hierarchy-square-10": {
+"group": "Structure"
+},
+"high-heels-01": {
+"group": "Fashion"
+},
+"high-heels-02": {
+"group": "Fashion"
+},
+"highlighter": {
+"group": "Editing"
+},
+"hijab": {
+"group": "Religion"
+},
+"hockey": {
+"group": "Games & Sports"
+},
+"hold-01": {
+"group": "Gestures"
+},
+"hold-02": {
+"group": "Gestures"
+},
+"hold-03": {
+"group": "Gestures"
+},
+"hold-04": {
+"group": "Gestures"
+},
+"hold-05": {
+"group": "Gestures"
+},
+"hold-locked-01": {
+"group": "Gestures"
+},
+"hold-locked-02": {
+"group": "Gestures"
+},
+"hold-phone": {
+"group": "Gestures"
+},
+"hologram": {
+"group": "AI"
+},
+"home-01": {
+"group": "Home"
+},
+"home-02": {
+"group": "Home"
+},
+"home-03": {
+"group": "Home"
+},
+"home-04": {
+"group": "Home"
+},
+"home-05": {
+"group": "Home"
+},
+"home-06": {
+"group": "Home"
+},
+"home-07": {
+"group": "Home"
+},
+"home-08": {
+"group": "Home"
+},
+"home-09": {
+"group": "Home"
+},
+"home-10": {
+"group": "Home"
+},
+"home-11": {
+"group": "Home"
+},
+"home-12": {
+"group": "Home"
+},
+"home-13": {
+"group": "Home"
+},
+"home-wifi": {
+"group": "Connectivity"
+},
+"honey-01": {
+"group": "Food & Beverage"
+},
+"honey-02": {
+"group": "Food & Beverage"
+},
+"honor": {
+"group": "Achievements"
+},
+"honour-star": {
+"group": "Achievements"
+},
+"hoodie": {
+"group": "Fashion"
+},
+"horizonal-scroll-point": {
+"group": "Arrows"
+},
+"horizontal-resize": {
+"group": "Cursor"
+},
+"horse": {
+"group": "Games & Sports"
+},
+"horse-head": {
+"group": "Games & Sports"
+},
+"horse-saddle": {
+"group": "Games & Sports"
+},
+"hospital-01": {
+"group": "Healthcare"
+},
+"hospital-02": {
+"group": "Healthcare"
+},
+"hospital-bed-01": {
+"group": "Healthcare"
+},
+"hospital-bed-02": {
+"group": "Healthcare"
+},
+"hospital-location": {
+"group": "Healthcare"
+},
+"hot-air-balloon": {
+"group": "Travel"
+},
+"hot-price": {
+"group": "Shopping"
+},
+"hot-tube": {
+"group": "Furniture"
+},
+"hotdog": {
+"group": "Food & Beverage"
+},
+"hotel-01": {
+"group": "Places"
+},
+"hotel-02": {
+"group": "Places"
+},
+"hotel-bell": {
+"group": "Business"
+},
+"hotspot": {
+"group": "Connectivity"
+},
+"hotspot-offline": {
+"group": "Connectivity"
+},
+"hourglass": {
+"group": "Calendar & Time"
+},
+"hourglass-off": {
+"group": "Calendar & Time"
+},
+"house-01": {
+"group": "Places"
+},
+"house-02": {
+"group": "Places"
+},
+"house-03": {
+"group": "Places"
+},
+"house-04": {
+"group": "Places"
+},
+"house-05": {
+"group": "Places"
+},
+"house-solar-panel": {
+"group": "Power"
+},
+"html-5": {
+"group": "Brands"
+},
+"hugeicons": {
+"group": "Brands"
+},
+"humidity": {
+"group": "Weather"
+},
+"hut": {
+"group": "Places"
+},
+"hydro-power": {
+"group": "Power"
+},
+"hyperbole": {
+"group": "Math"
+},
+"ice-cream-01": {
+"group": "Food & Beverage"
+},
+"ice-cream-02": {
+"group": "Food & Beverage"
+},
+"ice-cream-03": {
+"group": "Food & Beverage"
+},
+"ice-cream-04": {
+"group": "Food & Beverage"
+},
+"ice-cubes": {
+"group": "Food & Beverage"
+},
+"ice-hockey": {
+"group": "Games & Sports"
+},
+"ice-skating": {
+"group": "Games & Sports"
+},
+"ico": {
+"group": "Cryptocurrency"
+},
+"iconjar": {
+"group": "Brands"
+},
+"id": {
+"group": "Protection"
+},
+"id-not-verified": {
+"group": "Protection"
+},
+"id-verified": {
+"group": "Protection"
+},
+"idea": {
+"group": "Business"
+},
+"idea-01": {
+"group": "Learning"
+},
+"identification": {
+"group": "Law"
+},
+"identity-card": {
+"group": "Protection"
+},
+"image-01": {
+"group": "Media Capture"
+},
+"image-02": {
+"group": "Media Capture"
+},
+"image-03": {
+"group": "Media Capture"
+},
+"image-actual-size": {
+"group": "Media Capture"
+},
+"image-add-01": {
+"group": "Media Capture"
+},
+"image-add-02": {
+"group": "Media Capture"
+},
+"image-composition": {
+"group": "Media Capture"
+},
+"image-composition-oval": {
+"group": "Media Capture"
+},
+"image-counter-clockwise": {
+"group": "Media Capture"
+},
+"image-crop": {
+"group": "Media Capture"
+},
+"image-delete-01": {
+"group": "Media Capture"
+},
+"image-delete-02": {
+"group": "Media Capture"
+},
+"image-done-01": {
+"group": "Media Capture"
+},
+"image-done-02": {
+"group": "Media Capture"
+},
+"image-download": {
+"group": "Media Capture"
+},
+"image-download-02": {
+"group": "Media Capture"
+},
+"image-flip-horizontal": {
+"group": "Media Capture"
+},
+"image-flip-vertical": {
+"group": "Media Capture"
+},
+"image-not-found-01": {
+"group": "Media Capture"
+},
+"image-not-found-02": {
+"group": "Media Capture"
+},
+"image-remove-01": {
+"group": "Media Capture"
+},
+"image-remove-02": {
+"group": "Media Capture"
+},
+"image-rotation-clockwise": {
+"group": "Media Capture"
+},
+"image-upload": {
+"group": "Media Capture"
+},
+"image-upload-01": {
+"group": "Media Capture"
+},
+"imo": {
+"group": "Brands"
+},
+"important-book": {
+"group": "Business"
+},
+"in-love": {
+"group": "Emojis"
+},
+"inbox": {
+"group": "Communication"
+},
+"inbox-check": {
+"group": "Communication"
+},
+"inbox-download": {
+"group": "Communication"
+},
+"inbox-unread": {
+"group": "Communication"
+},
+"inbox-upload": {
+"group": "Communication"
+},
+"incognito": {
+"group": "Code"
+},
+"india-gate": {
+"group": "Places"
+},
+"inequality-01": {
+"group": "Math"
+},
+"inequality-02": {
+"group": "Math"
+},
+"inequality-circle-01": {
+"group": "Math"
+},
+"inequality-circle-02": {
+"group": "Math"
+},
+"inequality-square-01": {
+"group": "Math"
+},
+"inequality-square-02": {
+"group": "Math"
+},
+"infant": {
+"group": "Fashion"
+},
+"infinity-01": {
+"group": "Math"
+},
+"infinity-02": {
+"group": "Math"
+},
+"infinity-circle": {
+"group": "Math"
+},
+"infinity-square": {
+"group": "Math"
+},
+"information-circle": {
+"group": "Alerts"
+},
+"information-diamond": {
+"group": "Alerts"
+},
+"information-square": {
+"group": "Alerts"
+},
+"injection": {
+"group": "Healthcare"
+},
+"insert-bottom-image": {
+"group": "Editing"
+},
+"insert-center-image": {
+"group": "Editing"
+},
+"insert-column": {
+"group": "Layout"
+},
+"insert-column-left": {
+"group": "Layout"
+},
+"insert-column-right": {
+"group": "Layout"
+},
+"insert-pi": {
+"group": "Math"
+},
+"insert-row": {
+"group": "Layout"
+},
+"insert-row-down": {
+"group": "Layout"
+},
+"insert-row-up": {
+"group": "Layout"
+},
+"insert-top-image": {
+"group": "Editing"
+},
+"inspect-code": {
+"group": "Code"
+},
+"instagram": {
+"group": "Brands"
+},
+"installing-updates-01": {
+"group": "Preferences"
+},
+"installing-updates-02": {
+"group": "Preferences"
+},
+"internet": {
+"group": "Connectivity"
+},
+"internet-antenna-01": {
+"group": "Connectivity"
+},
+"internet-antenna-02": {
+"group": "Connectivity"
+},
+"internet-antenna-03": {
+"group": "Connectivity"
+},
+"internet-antenna-04": {
+"group": "Connectivity"
+},
+"investigation": {
+"group": "Law"
+},
+"invoice": {
+"group": "Business"
+},
+"invoice-01": {
+"group": "Shopping"
+},
+"invoice-02": {
+"group": "Shopping"
+},
+"invoice-03": {
+"group": "Shopping"
+},
+"invoice-04": {
+"group": "Shopping"
+},
+"ipod": {
+"group": "Electronics"
+},
+"iris-scan": {
+"group": "Protection"
+},
+"island": {
+"group": "Places"
+},
+"ithra-library": {
+"group": "Saudi Culture"
+},
+"jambiya": {
+"group": "Saudi Culture"
+},
+"jar": {
+"group": "Cooking"
+},
+"java": {
+"group": "Code"
+},
+"java-script": {
+"group": "Code"
+},
+"job-link": {
+"group": "Business"
+},
+"job-search": {
+"group": "Business"
+},
+"job-share": {
+"group": "Business"
+},
+"jogger-pants": {
+"group": "Fashion"
+},
+"join-bevel": {
+"group": "Editing"
+},
+"join-round": {
+"group": "Editing"
+},
+"join-straight": {
+"group": "Editing"
+},
+"joker": {
+"group": "Games & Sports"
+},
+"joystick-01": {
+"group": "Games & Sports"
+},
+"joystick-02": {
+"group": "Games & Sports"
+},
+"joystick-03": {
+"group": "Games & Sports"
+},
+"joystick-04": {
+"group": "Games & Sports"
+},
+"joystick-05": {
+"group": "Games & Sports"
+},
+"jpg-01": {
+"group": "Files"
+},
+"jpg-02": {
+"group": "Files"
+},
+"jsx-01": {
+"group": "Brands"
+},
+"jsx-02": {
+"group": "Files"
+},
+"jsx-03": {
+"group": "Files"
+},
+"judge": {
+"group": "Law"
+},
+"jumpers": {
+"group": "Fashion"
+},
+"jupiter": {
+"group": "Space"
+},
+"justice-scale-01": {
+"group": "Law"
+},
+"justice-scale-02": {
+"group": "Law"
+},
+"kaaba-01": {
+"group": "Religion"
+},
+"kaaba-02": {
+"group": "Religion"
+},
+"kanban": {
+"group": "Business"
+},
+"kayak": {
+"group": "Games & Sports"
+},
+"keffiyeh": {
+"group": "Religion"
+},
+"kettle": {
+"group": "Cooking"
+},
+"kettle-01": {
+"group": "Cooking"
+},
+"kettlebell": {
+"group": "Fitness"
+},
+"key-01": {
+"group": "Protection"
+},
+"key-02": {
+"group": "Protection"
+},
+"key-generator-fob": {
+"group": "Protection"
+},
+"keyboard": {
+"group": "Electronics"
+},
+"keyframe": {
+"group": "Motion"
+},
+"keyframe-add": {
+"group": "Motion"
+},
+"keyframe-align-center": {
+"group": "Motion"
+},
+"keyframe-align-horizontal": {
+"group": "Motion"
+},
+"keyframe-align-vertical": {
+"group": "Motion"
+},
+"keyframe-bottom": {
+"group": "Motion"
+},
+"keyframe-left": {
+"group": "Motion"
+},
+"keyframe-remove": {
+"group": "Motion"
+},
+"keyframe-right": {
+"group": "Motion"
+},
+"keyframe-top": {
+"group": "Motion"
+},
+"keyframes-double": {
+"group": "Motion"
+},
+"keyframes-double-add": {
+"group": "Motion"
+},
+"keyframes-double-remove": {
+"group": "Motion"
+},
+"keyframes-multiple": {
+"group": "Motion"
+},
+"keyframes-multiple-add": {
+"group": "Motion"
+},
+"keyframes-multiple-remove": {
+"group": "Motion"
+},
+"khuzama": {
+"group": "Community Icons"
+},
+"kickstarter-01": {
+"group": "Brands"
+},
+"kickstarter-02": {
+"group": "Brands"
+},
+"kid": {
+"group": "Emojis"
+},
+"kidneys": {
+"group": "Healthcare"
+},
+"kingdom-tower": {
+"group": "Saudi Culture"
+},
+"kissing": {
+"group": "Emojis"
+},
+"kitchen-utensils": {
+"group": "Cooking"
+},
+"kite": {
+"group": "Games & Sports"
+},
+"klarna": {
+"group": "Brands"
+},
+"kleeja": {
+"group": "Saudi Culture"
+},
+"knife-01": {
+"group": "Cooking"
+},
+"knife-02": {
+"group": "Cooking"
+},
+"knife-bread": {
+"group": "Cooking"
+},
+"knight-shield": {
+"group": "Games & Sports"
+},
+"knives": {
+"group": "Cooking"
+},
+"knowledge-01": {
+"group": "Learning"
+},
+"knowledge-02": {
+"group": "Learning"
+},
+"ko-fi": {
+"group": "Brands"
+},
+"kurta": {
+"group": "Fashion"
+},
+"kurta-01": {
+"group": "Religion"
+},
+"label": {
+"group": "Saved"
+},
+"label-important": {
+"group": "Saved"
+},
+"labor": {
+"group": "Business"
+},
+"labs": {
+"group": "Healthcare"
+},
+"lake": {
+"group": "Places"
+},
+"lamp": {
+"group": "Electronics"
+},
+"lamp-01": {
+"group": "Furniture"
+},
+"lamp-02": {
+"group": "Furniture"
+},
+"lamp-03": {
+"group": "Furniture"
+},
+"lamp-04": {
+"group": "Furniture"
+},
+"lamp-05": {
+"group": "Furniture"
+},
+"language-circle": {
+"group": "Editing"
+},
+"language-skill": {
+"group": "Code"
+},
+"language-square": {
+"group": "Editing"
+},
+"lantern": {
+"group": "Religion"
+},
+"laptop": {
+"group": "Electronics"
+},
+"laptop-add": {
+"group": "Electronics"
+},
+"laptop-charging": {
+"group": "Electronics"
+},
+"laptop-check": {
+"group": "Electronics"
+},
+"laptop-cloud": {
+"group": "Electronics"
+},
+"laptop-issue": {
+"group": "Electronics"
+},
+"laptop-performance": {
+"group": "Electronics"
+},
+"laptop-phone-sync": {
+"group": "Electronics"
+},
+"laptop-programming": {
+"group": "Code"
+},
+"laptop-remove": {
+"group": "Electronics"
+},
+"laptop-settings": {
+"group": "Electronics"
+},
+"laptop-video": {
+"group": "Electronics"
+},
+"lasso-tool-01": {
+"group": "Editing"
+},
+"lasso-tool-02": {
+"group": "Editing"
+},
+"last-fm": {
+"group": "Brands"
+},
+"latitude": {
+"group": "Maps"
+},
+"laughing": {
+"group": "Emojis"
+},
+"laurel-wreath-01": {
+"group": "Achievements"
+},
+"laurel-wreath-02": {
+"group": "Achievements"
+},
+"laurel-wreath-first-01": {
+"group": "Achievements"
+},
+"laurel-wreath-first-02": {
+"group": "Achievements"
+},
+"laurel-wreath-left-01": {
+"group": "Achievements"
+},
+"laurel-wreath-left-02": {
+"group": "Achievements"
+},
+"laurel-wreath-left-03": {
+"group": "Achievements"
+},
+"laurel-wreath-right-01": {
+"group": "Achievements"
+},
+"laurel-wreath-right-02": {
+"group": "Achievements"
+},
+"laurel-wreath-right-03": {
+"group": "Achievements"
+},
+"layer-add": {
+"group": "Editing"
+},
+"layer-mask-01": {
+"group": "Editing"
+},
+"layer-mask-02": {
+"group": "Editing"
+},
+"layers-01": {
+"group": "Editing"
+},
+"layers-02": {
+"group": "Editing"
+},
+"layers-logo": {
+"group": "Brands"
+},
+"layout-01": {
+"group": "Layout"
+},
+"layout-02": {
+"group": "Layout"
+},
+"layout-03": {
+"group": "Layout"
+},
+"layout-04": {
+"group": "Layout"
+},
+"layout-05": {
+"group": "Layout"
+},
+"layout-06": {
+"group": "Layout"
+},
+"layout-07": {
+"group": "Layout"
+},
+"layout-2-column": {
+"group": "Layout"
+},
+"layout-2-row": {
+"group": "Layout"
+},
+"layout-3-column": {
+"group": "Layout"
+},
+"layout-3-row": {
+"group": "Layout"
+},
+"layout-bottom": {
+"group": "Layout"
+},
+"layout-grid": {
+"group": "Layout"
+},
+"layout-left": {
+"group": "Layout"
+},
+"layout-right": {
+"group": "Layout"
+},
+"layout-table-01": {
+"group": "Layout"
+},
+"layout-table-02": {
+"group": "Layout"
+},
+"layout-top": {
+"group": "Layout"
+},
+"leaf-01": {
+"group": "Power"
+},
+"leaf-02": {
+"group": "Power"
+},
+"leaf-03": {
+"group": "Power"
+},
+"leaf-04": {
+"group": "Power"
+},
+"leaving-geo-fence": {
+"group": "Maps"
+},
+"leetcode": {
+"group": "Brands"
+},
+"left-angle": {
+"group": "Math"
+},
+"left-to-right-block-quote": {
+"group": "Editing"
+},
+"left-to-right-list-bullet": {
+"group": "Editing"
+},
+"left-to-right-list-dash": {
+"group": "Editing"
+},
+"left-to-right-list-number": {
+"group": "Editing"
+},
+"left-to-right-list-star": {
+"group": "Editing"
+},
+"left-to-right-list-star-01": {
+"group": "Editing"
+},
+"left-to-right-list-triangle": {
+"group": "Editing"
+},
+"left-triangle": {
+"group": "Math"
+},
+"legal-01": {
+"group": "Law"
+},
+"legal-02": {
+"group": "Law"
+},
+"legal-document-01": {
+"group": "Law"
+},
+"legal-document-02": {
+"group": "Law"
+},
+"legal-hammer": {
+"group": "Law"
+},
+"less-than": {
+"group": "Math"
+},
+"less-than-circle": {
+"group": "Math"
+},
+"less-than-square": {
+"group": "Math"
+},
+"letter-spacing": {
+"group": "Editing"
+},
+"libraries": {
+"group": "Learning"
+},
+"library": {
+"group": "Learning"
+},
+"license": {
+"group": "Files"
+},
+"license-draft": {
+"group": "Files"
+},
+"license-maintenance": {
+"group": "Files"
+},
+"license-no": {
+"group": "Files"
+},
+"license-pin": {
+"group": "Files"
+},
+"license-third-party": {
+"group": "Files"
+},
+"lift-truck": {
+"group": "Travel"
+},
+"lighthouse": {
+"group": "Places"
+},
+"limit-order": {
+"group": "Shopping"
+},
+"limitation": {
+"group": "Business"
+},
+"line": {
+"group": "Brands"
+},
+"liner": {
+"group": "Motion"
+},
+"link-01": {
+"group": "Links"
+},
+"link-02": {
+"group": "Links"
+},
+"link-03": {
+"group": "Links"
+},
+"link-04": {
+"group": "Links"
+},
+"link-05": {
+"group": "Links"
+},
+"link-06": {
+"group": "Links"
+},
+"link-backward": {
+"group": "Links"
+},
+"link-circle": {
+"group": "Links"
+},
+"link-circle-02": {
+"group": "Links"
+},
+"link-forward": {
+"group": "Links"
+},
+"link-square-01": {
+"group": "Links"
+},
+"link-square-02": {
+"group": "Links"
+},
+"linkedin-01": {
+"group": "Brands"
+},
+"linkedin-02": {
+"group": "Brands"
+},
+"list-setting": {
+"group": "Preferences"
+},
+"list-view": {
+"group": "Editing"
+},
+"litecoin": {
+"group": "Cryptocurrency"
+},
+"live-streaming-01": {
+"group": "Connectivity"
+},
+"live-streaming-02": {
+"group": "Connectivity"
+},
+"live-streaming-03": {
+"group": "Connectivity"
+},
+"liver": {
+"group": "Healthcare"
+},
+"loading-01": {
+"group": "Cursor"
+},
+"loading-02": {
+"group": "Cursor"
+},
+"loading-03": {
+"group": "Cursor"
+},
+"loading-04": {
+"group": "Cursor"
+},
+"location-01": {
+"group": "Maps"
+},
+"location-02": {
+"group": "Maps"
+},
+"location-03": {
+"group": "Maps"
+},
+"location-04": {
+"group": "Maps"
+},
+"location-05": {
+"group": "Maps"
+},
+"location-06": {
+"group": "Maps"
+},
+"location-07": {
+"group": "Maps"
+},
+"location-08": {
+"group": "Maps"
+},
+"location-09": {
+"group": "Maps"
+},
+"location-10": {
+"group": "Maps"
+},
+"location-add-01": {
+"group": "Maps"
+},
+"location-add-02": {
+"group": "Maps"
+},
+"location-check-01": {
+"group": "Maps"
+},
+"location-check-02": {
+"group": "Maps"
+},
+"location-favourite-01": {
+"group": "Maps"
+},
+"location-favourite-02": {
+"group": "Maps"
+},
+"location-offline-01": {
+"group": "Maps"
+},
+"location-offline-02": {
+"group": "Maps"
+},
+"location-offline-03": {
+"group": "Maps"
+},
+"location-offline-04": {
+"group": "Maps"
+},
+"location-remove-01": {
+"group": "Maps"
+},
+"location-remove-02": {
+"group": "Maps"
+},
+"location-share-01": {
+"group": "Maps"
+},
+"location-share-02": {
+"group": "Maps"
+},
+"location-star-01": {
+"group": "Maps"
+},
+"location-star-02": {
+"group": "Maps"
+},
+"location-update-01": {
+"group": "Maps"
+},
+"location-update-02": {
+"group": "Maps"
+},
+"location-user-01": {
+"group": "Maps"
+},
+"location-user-02": {
+"group": "Maps"
+},
+"location-user-03": {
+"group": "Maps"
+},
+"location-user-04": {
+"group": "Maps"
+},
+"lock": {
+"group": "Protection"
+},
+"lock-computer": {
+"group": "Protection"
+},
+"lock-key": {
+"group": "Protection"
+},
+"lock-password": {
+"group": "Protection"
+},
+"lock-sync-01": {
+"group": "Protection"
+},
+"lock-sync-02": {
+"group": "Protection"
+},
+"locked": {
+"group": "Protection"
+},
+"locker": {
+"group": "Learning"
+},
+"locker-01": {
+"group": "Fitness"
+},
+"login-01": {
+"group": "Access"
+},
+"login-02": {
+"group": "Access"
+},
+"login-03": {
+"group": "Access"
+},
+"login-circle-01": {
+"group": "Access"
+},
+"login-circle-02": {
+"group": "Access"
+},
+"login-method": {
+"group": "Protection"
+},
+"login-square-01": {
+"group": "Access"
+},
+"login-square-02": {
+"group": "Access"
+},
+"logout-01": {
+"group": "Access"
+},
+"logout-02": {
+"group": "Access"
+},
+"logout-03": {
+"group": "Access"
+},
+"logout-04": {
+"group": "Access"
+},
+"logout-05": {
+"group": "Access"
+},
+"logout-circle-01": {
+"group": "Access"
+},
+"logout-circle-02": {
+"group": "Access"
+},
+"logout-square-01": {
+"group": "Access"
+},
+"logout-square-02": {
+"group": "Access"
+},
+"lollipop": {
+"group": "Food & Beverage"
+},
+"long-sleeve-shirt": {
+"group": "Fashion"
+},
+"longitude": {
+"group": "Maps"
+},
+"look-bottom": {
+"group": "Emojis"
+},
+"look-left": {
+"group": "Emojis"
+},
+"look-right": {
+"group": "Emojis"
+},
+"look-top": {
+"group": "Emojis"
+},
+"loom": {
+"group": "Brands"
+},
+"lottiefiles": {
+"group": "Brands"
+},
+"love-korean-finger": {
+"group": "Gestures"
+},
+"low-signal": {
+"group": "Connectivity"
+},
+"loyalty-card": {
+"group": "Shopping"
+},
+"luggage-01": {
+"group": "Business"
+},
+"luggage-02": {
+"group": "Business"
+},
+"lungs": {
+"group": "Healthcare"
+},
+"machine-robot": {
+"group": "AI"
+},
+"magic-wand-01": {
+"group": "Editing"
+},
+"magic-wand-02": {
+"group": "Editing"
+},
+"magic-wand-03": {
+"group": "Editing"
+},
+"magic-wand-04": {
+"group": "AI"
+},
+"magnet": {
+"group": "Tech"
+},
+"magnet-01": {
+"group": "Power"
+},
+"magnet-02": {
+"group": "Power"
+},
+"mail-01": {
+"group": "Communication"
+},
+"mail-02": {
+"group": "Communication"
+},
+"mail-account-01": {
+"group": "Communication"
+},
+"mail-account-02": {
+"group": "Communication"
+},
+"mail-add-01": {
+"group": "Communication"
+},
+"mail-add-02": {
+"group": "Communication"
+},
+"mail-at-sign-01": {
+"group": "Communication"
+},
+"mail-at-sign-02": {
+"group": "Communication"
+},
+"mail-block-01": {
+"group": "Communication"
+},
+"mail-block-02": {
+"group": "Communication"
+},
+"mail-download-01": {
+"group": "Communication"
+},
+"mail-edit-01": {
+"group": "Communication"
+},
+"mail-edit-02": {
+"group": "Communication"
+},
+"mail-lock-01": {
+"group": "Communication"
+},
+"mail-lock-02": {
+"group": "Communication"
+},
+"mail-love-01": {
+"group": "Communication"
+},
+"mail-love-02": {
+"group": "Communication"
+},
+"mail-minus-01": {
+"group": "Communication"
+},
+"mail-minus-02": {
+"group": "Communication"
+},
+"mail-open": {
+"group": "Communication"
+},
+"mail-open-01": {
+"group": "Communication"
+},
+"mail-open-02": {
+"group": "Communication"
+},
+"mail-open-love": {
+"group": "Communication"
+},
+"mail-receive-01": {
+"group": "Communication"
+},
+"mail-receive-02": {
+"group": "Communication"
+},
+"mail-remove-01": {
+"group": "Communication"
+},
+"mail-remove-02": {
+"group": "Communication"
+},
+"mail-reply-01": {
+"group": "Communication"
+},
+"mail-reply-02": {
+"group": "Communication"
+},
+"mail-reply-all-01": {
+"group": "Communication"
+},
+"mail-reply-all-02": {
+"group": "Communication"
+},
+"mail-search-01": {
+"group": "Communication"
+},
+"mail-search-02": {
+"group": "Communication"
+},
+"mail-secure-01": {
+"group": "Communication"
+},
+"mail-secure-02": {
+"group": "Communication"
+},
+"mail-send-01": {
+"group": "Communication"
+},
+"mail-send-02": {
+"group": "Communication"
+},
+"mail-setting-01": {
+"group": "Communication"
+},
+"mail-setting-02": {
+"group": "Communication"
+},
+"mail-unlock-01": {
+"group": "Communication"
+},
+"mail-unlock-02": {
+"group": "Communication"
+},
+"mail-upload-01": {
+"group": "Communication"
+},
+"mail-upload-02": {
+"group": "Communication"
+},
+"mail-validation-01": {
+"group": "Verification"
+},
+"mail-validation-02": {
+"group": "Verification"
+},
+"mail-voice-01": {
+"group": "Communication"
+},
+"mail-voice-02": {
+"group": "Communication"
+},
+"mailbox": {
+"group": "Communication"
+},
+"mailbox-01": {
+"group": "Communication"
+},
+"majdoul-tower": {
+"group": "Saudi Culture"
+},
+"makkah": {
+"group": "Saudi Culture"
+},
+"makkah-gate": {
+"group": "Saudi Culture"
+},
+"male-02": {
+"group": "People"
+},
+"male-symbol": {
+"group": "People"
+},
+"man": {
+"group": "People"
+},
+"man-woman": {
+"group": "People"
+},
+"manager": {
+"group": "Business"
+},
+"map-pin": {
+"group": "Maps"
+},
+"map-pinpoint-01": {
+"group": "Maps"
+},
+"map-pinpoint-02": {
+"group": "Maps"
+},
+"maping": {
+"group": "Maps"
+},
+"maps": {
+"group": "Maps"
+},
+"maps-circle-01": {
+"group": "Maps"
+},
+"maps-circle-02": {
+"group": "Maps"
+},
+"maps-editing": {
+"group": "Maps"
+},
+"maps-global-01": {
+"group": "Maps"
+},
+"maps-global-02": {
+"group": "Maps"
+},
+"maps-location-01": {
+"group": "Maps"
+},
+"maps-location-02": {
+"group": "Maps"
+},
+"maps-off": {
+"group": "Maps"
+},
+"maps-refresh": {
+"group": "Maps"
+},
+"maps-search": {
+"group": "Maps"
+},
+"maps-square-01": {
+"group": "Maps"
+},
+"maps-square-02": {
+"group": "Maps"
+},
+"market-analysis": {
+"group": "Cryptocurrency"
+},
+"market-order": {
+"group": "Shopping"
+},
+"marketing": {
+"group": "Shopping"
+},
+"mask": {
+"group": "Healthcare"
+},
+"mask-love": {
+"group": "Healthcare"
+},
+"master-card": {
+"group": "Business"
+},
+"mastodon": {
+"group": "Brands"
+},
+"matches": {
+"group": "Cooking"
+},
+"material-and-texture": {
+"group": "Editing"
+},
+"math": {
+"group": "Learning"
+},
+"matrix": {
+"group": "Math"
+},
+"maximize-01": {
+"group": "Gestures"
+},
+"maximize-02": {
+"group": "Gestures"
+},
+"maximize-03": {
+"group": "Gestures"
+},
+"maximize-04": {
+"group": "Gestures"
+},
+"maximize-screen": {
+"group": "Editing"
+},
+"mayan-pyramid": {
+"group": "Places"
+},
+"maze": {
+"group": "Games & Sports"
+},
+"medal-01": {
+"group": "Achievements"
+},
+"medal-02": {
+"group": "Achievements"
+},
+"medal-03": {
+"group": "Achievements"
+},
+"medal-04": {
+"group": "Achievements"
+},
+"medal-05": {
+"group": "Achievements"
+},
+"medal-06": {
+"group": "Achievements"
+},
+"medal-07": {
+"group": "Achievements"
+},
+"medal-first-place": {
+"group": "Achievements"
+},
+"medal-second-place": {
+"group": "Achievements"
+},
+"medal-third-place": {
+"group": "Achievements"
+},
+"medical-file": {
+"group": "Healthcare"
+},
+"medical-mask": {
+"group": "Emojis"
+},
+"medicine-01": {
+"group": "Healthcare"
+},
+"medicine-02": {
+"group": "Healthcare"
+},
+"medicine-bottle-01": {
+"group": "Healthcare"
+},
+"medicine-bottle-02": {
+"group": "Healthcare"
+},
+"medicine-syrup": {
+"group": "Healthcare"
+},
+"medina": {
+"group": "Saudi Culture"
+},
+"medium": {
+"group": "Brands"
+},
+"medium-signal": {
+"group": "Connectivity"
+},
+"medium-square": {
+"group": "Brands"
+},
+"meeting-room": {
+"group": "Business"
+},
+"megaphone-01": {
+"group": "Electronics"
+},
+"megaphone-02": {
+"group": "Electronics"
+},
+"megaphone-03": {
+"group": "Business"
+},
+"meh": {
+"group": "Emojis"
+},
+"mentor": {
+"group": "Learning"
+},
+"mentoring": {
+"group": "Learning"
+},
+"menu-01": {
+"group": "Menu"
+},
+"menu-02": {
+"group": "Menu"
+},
+"menu-03": {
+"group": "Menu"
+},
+"menu-04": {
+"group": "Menu"
+},
+"menu-05": {
+"group": "Menu"
+},
+"menu-06": {
+"group": "Menu"
+},
+"menu-07": {
+"group": "Menu"
+},
+"menu-08": {
+"group": "Menu"
+},
+"menu-09": {
+"group": "Menu"
+},
+"menu-10": {
+"group": "Menu"
+},
+"menu-11": {
+"group": "Menu"
+},
+"menu-circle": {
+"group": "Menu"
+},
+"menu-collapse": {
+"group": "Menu"
+},
+"menu-restaurant": {
+"group": "Business"
+},
+"menu-square": {
+"group": "Menu"
+},
+"menu-two-line": {
+"group": "Menu"
+},
+"mesbah": {
+"group": "Saudi Culture"
+},
+"message-01": {
+"group": "Communication"
+},
+"message-02": {
+"group": "Communication"
+},
+"message-add-01": {
+"group": "Communication"
+},
+"message-add-02": {
+"group": "Communication"
+},
+"message-blocked": {
+"group": "Communication"
+},
+"message-cancel-01": {
+"group": "Communication"
+},
+"message-cancel-02": {
+"group": "Communication"
+},
+"message-delay-01": {
+"group": "Communication"
+},
+"message-delay-02": {
+"group": "Communication"
+},
+"message-done-01": {
+"group": "Communication"
+},
+"message-done-02": {
+"group": "Communication"
+},
+"message-download-01": {
+"group": "Communication"
+},
+"message-download-02": {
+"group": "Communication"
+},
+"message-edit-01": {
+"group": "Communication"
+},
+"message-edit-02": {
+"group": "Communication"
+},
+"message-favourite-01": {
+"group": "Communication"
+},
+"message-favourite-02": {
+"group": "Communication"
+},
+"message-incoming-01": {
+"group": "Communication"
+},
+"message-incoming-02": {
+"group": "Communication"
+},
+"message-lock-01": {
+"group": "Communication"
+},
+"message-lock-02": {
+"group": "Communication"
+},
+"message-multiple-01": {
+"group": "Communication"
+},
+"message-multiple-02": {
+"group": "Communication"
+},
+"message-notification-01": {
+"group": "Communication"
+},
+"message-notification-02": {
+"group": "Communication"
+},
+"message-outgoing-01": {
+"group": "Communication"
+},
+"message-outgoing-02": {
+"group": "Communication"
+},
+"message-preview-01": {
+"group": "Communication"
+},
+"message-preview-02": {
+"group": "Communication"
+},
+"message-programming": {
+"group": "Code"
+},
+"message-question": {
+"group": "Communication"
+},
+"message-search-01": {
+"group": "Communication"
+},
+"message-search-02": {
+"group": "Communication"
+},
+"message-secure-01": {
+"group": "Communication"
+},
+"message-secure-02": {
+"group": "Communication"
+},
+"message-translate": {
+"group": "Communication"
+},
+"message-unlock-01": {
+"group": "Communication"
+},
+"message-unlock-02": {
+"group": "Communication"
+},
+"message-upload-01": {
+"group": "Communication"
+},
+"message-upload-02": {
+"group": "Communication"
+},
+"message-user-01": {
+"group": "Communication"
+},
+"message-user-02": {
+"group": "Communication"
+},
+"messenger": {
+"group": "Brands"
+},
+"meta": {
+"group": "Brands"
+},
+"metro": {
+"group": "Travel"
+},
+"mic-01": {
+"group": "Playback"
+},
+"mic-02": {
+"group": "Playback"
+},
+"mic-off-01": {
+"group": "Playback"
+},
+"mic-off-02": {
+"group": "Playback"
+},
+"microscope": {
+"group": "Business"
+},
+"microsoft": {
+"group": "Brands"
+},
+"microsoft-admin": {
+"group": "Protection"
+},
+"microwave": {
+"group": "Cooking"
+},
+"milk-bottle": {
+"group": "Food & Beverage"
+},
+"milk-carton": {
+"group": "Food & Beverage"
+},
+"milk-coconut": {
+"group": "Food & Beverage"
+},
+"milk-oat": {
+"group": "Food & Beverage"
+},
+"minimize-01": {
+"group": "Gestures"
+},
+"minimize-02": {
+"group": "Gestures"
+},
+"minimize-03": {
+"group": "Gestures"
+},
+"minimize-04": {
+"group": "Gestures"
+},
+"minimize-screen": {
+"group": "Editing"
+},
+"mining-01": {
+"group": "Cryptocurrency"
+},
+"mining-02": {
+"group": "Cryptocurrency"
+},
+"mining-03": {
+"group": "Cryptocurrency"
+},
+"minus-plus-01": {
+"group": "Math"
+},
+"minus-plus-02": {
+"group": "Math"
+},
+"minus-plus-circle-01": {
+"group": "Math"
+},
+"minus-plus-circle-02": {
+"group": "Math"
+},
+"minus-plus-square-01": {
+"group": "Math"
+},
+"minus-plus-square-02": {
+"group": "Math"
+},
+"minus-sign": {
+"group": "Math"
+},
+"minus-sign-circle": {
+"group": "Math"
+},
+"minus-sign-square": {
+"group": "Math"
+},
+"mirror": {
+"group": "Furniture"
+},
+"mirroring-screen": {
+"group": "Electronics"
+},
+"mixer": {
+"group": "Cooking"
+},
+"mobile-navigator-01": {
+"group": "Maps"
+},
+"mobile-navigator-02": {
+"group": "Maps"
+},
+"mobile-programming-01": {
+"group": "Code"
+},
+"mobile-programming-02": {
+"group": "Code"
+},
+"mobile-protection": {
+"group": "Protection"
+},
+"mobile-security": {
+"group": "Protection"
+},
+"mochi": {
+"group": "Food & Beverage"
+},
+"modern-tv": {
+"group": "Electronics"
+},
+"modern-tv-4-k": {
+"group": "Electronics"
+},
+"modern-tv-issue": {
+"group": "Electronics"
+},
+"molecules": {
+"group": "Tech"
+},
+"mollie": {
+"group": "Brands"
+},
+"monas": {
+"group": "Places"
+},
+"money-01": {
+"group": "Business"
+},
+"money-02": {
+"group": "Business"
+},
+"money-03": {
+"group": "Business"
+},
+"money-04": {
+"group": "Business"
+},
+"money-add-01": {
+"group": "Business"
+},
+"money-add-02": {
+"group": "Business"
+},
+"money-bag-01": {
+"group": "Business"
+},
+"money-bag-02": {
+"group": "Business"
+},
+"money-exchange-01": {
+"group": "Business"
+},
+"money-exchange-02": {
+"group": "Business"
+},
+"money-exchange-03": {
+"group": "Business"
+},
+"money-not-found-01": {
+"group": "Business"
+},
+"money-not-found-02": {
+"group": "Business"
+},
+"money-not-found-03": {
+"group": "Business"
+},
+"money-not-found-04": {
+"group": "Business"
+},
+"money-receive-01": {
+"group": "Business"
+},
+"money-receive-02": {
+"group": "Business"
+},
+"money-receive-circle": {
+"group": "Business"
+},
+"money-receive-flow-01": {
+"group": "Business"
+},
+"money-receive-flow-02": {
+"group": "Business"
+},
+"money-receive-square": {
+"group": "Business"
+},
+"money-remove-01": {
+"group": "Business"
+},
+"money-remove-02": {
+"group": "Business"
+},
+"money-safe": {
+"group": "Business"
+},
+"money-saving-jar": {
+"group": "Business"
+},
+"money-security": {
+"group": "Business"
+},
+"money-send-01": {
+"group": "Business"
+},
+"money-send-02": {
+"group": "Business"
+},
+"money-send-circle": {
+"group": "Business"
+},
+"money-send-flow-01": {
+"group": "Business"
+},
+"money-send-flow-02": {
+"group": "Business"
+},
+"money-send-square": {
+"group": "Business"
+},
+"monocle": {
+"group": "Fashion"
+},
+"monocle-01": {
+"group": "Emojis"
+},
+"monster": {
+"group": "Space"
+},
+"moon": {
+"group": "Space"
+},
+"moon-01": {
+"group": "Learning"
+},
+"moon-02": {
+"group": "Weather"
+},
+"moon-angled-rain-zap": {
+"group": "Weather"
+},
+"moon-cloud": {
+"group": "Weather"
+},
+"moon-cloud-angled-rain": {
+"group": "Weather"
+},
+"moon-cloud-angled-zap": {
+"group": "Weather"
+},
+"moon-cloud-big-rain": {
+"group": "Weather"
+},
+"moon-cloud-fast-wind": {
+"group": "Weather"
+},
+"moon-cloud-hailstone": {
+"group": "Weather"
+},
+"moon-cloud-little-rain": {
+"group": "Weather"
+},
+"moon-cloud-little-snow": {
+"group": "Weather"
+},
+"moon-cloud-mid-rain": {
+"group": "Weather"
+},
+"moon-cloud-mid-snow": {
+"group": "Weather"
+},
+"moon-cloud-slow-wind": {
+"group": "Weather"
+},
+"moon-cloud-snow": {
+"group": "Weather"
+},
+"moon-eclipse": {
+"group": "Weather"
+},
+"moon-fast-wind": {
+"group": "Weather"
+},
+"moon-landing": {
+"group": "Space"
+},
+"moon-slow-wind": {
+"group": "Weather"
+},
+"moonset": {
+"group": "Weather"
+},
+"more": {
+"group": "Preferences"
+},
+"more-01": {
+"group": "Menu"
+},
+"more-02": {
+"group": "Menu"
+},
+"more-03": {
+"group": "Menu"
+},
+"more-horizontal": {
+"group": "Menu"
+},
+"more-horizontal-circle-01": {
+"group": "Menu"
+},
+"more-horizontal-circle-02": {
+"group": "Menu"
+},
+"more-horizontal-square-01": {
+"group": "Menu"
+},
+"more-horizontal-square-02": {
+"group": "Menu"
+},
+"more-or-less": {
+"group": "Math"
+},
+"more-or-less-circle": {
+"group": "Math"
+},
+"more-or-less-square": {
+"group": "Math"
+},
+"more-vertical": {
+"group": "Menu"
+},
+"more-vertical-circle-01": {
+"group": "Menu"
+},
+"more-vertical-circle-02": {
+"group": "Menu"
+},
+"more-vertical-square-01": {
+"group": "Menu"
+},
+"more-vertical-square-02": {
+"group": "Menu"
+},
+"mortar": {
+"group": "Healthcare"
+},
+"mortarboard-01": {
+"group": "Learning"
+},
+"mortarboard-02": {
+"group": "Learning"
+},
+"mosque-01": {
+"group": "Religion"
+},
+"mosque-02": {
+"group": "Religion"
+},
+"mosque-03": {
+"group": "Places"
+},
+"mosque-04": {
+"group": "Places"
+},
+"mosque-05": {
+"group": "Places"
+},
+"mosque-location": {
+"group": "Religion"
+},
+"motion-01": {
+"group": "Motion"
+},
+"motion-02": {
+"group": "Motion"
+},
+"motorbike-01": {
+"group": "Travel"
+},
+"motorbike-02": {
+"group": "Travel"
+},
+"mountain": {
+"group": "Power"
+},
+"mouse-01": {
+"group": "Cursor"
+},
+"mouse-02": {
+"group": "Cursor"
+},
+"mouse-03": {
+"group": "Cursor"
+},
+"mouse-04": {
+"group": "Cursor"
+},
+"mouse-05": {
+"group": "Cursor"
+},
+"mouse-06": {
+"group": "Cursor"
+},
+"mouse-07": {
+"group": "Cursor"
+},
+"mouse-08": {
+"group": "Cursor"
+},
+"mouse-09": {
+"group": "Cursor"
+},
+"mouse-10": {
+"group": "Cursor"
+},
+"mouse-11": {
+"group": "Cursor"
+},
+"mouse-12": {
+"group": "Cursor"
+},
+"mouse-13": {
+"group": "Cursor"
+},
+"mouse-14": {
+"group": "Cursor"
+},
+"mouse-15": {
+"group": "Cursor"
+},
+"mouse-16": {
+"group": "Cursor"
+},
+"mouse-17": {
+"group": "Cursor"
+},
+"mouse-18": {
+"group": "Cursor"
+},
+"mouse-19": {
+"group": "Cursor"
+},
+"mouse-20": {
+"group": "Cursor"
+},
+"mouse-21": {
+"group": "Cursor"
+},
+"mouse-22": {
+"group": "Electronics"
+},
+"mouse-23": {
+"group": "Electronics"
+},
+"mouse-left-click-01": {
+"group": "Cursor"
+},
+"mouse-left-click-02": {
+"group": "Cursor"
+},
+"mouse-left-click-03": {
+"group": "Cursor"
+},
+"mouse-left-click-04": {
+"group": "Cursor"
+},
+"mouse-left-click-05": {
+"group": "Cursor"
+},
+"mouse-left-click-06": {
+"group": "Cursor"
+},
+"mouse-right-click-01": {
+"group": "Cursor"
+},
+"mouse-right-click-02": {
+"group": "Cursor"
+},
+"mouse-right-click-03": {
+"group": "Cursor"
+},
+"mouse-right-click-04": {
+"group": "Cursor"
+},
+"mouse-right-click-05": {
+"group": "Cursor"
+},
+"mouse-right-click-06": {
+"group": "Cursor"
+},
+"mouse-scroll-01": {
+"group": "Cursor"
+},
+"mouse-scroll-02": {
+"group": "Cursor"
+},
+"move": {
+"group": "Cursor"
+},
+"move-01": {
+"group": "Gestures"
+},
+"move-02": {
+"group": "Gestures"
+},
+"move-bottom": {
+"group": "Motion"
+},
+"move-left": {
+"group": "Motion"
+},
+"move-right": {
+"group": "Motion"
+},
+"move-to": {
+"group": "Editing"
+},
+"move-top": {
+"group": "Motion"
+},
+"mp-3-01": {
+"group": "Files"
+},
+"mp-3-02": {
+"group": "Files"
+},
+"mp-4-01": {
+"group": "Files"
+},
+"mp-4-02": {
+"group": "Files"
+},
+"mubkhara-01": {
+"group": "Saudi Culture"
+},
+"mubkhara-02": {
+"group": "Community Icons"
+},
+"mubkhara-03": {
+"group": "Community Icons"
+},
+"muhammad": {
+"group": "Religion"
+},
+"multiplication-sign": {
+"group": "Math"
+},
+"multiplication-sign-circle": {
+"group": "Math"
+},
+"multiplication-sign-square": {
+"group": "Math"
+},
+"mushroom": {
+"group": "Food & Beverage"
+},
+"mushroom-01": {
+"group": "Games & Sports"
+},
+"music-note-01": {
+"group": "Playback"
+},
+"music-note-02": {
+"group": "Playback"
+},
+"music-note-03": {
+"group": "Playback"
+},
+"music-note-04": {
+"group": "Playback"
+},
+"music-note-square-01": {
+"group": "Playback"
+},
+"music-note-square-02": {
+"group": "Playback"
+},
+"muslim": {
+"group": "Religion"
+},
+"mute": {
+"group": "Emojis"
+},
+"mymind": {
+"group": "Brands"
+},
+"n-th-root": {
+"group": "Math"
+},
+"n-th-root-circle": {
+"group": "Math"
+},
+"n-th-root-square": {
+"group": "Math"
+},
+"najran-heritage": {
+"group": "Saudi Culture"
+},
+"nakhlah": {
+"group": "Community Icons"
+},
+"nano-technology": {
+"group": "Tech"
+},
+"napkins-01": {
+"group": "Cooking"
+},
+"napkins-02": {
+"group": "Cooking"
+},
+"natural-food": {
+"group": "Food & Beverage"
+},
+"navigation-01": {
+"group": "Cursor"
+},
+"navigation-02": {
+"group": "Cursor"
+},
+"navigation-03": {
+"group": "Maps"
+},
+"navigation-04": {
+"group": "Maps"
+},
+"navigation-05": {
+"group": "Maps"
+},
+"navigator-01": {
+"group": "Maps"
+},
+"navigator-02": {
+"group": "Maps"
+},
+"necklace": {
+"group": "Fashion"
+},
+"nerd": {
+"group": "Emojis"
+},
+"neural-network": {
+"group": "AI"
+},
+"neutral": {
+"group": "Emojis"
+},
+"new-job": {
+"group": "Business"
+},
+"new-office": {
+"group": "Business"
+},
+"new-releases": {
+"group": "Achievements"
+},
+"new-twitter": {
+"group": "Brands"
+},
+"new-twitter-ellipse": {
+"group": "Brands"
+},
+"new-twitter-rectangle": {
+"group": "Brands"
+},
+"news": {
+"group": "Business"
+},
+"news-01": {
+"group": "Files"
+},
+"next": {
+"group": "Playback"
+},
+"nike": {
+"group": "Brands"
+},
+"nintendo": {
+"group": "Games & Sports"
+},
+"nintendo-switch": {
+"group": "Games & Sports"
+},
+"niqab": {
+"group": "Religion"
+},
+"no-internet": {
+"group": "Connectivity"
+},
+"no-meeting-room": {
+"group": "Business"
+},
+"no-signal": {
+"group": "Connectivity"
+},
+"node-add": {
+"group": "Structure"
+},
+"node-edit": {
+"group": "Structure"
+},
+"node-move-down": {
+"group": "Structure"
+},
+"node-move-up": {
+"group": "Structure"
+},
+"node-remove": {
+"group": "Structure"
+},
+"noodles": {
+"group": "Food & Beverage"
+},
+"nose": {
+"group": "Healthcare"
+},
+"not-equal-sign": {
+"group": "Math"
+},
+"not-equal-sign-circle": {
+"group": "Math"
+},
+"not-equal-sign-square": {
+"group": "Math"
+},
+"note": {
+"group": "Learning"
+},
+"note-01": {
+"group": "Notes & Tasks"
+},
+"note-02": {
+"group": "Notes & Tasks"
+},
+"note-03": {
+"group": "Notes & Tasks"
+},
+"note-04": {
+"group": "Notes & Tasks"
+},
+"note-05": {
+"group": "Notes & Tasks"
+},
+"note-add": {
+"group": "Notes & Tasks"
+},
+"note-done": {
+"group": "Notes & Tasks"
+},
+"note-edit": {
+"group": "Notes & Tasks"
+},
+"note-remove": {
+"group": "Notes & Tasks"
+},
+"notebook": {
+"group": "Notes & Tasks"
+},
+"notebook-01": {
+"group": "Learning"
+},
+"notebook-02": {
+"group": "Learning"
+},
+"notification-01": {
+"group": "Alerts"
+},
+"notification-02": {
+"group": "Alerts"
+},
+"notification-03": {
+"group": "Alerts"
+},
+"notification-block-01": {
+"group": "Alerts"
+},
+"notification-block-02": {
+"group": "Alerts"
+},
+"notification-block-03": {
+"group": "Alerts"
+},
+"notification-bubble": {
+"group": "Alerts"
+},
+"notification-circle": {
+"group": "Alerts"
+},
+"notification-off-01": {
+"group": "Alerts"
+},
+"notification-off-02": {
+"group": "Alerts"
+},
+"notification-off-03": {
+"group": "Alerts"
+},
+"notification-snooze-01": {
+"group": "Alerts"
+},
+"notification-snooze-02": {
+"group": "Alerts"
+},
+"notification-snooze-03": {
+"group": "Alerts"
+},
+"notification-square": {
+"group": "Alerts"
+},
+"notion-01": {
+"group": "Brands"
+},
+"notion-02": {
+"group": "Brands"
+},
+"npm": {
+"group": "Brands"
+},
+"nuclear-power": {
+"group": "Power"
+},
+"nut": {
+"group": "Food & Beverage"
+},
+"obtuse": {
+"group": "Math"
+},
+"octagon": {
+"group": "Math"
+},
+"octopus": {
+"group": "Food & Beverage"
+},
+"office": {
+"group": "Business"
+},
+"office-365": {
+"group": "Brands"
+},
+"office-chair": {
+"group": "Furniture"
+},
+"oil": {
+"group": "Saudi Culture"
+},
+"oil-barrel": {
+"group": "Power"
+},
+"ok-finger": {
+"group": "Gestures"
+},
+"olympic-torch": {
+"group": "Games & Sports"
+},
+"online-learning-01": {
+"group": "Learning"
+},
+"online-learning-02": {
+"group": "Learning"
+},
+"online-learning-03": {
+"group": "Learning"
+},
+"online-learning-04": {
+"group": "Learning"
+},
+"open-caption": {
+"group": "Media Capture"
+},
+"option": {
+"group": "Editing"
+},
+"orange": {
+"group": "Food & Beverage"
+},
+"orbit-01": {
+"group": "Space"
+},
+"orbit-02": {
+"group": "Space"
+},
+"organic-food": {
+"group": "Food & Beverage"
+},
+"orthogonal-edge": {
+"group": "Editing"
+},
+"oud": {
+"group": "Saudi Culture"
+},
+"oval": {
+"group": "Shapes"
+},
+"oven": {
+"group": "Cooking"
+},
+"package": {
+"group": "Shopping"
+},
+"package-02": {
+"group": "Shopping"
+},
+"package-03": {
+"group": "Shopping"
+},
+"package-add": {
+"group": "Shopping"
+},
+"package-delivered": {
+"group": "Shopping"
+},
+"package-dimensions-01": {
+"group": "Shopping"
+},
+"package-dimensions-02": {
+"group": "Shopping"
+},
+"package-moving": {
+"group": "Shopping"
+},
+"package-open": {
+"group": "Shopping"
+},
+"package-out-of-stock": {
+"group": "Shopping"
+},
+"package-process": {
+"group": "Shopping"
+},
+"package-receive": {
+"group": "Shopping"
+},
+"package-remove": {
+"group": "Shopping"
+},
+"package-search": {
+"group": "Shopping"
+},
+"package-sent": {
+"group": "Shopping"
+},
+"packaging": {
+"group": "Shopping"
+},
+"pacman-01": {
+"group": "Games & Sports"
+},
+"pacman-02": {
+"group": "Games & Sports"
+},
+"paella": {
+"group": "Food & Beverage"
+},
+"paint-board": {
+"group": "Learning"
+},
+"paint-brush-01": {
+"group": "Editing"
+},
+"paint-brush-02": {
+"group": "Editing"
+},
+"paint-brush-03": {
+"group": "Editing"
+},
+"paint-brush-04": {
+"group": "Editing"
+},
+"paint-bucket": {
+"group": "Editing"
+},
+"pan-01": {
+"group": "Cooking"
+},
+"pan-02": {
+"group": "Cooking"
+},
+"pan-03": {
+"group": "Cooking"
+},
+"parabola-01": {
+"group": "Math"
+},
+"parabola-02": {
+"group": "Math"
+},
+"parabola-03": {
+"group": "Math"
+},
+"paragliding": {
+"group": "Games & Sports"
+},
+"paragraph": {
+"group": "Editing"
+},
+"paragraph-bullets-point-01": {
+"group": "Editing"
+},
+"paragraph-bullets-point-02": {
+"group": "Editing"
+},
+"paragraph-spacing": {
+"group": "Editing"
+},
+"parallelogram": {
+"group": "Math"
+},
+"parking-area-circle": {
+"group": "Travel"
+},
+"parking-area-square": {
+"group": "Travel"
+},
+"party": {
+"group": "Business"
+},
+"passport": {
+"group": "Business"
+},
+"passport-01": {
+"group": "Law"
+},
+"passport-expired": {
+"group": "Business"
+},
+"passport-valid": {
+"group": "Business"
+},
+"password-validation": {
+"group": "Verification"
+},
+"path": {
+"group": "Brands"
+},
+"pathfinder-crop": {
+"group": "Editing"
+},
+"pathfinder-divide": {
+"group": "Editing"
+},
+"pathfinder-exclude": {
+"group": "Editing"
+},
+"pathfinder-intersect": {
+"group": "Editing"
+},
+"pathfinder-merge": {
+"group": "Editing"
+},
+"pathfinder-minus-back": {
+"group": "Editing"
+},
+"pathfinder-minus-front": {
+"group": "Editing"
+},
+"pathfinder-outline": {
+"group": "Editing"
+},
+"pathfinder-trim": {
+"group": "Editing"
+},
+"pathfinder-unite": {
+"group": "Editing"
+},
+"patient": {
+"group": "Healthcare"
+},
+"patio": {
+"group": "Places"
+},
+"pause": {
+"group": "Playback"
+},
+"pause-circle": {
+"group": "Playback"
+},
+"pavilon": {
+"group": "Places"
+},
+"pay-by-check": {
+"group": "Business"
+},
+"payment-01": {
+"group": "Business"
+},
+"payment-02": {
+"group": "Business"
+},
+"payment-success-01": {
+"group": "Business"
+},
+"payment-success-02": {
+"group": "Business"
+},
+"payoneer": {
+"group": "Brands"
+},
+"paypal": {
+"group": "Brands"
+},
+"pdf-01": {
+"group": "Files"
+},
+"pdf-02": {
+"group": "Files"
+},
+"peer-to-peer-01": {
+"group": "Cryptocurrency"
+},
+"peer-to-peer-02": {
+"group": "Cryptocurrency"
+},
+"peer-to-peer-03": {
+"group": "Cryptocurrency"
+},
+"pen-01": {
+"group": "Editing"
+},
+"pen-02": {
+"group": "Editing"
+},
+"pen-connect-bluetooth": {
+"group": "Electronics"
+},
+"pen-connect-usb": {
+"group": "Electronics"
+},
+"pen-connect-wifi": {
+"group": "Electronics"
+},
+"pen-tool-01": {
+"group": "Editing"
+},
+"pen-tool-02": {
+"group": "Editing"
+},
+"pen-tool-03": {
+"group": "Editing"
+},
+"pen-tool-add": {
+"group": "Editing"
+},
+"pen-tool-minus": {
+"group": "Editing"
+},
+"pencil": {
+"group": "Learning"
+},
+"pencil-edit-01": {
+"group": "Editing"
+},
+"pencil-edit-02": {
+"group": "Editing"
+},
+"pendulum": {
+"group": "Tech"
+},
+"pensive": {
+"group": "Emojis"
+},
+"pentagon": {
+"group": "Shapes"
+},
+"pentagon-01": {
+"group": "Math"
+},
+"percent": {
+"group": "Math"
+},
+"percent-circle": {
+"group": "Math"
+},
+"percent-square": {
+"group": "Math"
+},
+"perfume": {
+"group": "Fashion"
+},
+"periscope": {
+"group": "Brands"
+},
+"permanent-job": {
+"group": "Business"
+},
+"perplexity-ai": {
+"group": "AI"
+},
+"perspective": {
+"group": "Editing"
+},
+"petals-01": {
+"group": "Community Icons"
+},
+"petals-02": {
+"group": "Community Icons"
+},
+"petals-03": {
+"group": "Community Icons"
+},
+"petrol-pump": {
+"group": "Travel"
+},
+"pexels": {
+"group": "Brands"
+},
+"phone-off-01": {
+"group": "Electronics"
+},
+"phone-off-02": {
+"group": "Electronics"
+},
+"php": {
+"group": "Code"
+},
+"physics": {
+"group": "Learning"
+},
+"pi": {
+"group": "Math"
+},
+"pi-circle": {
+"group": "Math"
+},
+"pi-square": {
+"group": "Math"
+},
+"picasa": {
+"group": "Brands"
+},
+"pickup-01": {
+"group": "Travel"
+},
+"pickup-02": {
+"group": "Travel"
+},
+"picture-in-picture-exit": {
+"group": "Editing"
+},
+"picture-in-picture-on": {
+"group": "Editing"
+},
+"pie": {
+"group": "Food & Beverage"
+},
+"pie-chart": {
+"group": "Business"
+},
+"pie-chart-01": {
+"group": "Business"
+},
+"pie-chart-02": {
+"group": "Business"
+},
+"pie-chart-03": {
+"group": "Business"
+},
+"pie-chart-04": {
+"group": "Business"
+},
+"pie-chart-05": {
+"group": "Business"
+},
+"pie-chart-06": {
+"group": "Business"
+},
+"pie-chart-07": {
+"group": "Business"
+},
+"pie-chart-08": {
+"group": "Business"
+},
+"pie-chart-09": {
+"group": "Business"
+},
+"pie-chart-square": {
+"group": "Business"
+},
+"pin": {
+"group": "Maps"
+},
+"pin-02": {
+"group": "Business"
+},
+"pin-code": {
+"group": "Code"
+},
+"pin-location-01": {
+"group": "Maps"
+},
+"pin-location-02": {
+"group": "Maps"
+},
+"pin-location-03": {
+"group": "Maps"
+},
+"pin-off": {
+"group": "Maps"
+},
+"pine-tree": {
+"group": "Power"
+},
+"pinterest": {
+"group": "Brands"
+},
+"pipeline": {
+"group": "Structure"
+},
+"pisa-tower": {
+"group": "Places"
+},
+"pivot": {
+"group": "Editing"
+},
+"pizza-01": {
+"group": "Food & Beverage"
+},
+"pizza-02": {
+"group": "Food & Beverage"
+},
+"pizza-03": {
+"group": "Food & Beverage"
+},
+"pizza-04": {
+"group": "Food & Beverage"
+},
+"pizza-cutter": {
+"group": "Cooking"
+},
+"plane": {
+"group": "Travel"
+},
+"plant-01": {
+"group": "Power"
+},
+"plant-02": {
+"group": "Power"
+},
+"plant-03": {
+"group": "Power"
+},
+"plant-04": {
+"group": "Power"
+},
+"plate": {
+"group": "Cooking"
+},
+"plaxo": {
+"group": "Brands"
+},
+"play": {
+"group": "Playback"
+},
+"play-circle": {
+"group": "Media Capture"
+},
+"play-circle-02": {
+"group": "Playback"
+},
+"play-list": {
+"group": "Media Capture"
+},
+"play-list-add": {
+"group": "Media Capture"
+},
+"play-list-favourite-01": {
+"group": "Media Capture"
+},
+"play-list-favourite-02": {
+"group": "Media Capture"
+},
+"play-list-minus": {
+"group": "Media Capture"
+},
+"play-list-remove": {
+"group": "Media Capture"
+},
+"play-square": {
+"group": "Media Capture"
+},
+"play-store": {
+"group": "Brands"
+},
+"playlist-01": {
+"group": "Playback"
+},
+"playlist-02": {
+"group": "Playback"
+},
+"playlist-03": {
+"group": "Playback"
+},
+"plaza": {
+"group": "Places"
+},
+"plug-01": {
+"group": "Power"
+},
+"plug-02": {
+"group": "Power"
+},
+"plug-socket": {
+"group": "Power"
+},
+"plus-minus": {
+"group": "Editing"
+},
+"plus-minus-01": {
+"group": "Math"
+},
+"plus-minus-02": {
+"group": "Math"
+},
+"plus-minus-circle-01": {
+"group": "Math"
+},
+"plus-minus-circle-02": {
+"group": "Math"
+},
+"plus-minus-square-01": {
+"group": "Math"
+},
+"plus-minus-square-02": {
+"group": "Math"
+},
+"plus-sign": {
+"group": "Math"
+},
+"plus-sign-circle": {
+"group": "Math"
+},
+"plus-sign-square": {
+"group": "Math"
+},
+"png-01": {
+"group": "Files"
+},
+"png-02": {
+"group": "Files"
+},
+"podcast": {
+"group": "Business"
+},
+"podium": {
+"group": "Law"
+},
+"pointing-left-01": {
+"group": "Gestures"
+},
+"pointing-left-02": {
+"group": "Gestures"
+},
+"pointing-left-03": {
+"group": "Gestures"
+},
+"pointing-left-04": {
+"group": "Gestures"
+},
+"pointing-left-05": {
+"group": "Gestures"
+},
+"pointing-left-06": {
+"group": "Gestures"
+},
+"pointing-left-07": {
+"group": "Gestures"
+},
+"pointing-left-08": {
+"group": "Gestures"
+},
+"pointing-right-01": {
+"group": "Gestures"
+},
+"pointing-right-02": {
+"group": "Gestures"
+},
+"pointing-right-03": {
+"group": "Gestures"
+},
+"pointing-right-04": {
+"group": "Gestures"
+},
+"pointing-right-05": {
+"group": "Gestures"
+},
+"pointing-right-06": {
+"group": "Gestures"
+},
+"pointing-right-07": {
+"group": "Gestures"
+},
+"pointing-right-08": {
+"group": "Gestures"
+},
+"pokeball": {
+"group": "Games & Sports"
+},
+"pokemon": {
+"group": "Games & Sports"
+},
+"police-badge": {
+"group": "Law"
+},
+"police-cap": {
+"group": "Law"
+},
+"police-car": {
+"group": "Travel"
+},
+"police-station": {
+"group": "Law"
+},
+"policy": {
+"group": "Files"
+},
+"poly-tank": {
+"group": "Power"
+},
+"polygon": {
+"group": "Shapes"
+},
+"pool": {
+"group": "Fitness"
+},
+"pool-table": {
+"group": "Games & Sports"
+},
+"popcorn": {
+"group": "Food & Beverage"
+},
+"pot-01": {
+"group": "Cooking"
+},
+"pot-02": {
+"group": "Cooking"
+},
+"potion": {
+"group": "Games & Sports"
+},
+"pound": {
+"group": "Business"
+},
+"pound-circle": {
+"group": "Business"
+},
+"pound-receive": {
+"group": "Business"
+},
+"pound-send": {
+"group": "Business"
+},
+"pound-square": {
+"group": "Business"
+},
+"power-service": {
+"group": "Power"
+},
+"power-socket-01": {
+"group": "Power"
+},
+"power-socket-02": {
+"group": "Power"
+},
+"ppt-01": {
+"group": "Files"
+},
+"ppt-02": {
+"group": "Files"
+},
+"prawn": {
+"group": "Food & Beverage"
+},
+"prayer-rug-01": {
+"group": "Religion"
+},
+"prayer-rug-02": {
+"group": "Religion"
+},
+"preference-horizontal": {
+"group": "Filter & Sort"
+},
+"preference-vertical": {
+"group": "Filter & Sort"
+},
+"prescription": {
+"group": "Healthcare"
+},
+"presentation-01": {
+"group": "Slides"
+},
+"presentation-02": {
+"group": "Slides"
+},
+"presentation-03": {
+"group": "Slides"
+},
+"presentation-04": {
+"group": "Slides"
+},
+"presentation-05": {
+"group": "Slides"
+},
+"presentation-06": {
+"group": "Slides"
+},
+"presentation-07": {
+"group": "Slides"
+},
+"presentation-bar-chart-01": {
+"group": "Slides"
+},
+"presentation-bar-chart-02": {
+"group": "Slides"
+},
+"presentation-line-chart-01": {
+"group": "Slides"
+},
+"presentation-line-chart-02": {
+"group": "Slides"
+},
+"presentation-online": {
+"group": "Slides"
+},
+"presentation-podium": {
+"group": "Slides"
+},
+"previous": {
+"group": "Playback"
+},
+"printer": {
+"group": "Electronics"
+},
+"printer-off": {
+"group": "Electronics"
+},
+"prism": {
+"group": "Math"
+},
+"prism-01": {
+"group": "Tech"
+},
+"prison": {
+"group": "Law"
+},
+"prison-guard": {
+"group": "Law"
+},
+"prisoner": {
+"group": "Law"
+},
+"product-loading": {
+"group": "Shopping"
+},
+"profile": {
+"group": "Editing"
+},
+"profile-02": {
+"group": "Business"
+},
+"profit": {
+"group": "Cryptocurrency"
+},
+"programming-flag": {
+"group": "Code"
+},
+"progress": {
+"group": "Editing"
+},
+"progress-01": {
+"group": "Business"
+},
+"progress-02": {
+"group": "Business"
+},
+"progress-03": {
+"group": "Business"
+},
+"progress-04": {
+"group": "Business"
+},
+"projector": {
+"group": "Business"
+},
+"projector-01": {
+"group": "Slides"
+},
+"promotion": {
+"group": "Shopping"
+},
+"property-add": {
+"group": "Code"
+},
+"property-delete": {
+"group": "Code"
+},
+"property-edit": {
+"group": "Code"
+},
+"property-new": {
+"group": "Code"
+},
+"property-search": {
+"group": "Code"
+},
+"property-view": {
+"group": "Code"
+},
+"protection-mask": {
+"group": "Healthcare"
+},
+"pulley": {
+"group": "Tech"
+},
+"pulse-01": {
+"group": "Healthcare"
+},
+"pulse-02": {
+"group": "Healthcare"
+},
+"pulse-rectangle-01": {
+"group": "Healthcare"
+},
+"pulse-rectangle-02": {
+"group": "Healthcare"
+},
+"pumpkin": {
+"group": "Food & Beverage"
+},
+"punch": {
+"group": "Gestures"
+},
+"punching-ball-01": {
+"group": "Fitness"
+},
+"punching-ball-02": {
+"group": "Fitness"
+},
+"purse": {
+"group": "Cryptocurrency"
+},
+"purse-01": {
+"group": "Fashion"
+},
+"push-up-bar": {
+"group": "Fitness"
+},
+"puzzle": {
+"group": "Games & Sports"
+},
+"pyramid": {
+"group": "Math"
+},
+"pyramid-maslowo": {
+"group": "Structure"
+},
+"pyramid-structure-01": {
+"group": "Structure"
+},
+"pyramid-structure-02": {
+"group": "Structure"
+},
+"python": {
+"group": "Brands"
+},
+"qq-plot": {
+"group": "Business"
+},
+"qr-code": {
+"group": "Protection"
+},
+"qr-code-01": {
+"group": "Business"
+},
+"question": {
+"group": "Business"
+},
+"queue-01": {
+"group": "Editing"
+},
+"queue-02": {
+"group": "Editing"
+},
+"quill-write-01": {
+"group": "Editing"
+},
+"quill-write-02": {
+"group": "Editing"
+},
+"quiz-01": {
+"group": "Learning"
+},
+"quiz-02": {
+"group": "Learning"
+},
+"quiz-03": {
+"group": "Learning"
+},
+"quiz-04": {
+"group": "Learning"
+},
+"quiz-05": {
+"group": "Learning"
+},
+"quora": {
+"group": "Brands"
+},
+"quote-down": {
+"group": "Editing"
+},
+"quote-down-circle": {
+"group": "Editing"
+},
+"quote-down-square": {
+"group": "Editing"
+},
+"quote-up": {
+"group": "Editing"
+},
+"quote-up-circle": {
+"group": "Editing"
+},
+"quote-up-square": {
+"group": "Editing"
+},
+"quotes": {
+"group": "Editing"
+},
+"quran-01": {
+"group": "Religion"
+},
+"quran-02": {
+"group": "Religion"
+},
+"quran-03": {
+"group": "Religion"
+},
+"racing-flag": {
+"group": "Games & Sports"
+},
+"radar-01": {
+"group": "Maps"
+},
+"radar-02": {
+"group": "Maps"
+},
+"radial": {
+"group": "Business"
+},
+"radio": {
+"group": "Playback"
+},
+"radio-01": {
+"group": "Electronics"
+},
+"radio-02": {
+"group": "Electronics"
+},
+"radio-button": {
+"group": "Editing"
+},
+"radioactive-alert": {
+"group": "Alerts"
+},
+"radius": {
+"group": "Math"
+},
+"rain": {
+"group": "Weather"
+},
+"rain-double-drop": {
+"group": "Weather"
+},
+"rain-drop": {
+"group": "Weather"
+},
+"rainbow": {
+"group": "Weather"
+},
+"ramadhan-01": {
+"group": "Religion"
+},
+"ramadhan-02": {
+"group": "Religion"
+},
+"ramadhan-month": {
+"group": "Religion"
+},
+"ranking": {
+"group": "Achievements"
+},
+"rar-01": {
+"group": "Files"
+},
+"rar-02": {
+"group": "Files"
+},
+"raw-01": {
+"group": "Files"
+},
+"raw-02": {
+"group": "Files"
+},
+"re": {
+"group": "Code",
+"figma": "re:"
+},
+"react": {
+"group": "Brands"
+},
+"real-estate-01": {
+"group": "Places"
+},
+"real-estate-02": {
+"group": "Places"
+},
+"receipt-dollar": {
+"group": "Shopping"
+},
+"record": {
+"group": "Playback"
+},
+"recovery-mail": {
+"group": "Protection"
+},
+"rectangular": {
+"group": "Shapes"
+},
+"rectangular-01": {
+"group": "Math"
+},
+"recycle-01": {
+"group": "Power"
+},
+"recycle-02": {
+"group": "Power"
+},
+"recycle-03": {
+"group": "Power"
+},
+"reddit": {
+"group": "Brands"
+},
+"redo": {
+"group": "Editing"
+},
+"redo-02": {
+"group": "Editing"
+},
+"redo-03": {
+"group": "Editing"
+},
+"reflex": {
+"group": "Math"
+},
+"refresh": {
+"group": "Editing"
+},
+"refrigerator": {
+"group": "Cooking"
+},
+"register": {
+"group": "Law"
+},
+"registered": {
+"group": "Business"
+},
+"relieved-01": {
+"group": "Emojis"
+},
+"relieved-02": {
+"group": "Emojis"
+},
+"reload": {
+"group": "Editing"
+},
+"reminder": {
+"group": "Religion"
+},
+"remote-control": {
+"group": "Electronics"
+},
+"remove-01": {
+"group": "Actions"
+},
+"remove-02": {
+"group": "Actions"
+},
+"remove-circle": {
+"group": "Actions"
+},
+"remove-circle-half-dot": {
+"group": "Actions"
+},
+"remove-female": {
+"group": "People"
+},
+"remove-male": {
+"group": "People"
+},
+"remove-pi": {
+"group": "Math"
+},
+"remove-square": {
+"group": "Actions"
+},
+"renewable-energy": {
+"group": "Power"
+},
+"renewable-energy-01": {
+"group": "Power"
+},
+"repair": {
+"group": "Preferences"
+},
+"repeat": {
+"group": "Playback"
+},
+"repeat-off": {
+"group": "Playback"
+},
+"repeat-one-01": {
+"group": "Playback"
+},
+"repeat-one-02": {
+"group": "Playback"
+},
+"replay": {
+"group": "Playback"
+},
+"repository": {
+"group": "Code"
+},
+"reset-password": {
+"group": "Protection"
+},
+"resize-01": {
+"group": "Gestures"
+},
+"resize-02": {
+"group": "Gestures"
+},
+"resize-field": {
+"group": "Editing"
+},
+"resize-field-rectangle": {
+"group": "Editing"
+},
+"resources-add": {
+"group": "Editing"
+},
+"resources-remove": {
+"group": "Editing"
+},
+"restaurant-01": {
+"group": "Business"
+},
+"restaurant-02": {
+"group": "Business"
+},
+"restaurant-03": {
+"group": "Business"
+},
+"restaurant-table": {
+"group": "Business"
+},
+"restore-bin": {
+"group": "Actions"
+},
+"return-request": {
+"group": "Shopping"
+},
+"reverse-withdrawal-01": {
+"group": "Business"
+},
+"reverse-withdrawal-02": {
+"group": "Business"
+},
+"rhombus": {
+"group": "Shapes"
+},
+"rhombus-01": {
+"group": "Math"
+},
+"rice-bowl-01": {
+"group": "Food & Beverage"
+},
+"rice-bowl-02": {
+"group": "Food & Beverage"
+},
+"right-angle": {
+"group": "Math"
+},
+"right-to-left-block-quote": {
+"group": "Editing"
+},
+"right-to-left-list-bullet": {
+"group": "Editing"
+},
+"right-to-left-list-dash": {
+"group": "Editing"
+},
+"right-to-left-list-number": {
+"group": "Editing"
+},
+"right-to-left-list-triangle": {
+"group": "Editing"
+},
+"right-triangle": {
+"group": "Math"
+},
+"ripple": {
+"group": "Cryptocurrency"
+},
+"riyadh-water-tower": {
+"group": "Saudi Culture"
+},
+"riyal-circular": {
+"group": "Business"
+},
+"riyal-square": {
+"group": "Business"
+},
+"road": {
+"group": "Travel"
+},
+"road-01": {
+"group": "Maps"
+},
+"road-02": {
+"group": "Maps"
+},
+"road-location-01": {
+"group": "Maps"
+},
+"road-location-02": {
+"group": "Maps"
+},
+"road-wayside": {
+"group": "Maps"
+},
+"robot-01": {
+"group": "AI"
+},
+"robot-02": {
+"group": "AI"
+},
+"robotic": {
+"group": "AI"
+},
+"rocket": {
+"group": "Travel"
+},
+"rocket-01": {
+"group": "Space"
+},
+"rocket-02": {
+"group": "Space"
+},
+"rocking-chair": {
+"group": "Furniture"
+},
+"rocking-horse": {
+"group": "Games & Sports"
+},
+"roller-skate": {
+"group": "Games & Sports"
+},
+"rolling-pin": {
+"group": "Cooking"
+},
+"root-01": {
+"group": "Math"
+},
+"root-02": {
+"group": "Math"
+},
+"root-1st-bracket": {
+"group": "Math"
+},
+"root-2nd-bracket": {
+"group": "Math"
+},
+"root-3rd-bracket": {
+"group": "Math"
+},
+"root-circle": {
+"group": "Math"
+},
+"rotate-01": {
+"group": "Editing"
+},
+"rotate-02": {
+"group": "Editing"
+},
+"rotate-360": {
+"group": "Editing"
+},
+"rotate-bottom-left": {
+"group": "Editing"
+},
+"rotate-bottom-right": {
+"group": "Editing"
+},
+"rotate-clockwise": {
+"group": "Editing"
+},
+"rotate-crop": {
+"group": "Editing"
+},
+"rotate-left-01": {
+"group": "Gestures"
+},
+"rotate-left-02": {
+"group": "Gestures"
+},
+"rotate-left-03": {
+"group": "Gestures"
+},
+"rotate-left-04": {
+"group": "Gestures"
+},
+"rotate-left-05": {
+"group": "Gestures"
+},
+"rotate-left-06": {
+"group": "Gestures"
+},
+"rotate-right-01": {
+"group": "Gestures"
+},
+"rotate-right-02": {
+"group": "Gestures"
+},
+"rotate-right-03": {
+"group": "Gestures"
+},
+"rotate-right-04": {
+"group": "Gestures"
+},
+"rotate-right-05": {
+"group": "Gestures"
+},
+"rotate-right-06": {
+"group": "Gestures"
+},
+"rotate-square": {
+"group": "Editing"
+},
+"rotate-top-left": {
+"group": "Editing"
+},
+"rotate-top-right": {
+"group": "Editing"
+},
+"route-01": {
+"group": "Maps"
+},
+"route-02": {
+"group": "Maps"
+},
+"route-03": {
+"group": "Maps"
+},
+"route-block": {
+"group": "Maps"
+},
+"router": {
+"group": "Electronics"
+},
+"router-01": {
+"group": "Connectivity"
+},
+"router-02": {
+"group": "Connectivity"
+},
+"row-delete": {
+"group": "Editing"
+},
+"row-insert": {
+"group": "Editing"
+},
+"rss": {
+"group": "Connectivity"
+},
+"rss-connected-01": {
+"group": "Connectivity"
+},
+"rss-connected-02": {
+"group": "Connectivity"
+},
+"rss-error": {
+"group": "Connectivity"
+},
+"rss-locked": {
+"group": "Connectivity"
+},
+"rss-unlocked": {
+"group": "Connectivity"
+},
+"rub-el-hizb": {
+"group": "Religion"
+},
+"rubber-duck": {
+"group": "Emojis"
+},
+"rubiks-cube": {
+"group": "Games & Sports"
+},
+"ruku": {
+"group": "Religion"
+},
+"ruler": {
+"group": "Editing"
+},
+"running-shoes": {
+"group": "Fitness"
+},
+"sad-01": {
+"group": "Emojis"
+},
+"sad-02": {
+"group": "Emojis"
+},
+"sad-dizzy": {
+"group": "Emojis"
+},
+"safari": {
+"group": "Brands"
+},
+"safe": {
+"group": "Healthcare"
+},
+"safe-delivery-01": {
+"group": "Shopping"
+},
+"safe-delivery-02": {
+"group": "Shopping"
+},
+"safety-pin-01": {
+"group": "Fashion"
+},
+"safety-pin-02": {
+"group": "Fashion"
+},
+"sailboat-coastal": {
+"group": "Weather"
+},
+"sailboat-offshore": {
+"group": "Weather"
+},
+"sakura": {
+"group": "Power"
+},
+"salah": {
+"group": "Religion"
+},
+"salah-time": {
+"group": "Religion"
+},
+"sale-tag-01": {
+"group": "Shopping"
+},
+"sale-tag-02": {
+"group": "Shopping"
+},
+"sand-dunes": {
+"group": "Saudi Culture"
+},
+"sandals": {
+"group": "Fashion"
+},
+"satellite": {
+"group": "Electronics"
+},
+"satellite-01": {
+"group": "Space"
+},
+"satellite-02": {
+"group": "Space"
+},
+"satellite-03": {
+"group": "Connectivity"
+},
+"saturn": {
+"group": "Learning"
+},
+"saturn-01": {
+"group": "Space"
+},
+"saturn-02": {
+"group": "Space"
+},
+"saudi-arabia-logo": {
+"group": "Saudi Culture"
+},
+"saudi-arabia-map-01": {
+"group": "Saudi Culture"
+},
+"saudi-arabia-map-02": {
+"group": "Community Icons"
+},
+"saudi-coffee-fenjan": {
+"group": "Saudi Culture"
+},
+"saudi-shemagh": {
+"group": "Saudi Culture"
+},
+"sausage": {
+"group": "Food & Beverage"
+},
+"save-energy-01": {
+"group": "Power"
+},
+"save-energy-02": {
+"group": "Power"
+},
+"save-money-dollar": {
+"group": "Business"
+},
+"save-money-euro": {
+"group": "Business"
+},
+"save-money-pound": {
+"group": "Business"
+},
+"save-money-yen": {
+"group": "Business"
+},
+"savings": {
+"group": "Business"
+},
+"scheme": {
+"group": "Structure"
+},
+"school": {
+"group": "Learning"
+},
+"school-01": {
+"group": "Places"
+},
+"school-bell-01": {
+"group": "Learning"
+},
+"school-bell-02": {
+"group": "Learning"
+},
+"school-bus": {
+"group": "Travel"
+},
+"school-report-card": {
+"group": "Learning"
+},
+"school-tie": {
+"group": "Learning"
+},
+"scissor": {
+"group": "Editing"
+},
+"scissor-01": {
+"group": "Playback"
+},
+"scissor-rectangle": {
+"group": "Editing"
+},
+"scooter-01": {
+"group": "Travel"
+},
+"scooter-02": {
+"group": "Travel"
+},
+"scooter-03": {
+"group": "Travel"
+},
+"scooter-04": {
+"group": "Travel"
+},
+"scooter-electric": {
+"group": "Travel"
+},
+"scratch-card": {
+"group": "Business"
+},
+"screen-add-to-home": {
+"group": "Electronics"
+},
+"screen-lock-rotation": {
+"group": "Electronics"
+},
+"screen-rotation": {
+"group": "Electronics"
+},
+"scribd": {
+"group": "Brands"
+},
+"scroll": {
+"group": "Files"
+},
+"scroll-horizontal": {
+"group": "Cursor"
+},
+"scroll-vertical": {
+"group": "Cursor"
+},
+"sd-card": {
+"group": "Electronics"
+},
+"seal": {
+"group": "Shapes"
+},
+"search-01": {
+"group": "Find"
+},
+"search-02": {
+"group": "Find"
+},
+"search-add": {
+"group": "Find"
+},
+"search-area": {
+"group": "Find"
+},
+"search-circle": {
+"group": "Find"
+},
+"search-dollar": {
+"group": "Business"
+},
+"search-focus": {
+"group": "Find"
+},
+"search-list-01": {
+"group": "Find"
+},
+"search-list-02": {
+"group": "Find"
+},
+"search-minus": {
+"group": "Find"
+},
+"search-remove": {
+"group": "Find"
+},
+"search-replace": {
+"group": "Editing"
+},
+"search-square": {
+"group": "Find"
+},
+"search-visual": {
+"group": "Find"
+},
+"searching": {
+"group": "Find"
+},
+"seat-selector": {
+"group": "Travel"
+},
+"secured-network": {
+"group": "Connectivity"
+},
+"security": {
+"group": "Protection"
+},
+"security-block": {
+"group": "Protection"
+},
+"security-check": {
+"group": "Protection"
+},
+"security-key-usb": {
+"group": "Protection"
+},
+"security-lock": {
+"group": "Protection"
+},
+"security-password": {
+"group": "Protection"
+},
+"security-validation": {
+"group": "Verification"
+},
+"security-wifi": {
+"group": "Connectivity"
+},
+"segment": {
+"group": "Math"
+},
+"select-01": {
+"group": "Editing"
+},
+"select-02": {
+"group": "Editing"
+},
+"self-transfer": {
+"group": "Business"
+},
+"semi-truck": {
+"group": "Travel"
+},
+"send-to-mobile": {
+"group": "Electronics"
+},
+"sending-order": {
+"group": "Cooking"
+},
+"senseless": {
+"group": "Emojis"
+},
+"sent": {
+"group": "Communication"
+},
+"sent-02": {
+"group": "Communication"
+},
+"seo": {
+"group": "Business"
+},
+"server-stack-01": {
+"group": "Code"
+},
+"server-stack-02": {
+"group": "Code"
+},
+"server-stack-03": {
+"group": "Code"
+},
+"service": {
+"group": "Business"
+},
+"serving-food": {
+"group": "Food & Beverage"
+},
+"setting-06": {
+"group": "Preferences"
+},
+"setting-07": {
+"group": "Preferences"
+},
+"setting-done-01": {
+"group": "Preferences"
+},
+"setting-done-02": {
+"group": "Preferences"
+},
+"setting-done-03": {
+"group": "Preferences"
+},
+"setting-done-04": {
+"group": "Preferences"
+},
+"setting-error-03": {
+"group": "Preferences"
+},
+"setting-error-04": {
+"group": "Preferences"
+},
+"settings-01": {
+"group": "Preferences"
+},
+"settings-02": {
+"group": "Preferences"
+},
+"settings-03": {
+"group": "Preferences"
+},
+"settings-04": {
+"group": "Preferences"
+},
+"settings-05": {
+"group": "Preferences"
+},
+"settings-error-01": {
+"group": "Preferences"
+},
+"settings-error-02": {
+"group": "Preferences"
+},
+"setup-01": {
+"group": "Preferences"
+},
+"setup-02": {
+"group": "Preferences"
+},
+"shaka-01": {
+"group": "Gestures"
+},
+"shaka-02": {
+"group": "Gestures"
+},
+"shaka-03": {
+"group": "Gestures"
+},
+"shaka-04": {
+"group": "Gestures"
+},
+"shampoo": {
+"group": "Fashion"
+},
+"shape-collection": {
+"group": "Editing"
+},
+"shapes": {
+"group": "Shapes"
+},
+"share-01": {
+"group": "Links"
+},
+"share-02": {
+"group": "Links"
+},
+"share-03": {
+"group": "Links"
+},
+"share-04": {
+"group": "Links"
+},
+"share-05": {
+"group": "Links"
+},
+"share-06": {
+"group": "Links"
+},
+"share-07": {
+"group": "Links"
+},
+"share-08": {
+"group": "Links"
+},
+"share-knowledge": {
+"group": "Learning"
+},
+"share-location-01": {
+"group": "Maps"
+},
+"share-location-02": {
+"group": "Maps"
+},
+"shared-wifi": {
+"group": "Connectivity"
+},
+"sharing": {
+"group": "Links"
+},
+"sheep-01": {
+"group": "Community Icons"
+},
+"shellfish": {
+"group": "Food & Beverage"
+},
+"sheriff-01": {
+"group": "Law"
+},
+"shield-01": {
+"group": "Protection"
+},
+"shield-02": {
+"group": "Protection"
+},
+"shield-blockchain": {
+"group": "Cryptocurrency"
+},
+"shield-energy": {
+"group": "Cryptocurrency"
+},
+"shield-key": {
+"group": "Protection"
+},
+"shield-user": {
+"group": "Protection"
+},
+"shipment-tracking": {
+"group": "Shopping"
+},
+"shipping-center": {
+"group": "Travel"
+},
+"shipping-loading": {
+"group": "Shopping"
+},
+"shipping-truck-01": {
+"group": "Shopping"
+},
+"shipping-truck-02": {
+"group": "Shopping"
+},
+"shirt-01": {
+"group": "Fashion"
+},
+"shocked": {
+"group": "Emojis"
+},
+"shop-sign": {
+"group": "Shopping"
+},
+"shopify": {
+"group": "Brands"
+},
+"shopping-bag-01": {
+"group": "Shopping"
+},
+"shopping-bag-02": {
+"group": "Shopping"
+},
+"shopping-bag-03": {
+"group": "Shopping"
+},
+"shopping-bag-add": {
+"group": "Shopping"
+},
+"shopping-bag-check": {
+"group": "Shopping"
+},
+"shopping-bag-favorite": {
+"group": "Shopping"
+},
+"shopping-bag-remove": {
+"group": "Shopping"
+},
+"shopping-basket-01": {
+"group": "Shopping"
+},
+"shopping-basket-02": {
+"group": "Shopping"
+},
+"shopping-basket-03": {
+"group": "Shopping"
+},
+"shopping-basket-add-01": {
+"group": "Shopping"
+},
+"shopping-basket-add-02": {
+"group": "Shopping"
+},
+"shopping-basket-add-03": {
+"group": "Shopping"
+},
+"shopping-basket-check-in-01": {
+"group": "Shopping"
+},
+"shopping-basket-check-in-02": {
+"group": "Shopping"
+},
+"shopping-basket-check-in-03": {
+"group": "Shopping"
+},
+"shopping-basket-check-out-01": {
+"group": "Shopping"
+},
+"shopping-basket-check-out-02": {
+"group": "Shopping"
+},
+"shopping-basket-check-out-03": {
+"group": "Shopping"
+},
+"shopping-basket-done-01": {
+"group": "Shopping"
+},
+"shopping-basket-done-02": {
+"group": "Shopping"
+},
+"shopping-basket-done-03": {
+"group": "Shopping"
+},
+"shopping-basket-favorite-01": {
+"group": "Shopping"
+},
+"shopping-basket-favorite-02": {
+"group": "Shopping"
+},
+"shopping-basket-favorite-03": {
+"group": "Shopping"
+},
+"shopping-basket-remove-01": {
+"group": "Shopping"
+},
+"shopping-basket-remove-02": {
+"group": "Shopping"
+},
+"shopping-basket-remove-03": {
+"group": "Shopping"
+},
+"shopping-basket-secure-01": {
+"group": "Shopping"
+},
+"shopping-basket-secure-02": {
+"group": "Shopping"
+},
+"shopping-basket-secure-03": {
+"group": "Shopping"
+},
+"shopping-cart-01": {
+"group": "Shopping"
+},
+"shopping-cart-02": {
+"group": "Shopping"
+},
+"shopping-cart-add-01": {
+"group": "Shopping"
+},
+"shopping-cart-add-02": {
+"group": "Shopping"
+},
+"shopping-cart-check-01": {
+"group": "Shopping"
+},
+"shopping-cart-check-02": {
+"group": "Shopping"
+},
+"shopping-cart-check-in-01": {
+"group": "Shopping"
+},
+"shopping-cart-check-in-02": {
+"group": "Shopping"
+},
+"shopping-cart-check-out-01": {
+"group": "Shopping"
+},
+"shopping-cart-check-out-02": {
+"group": "Shopping"
+},
+"shopping-cart-favorite-01": {
+"group": "Shopping"
+},
+"shopping-cart-favorite-02": {
+"group": "Shopping"
+},
+"shopping-cart-remove-01": {
+"group": "Shopping"
+},
+"shopping-cart-remove-02": {
+"group": "Shopping"
+},
+"shoulder": {
+"group": "Fitness"
+},
+"shuffle": {
+"group": "Playback"
+},
+"shuffle-square": {
+"group": "Playback"
+},
+"shut-down": {
+"group": "Editing"
+},
+"shutterstock": {
+"group": "Brands"
+},
+"sidebar-bottom": {
+"group": "Overview"
+},
+"sidebar-left": {
+"group": "Overview"
+},
+"sidebar-left-01": {
+"group": "Code"
+},
+"sidebar-right": {
+"group": "Overview"
+},
+"sidebar-right-01": {
+"group": "Code"
+},
+"sidebar-top": {
+"group": "Overview"
+},
+"sidra-tree": {
+"group": "Saudi Culture"
+},
+"sign-language-c": {
+"group": "Gestures"
+},
+"signal": {
+"group": "Brands"
+},
+"signal-full-01": {
+"group": "Connectivity"
+},
+"signal-full-02": {
+"group": "Connectivity"
+},
+"signal-low-01": {
+"group": "Connectivity"
+},
+"signal-low-02": {
+"group": "Connectivity"
+},
+"signal-low-medium": {
+"group": "Connectivity"
+},
+"signal-medium-01": {
+"group": "Connectivity"
+},
+"signal-medium-02": {
+"group": "Connectivity"
+},
+"signal-no-01": {
+"group": "Connectivity"
+},
+"signal-no-02": {
+"group": "Connectivity"
+},
+"signature": {
+"group": "Editing"
+},
+"silence": {
+"group": "Emojis"
+},
+"simcard-01": {
+"group": "Electronics"
+},
+"simcard-02": {
+"group": "Electronics"
+},
+"simcard-dual": {
+"group": "Electronics"
+},
+"sin": {
+"group": "Math"
+},
+"sine-01": {
+"group": "Math"
+},
+"sine-02": {
+"group": "Math"
+},
+"sing-left": {
+"group": "Emojis"
+},
+"sing-right": {
+"group": "Emojis"
+},
+"sink-01": {
+"group": "Furniture"
+},
+"sink-02": {
+"group": "Furniture"
+},
+"siri": {
+"group": "Tech"
+},
+"siri-new": {
+"group": "AI"
+},
+"sketch": {
+"group": "Brands"
+},
+"skew": {
+"group": "Editing"
+},
+"ski": {
+"group": "Games & Sports"
+},
+"skipping-rope": {
+"group": "Fitness"
+},
+"skool": {
+"group": "Brands"
+},
+"skull": {
+"group": "Healthcare"
+},
+"skype": {
+"group": "Brands"
+},
+"slack": {
+"group": "Brands"
+},
+"sleeping": {
+"group": "Emojis"
+},
+"sleeveless": {
+"group": "Fashion"
+},
+"sliders-horizontal": {
+"group": "Preferences"
+},
+"sliders-vertical": {
+"group": "Preferences"
+},
+"slideshare": {
+"group": "Brands"
+},
+"slow-winds": {
+"group": "Weather"
+},
+"smart": {
+"group": "Emojis"
+},
+"smart-ac": {
+"group": "Electronics"
+},
+"smart-phone-01": {
+"group": "Electronics"
+},
+"smart-phone-02": {
+"group": "Electronics"
+},
+"smart-phone-03": {
+"group": "Electronics"
+},
+"smart-phone-04": {
+"group": "Electronics"
+},
+"smart-phone-landscape": {
+"group": "Electronics"
+},
+"smart-watch-01": {
+"group": "Calendar & Time"
+},
+"smart-watch-02": {
+"group": "Calendar & Time"
+},
+"smart-watch-03": {
+"group": "Calendar & Time"
+},
+"smart-watch-04": {
+"group": "Calendar & Time"
+},
+"smartphone-lost-wifi": {
+"group": "Connectivity"
+},
+"smartphone-wifi": {
+"group": "Connectivity"
+},
+"smile": {
+"group": "Emojis"
+},
+"smile-dizzy": {
+"group": "Emojis"
+},
+"sms-code": {
+"group": "Protection"
+},
+"snail": {
+"group": "Food & Beverage"
+},
+"snapchat": {
+"group": "Brands"
+},
+"snow": {
+"group": "Weather"
+},
+"socks": {
+"group": "Fashion"
+},
+"soda-can": {
+"group": "Food & Beverage"
+},
+"sofa-01": {
+"group": "Furniture"
+},
+"sofa-02": {
+"group": "Furniture"
+},
+"sofa-03": {
+"group": "Furniture"
+},
+"sofa-single": {
+"group": "Furniture"
+},
+"soft-drink-01": {
+"group": "Food & Beverage"
+},
+"soft-drink-02": {
+"group": "Food & Beverage"
+},
+"software": {
+"group": "Code"
+},
+"software-license": {
+"group": "Code"
+},
+"software-uninstall": {
+"group": "Code"
+},
+"soil-moisture-field": {
+"group": "Weather"
+},
+"soil-moisture-global": {
+"group": "Weather"
+},
+"soil-temperature-field": {
+"group": "Weather"
+},
+"soil-temperature-global": {
+"group": "Weather"
+},
+"solar-energy": {
+"group": "Power"
+},
+"solar-panel-01": {
+"group": "Power"
+},
+"solar-panel-02": {
+"group": "Power"
+},
+"solar-panel-03": {
+"group": "Power"
+},
+"solar-panel-04": {
+"group": "Power"
+},
+"solar-panel-05": {
+"group": "Power"
+},
+"solar-power": {
+"group": "Power"
+},
+"solar-system": {
+"group": "Space"
+},
+"solar-system-01": {
+"group": "Tech"
+},
+"solid-line-01": {
+"group": "Editing"
+},
+"solid-line-02": {
+"group": "Editing"
+},
+"sort-by-down-01": {
+"group": "Filter & Sort"
+},
+"sort-by-down-02": {
+"group": "Filter & Sort"
+},
+"sort-by-up-01": {
+"group": "Filter & Sort"
+},
+"sort-by-up-02": {
+"group": "Filter & Sort"
+},
+"sorting-01": {
+"group": "Filter & Sort"
+},
+"sorting-02": {
+"group": "Filter & Sort"
+},
+"sorting-03": {
+"group": "Filter & Sort"
+},
+"sorting-04": {
+"group": "Filter & Sort"
+},
+"sorting-05": {
+"group": "Filter & Sort"
+},
+"sorting-1-9": {
+"group": "Filter & Sort"
+},
+"sorting-9-1": {
+"group": "Filter & Sort"
+},
+"sorting-a-z-01": {
+"group": "Filter & Sort"
+},
+"sorting-a-z-02": {
+"group": "Filter & Sort"
+},
+"sorting-down": {
+"group": "Filter & Sort"
+},
+"sorting-up": {
+"group": "Filter & Sort"
+},
+"sorting-z-a-01": {
+"group": "Filter & Sort"
+},
+"soundcloud": {
+"group": "Brands"
+},
+"source-code": {
+"group": "Code"
+},
+"source-code-circle": {
+"group": "Code"
+},
+"source-code-square": {
+"group": "Code"
+},
+"spaceship": {
+"group": "Space"
+},
+"spades": {
+"group": "Games & Sports"
+},
+"spaghetti": {
+"group": "Food & Beverage"
+},
+"spam": {
+"group": "Alerts"
+},
+"sparkles": {
+"group": "Weather"
+},
+"spartan-helmet": {
+"group": "Games & Sports"
+},
+"spatula": {
+"group": "Cooking"
+},
+"speaker": {
+"group": "Electronics"
+},
+"speaker-01": {
+"group": "Playback"
+},
+"speech-to-text": {
+"group": "Protection"
+},
+"speed-train-01": {
+"group": "Travel"
+},
+"speed-train-02": {
+"group": "Travel"
+},
+"sperm": {
+"group": "Healthcare"
+},
+"sphere": {
+"group": "Math"
+},
+"spirals": {
+"group": "Shapes"
+},
+"spoon": {
+"group": "Cooking"
+},
+"spoon-and-fork": {
+"group": "Business"
+},
+"spoon-and-knife": {
+"group": "Business"
+},
+"spotify": {
+"group": "Brands"
+},
+"sprayer": {
+"group": "Saudi Culture"
+},
+"sprout-01": {
+"group": "Community Icons"
+},
+"sprout-02": {
+"group": "Community Icons",
+"figma": "Sprout-02"
+},
+"sql": {
+"group": "Code"
+},
+"square": {
+"group": "Shapes"
+},
+"square-01": {
+"group": "Math"
+},
+"square-arrow-data-transfer-diagonal": {
+"group": "Arrows"
+},
+"square-arrow-data-transfer-horizontal": {
+"group": "Arrows"
+},
+"square-arrow-data-transfer-vertical": {
+"group": "Arrows"
+},
+"square-arrow-diagonal-01": {
+"group": "Arrows"
+},
+"square-arrow-diagonal-02": {
+"group": "Arrows"
+},
+"square-arrow-down-01": {
+"group": "Arrows"
+},
+"square-arrow-down-02": {
+"group": "Arrows"
+},
+"square-arrow-down-03": {
+"group": "Arrows"
+},
+"square-arrow-down-double": {
+"group": "Arrows"
+},
+"square-arrow-down-left": {
+"group": "Arrows"
+},
+"square-arrow-down-right": {
+"group": "Arrows"
+},
+"square-arrow-expand-01": {
+"group": "Arrows"
+},
+"square-arrow-expand-02": {
+"group": "Arrows"
+},
+"square-arrow-horizontal": {
+"group": "Arrows"
+},
+"square-arrow-left-01": {
+"group": "Arrows"
+},
+"square-arrow-left-02": {
+"group": "Arrows"
+},
+"square-arrow-left-03": {
+"group": "Arrows"
+},
+"square-arrow-left-double": {
+"group": "Arrows"
+},
+"square-arrow-left-right": {
+"group": "Arrows"
+},
+"square-arrow-move-down-left": {
+"group": "Arrows"
+},
+"square-arrow-move-down-right": {
+"group": "Arrows"
+},
+"square-arrow-move-left-down": {
+"group": "Arrows"
+},
+"square-arrow-move-left-up": {
+"group": "Arrows"
+},
+"square-arrow-move-right-down": {
+"group": "Arrows"
+},
+"square-arrow-move-right-up": {
+"group": "Arrows"
+},
+"square-arrow-reload-01": {
+"group": "Arrows"
+},
+"square-arrow-reload-02": {
+"group": "Arrows"
+},
+"square-arrow-right-01": {
+"group": "Arrows"
+},
+"square-arrow-right-02": {
+"group": "Arrows"
+},
+"square-arrow-right-03": {
+"group": "Arrows"
+},
+"square-arrow-right-double": {
+"group": "Arrows"
+},
+"square-arrow-shrink-01": {
+"group": "Arrows"
+},
+"square-arrow-shrink-02": {
+"group": "Arrows"
+},
+"square-arrow-up-01": {
+"group": "Arrows"
+},
+"square-arrow-up-02": {
+"group": "Arrows"
+},
+"square-arrow-up-03": {
+"group": "Arrows"
+},
+"square-arrow-up-double": {
+"group": "Arrows"
+},
+"square-arrow-up-down": {
+"group": "Arrows"
+},
+"square-arrow-up-left": {
+"group": "Arrows"
+},
+"square-arrow-up-right": {
+"group": "Arrows"
+},
+"square-arrow-vertical": {
+"group": "Arrows"
+},
+"square-circle": {
+"group": "Math"
+},
+"square-lock-01": {
+"group": "Protection"
+},
+"square-lock-02": {
+"group": "Protection"
+},
+"square-lock-add-01": {
+"group": "Protection"
+},
+"square-lock-add-02": {
+"group": "Protection"
+},
+"square-lock-check-01": {
+"group": "Protection"
+},
+"square-lock-check-02": {
+"group": "Protection"
+},
+"square-lock-minus-01": {
+"group": "Protection"
+},
+"square-lock-minus-02": {
+"group": "Protection"
+},
+"square-lock-password": {
+"group": "Protection"
+},
+"square-lock-remove-01": {
+"group": "Protection"
+},
+"square-lock-remove-02": {
+"group": "Protection"
+},
+"square-root-square": {
+"group": "Math"
+},
+"square-square": {
+"group": "Math"
+},
+"square-unlock-01": {
+"group": "Protection"
+},
+"square-unlock-02": {
+"group": "Protection"
+},
+"stack-star": {
+"group": "Saved"
+},
+"stake": {
+"group": "Cryptocurrency"
+},
+"stamp": {
+"group": "Business"
+},
+"stamp-01": {
+"group": "Law"
+},
+"stamp-02": {
+"group": "Law"
+},
+"star": {
+"group": "Saved"
+},
+"star-award-01": {
+"group": "Achievements"
+},
+"star-award-02": {
+"group": "Achievements"
+},
+"star-circle": {
+"group": "Saved"
+},
+"star-face": {
+"group": "Emojis"
+},
+"star-half": {
+"group": "Saved"
+},
+"star-off": {
+"group": "Saved"
+},
+"star-square": {
+"group": "Saved"
+},
+"stars": {
+"group": "Weather"
+},
+"start-up-01": {
+"group": "Business"
+},
+"start-up-02": {
+"group": "Business"
+},
+"stationery": {
+"group": "Learning"
+},
+"status": {
+"group": "Editing"
+},
+"steak": {
+"group": "Food & Beverage"
+},
+"steering": {
+"group": "Games & Sports"
+},
+"step-into": {
+"group": "Code"
+},
+"step-out": {
+"group": "Code"
+},
+"step-over": {
+"group": "Code"
+},
+"stethoscope": {
+"group": "Healthcare"
+},
+"stethoscope-02": {
+"group": "Healthcare"
+},
+"sticky-note-01": {
+"group": "Notes & Tasks"
+},
+"sticky-note-02": {
+"group": "Notes & Tasks"
+},
+"sticky-note-03": {
+"group": "Editing"
+},
+"stop": {
+"group": "Playback"
+},
+"stop-circle": {
+"group": "Playback"
+},
+"stop-loss-order": {
+"group": "Shopping"
+},
+"stop-watch": {
+"group": "Calendar & Time"
+},
+"store-01": {
+"group": "Shopping"
+},
+"store-02": {
+"group": "Shopping"
+},
+"store-03": {
+"group": "Shopping"
+},
+"store-04": {
+"group": "Shopping"
+},
+"store-add-01": {
+"group": "Shopping"
+},
+"store-add-02": {
+"group": "Shopping"
+},
+"store-location-01": {
+"group": "Shopping"
+},
+"store-location-02": {
+"group": "Shopping"
+},
+"store-management-01": {
+"group": "Shopping"
+},
+"store-management-02": {
+"group": "Shopping"
+},
+"store-remove-01": {
+"group": "Shopping"
+},
+"store-remove-02": {
+"group": "Shopping"
+},
+"store-verified-01": {
+"group": "Verification"
+},
+"store-verified-02": {
+"group": "Verification"
+},
+"straight-edge": {
+"group": "Editing"
+},
+"strategy": {
+"group": "Business"
+},
+"streering-wheel": {
+"group": "Preferences"
+},
+"street-food": {
+"group": "Food & Beverage"
+},
+"stripe": {
+"group": "Brands"
+},
+"stroke-bottom": {
+"group": "Editing"
+},
+"stroke-center": {
+"group": "Editing"
+},
+"stroke-inside": {
+"group": "Editing"
+},
+"stroke-left": {
+"group": "Editing"
+},
+"stroke-outside": {
+"group": "Editing"
+},
+"stroke-right": {
+"group": "Editing"
+},
+"stroke-top": {
+"group": "Editing"
+},
+"structure-01": {
+"group": "Structure"
+},
+"structure-02": {
+"group": "Structure"
+},
+"structure-03": {
+"group": "Structure"
+},
+"structure-04": {
+"group": "Structure"
+},
+"structure-05": {
+"group": "Structure"
+},
+"structure-add": {
+"group": "Structure"
+},
+"structure-check": {
+"group": "Structure"
+},
+"structure-fail": {
+"group": "Structure"
+},
+"structure-folder": {
+"group": "Structure"
+},
+"structure-folder-circle": {
+"group": "Structure"
+},
+"student": {
+"group": "Learning"
+},
+"student-card": {
+"group": "Learning"
+},
+"students": {
+"group": "Learning"
+},
+"study-desk": {
+"group": "Furniture"
+},
+"study-lamp": {
+"group": "Learning"
+},
+"stumbleupon": {
+"group": "Brands"
+},
+"submarine": {
+"group": "Travel"
+},
+"submerge": {
+"group": "Tech"
+},
+"subnode-add": {
+"group": "Structure"
+},
+"subnode-delete": {
+"group": "Structure"
+},
+"subpoena": {
+"group": "Law"
+},
+"subtitle": {
+"group": "Playback"
+},
+"suit-01": {
+"group": "Fashion"
+},
+"suit-02": {
+"group": "Fashion"
+},
+"sujood": {
+"group": "Religion"
+},
+"summation-01": {
+"group": "Math"
+},
+"summation-02": {
+"group": "Math"
+},
+"summation-circle": {
+"group": "Math"
+},
+"summation-square": {
+"group": "Math"
+},
+"sun-01": {
+"group": "Weather"
+},
+"sun-02": {
+"group": "Weather"
+},
+"sun-03": {
+"group": "Weather"
+},
+"sun-cloud-01": {
+"group": "Weather"
+},
+"sun-cloud-02": {
+"group": "Weather"
+},
+"sun-cloud-angled-rain-01": {
+"group": "Weather"
+},
+"sun-cloud-angled-rain-02": {
+"group": "Weather"
+},
+"sun-cloud-angled-rain-zap-01": {
+"group": "Weather"
+},
+"sun-cloud-angled-rain-zap-02": {
+"group": "Weather"
+},
+"sun-cloud-angled-zap-01": {
+"group": "Weather"
+},
+"sun-cloud-angled-zap-02": {
+"group": "Weather"
+},
+"sun-cloud-big-rain-01": {
+"group": "Weather"
+},
+"sun-cloud-big-rain-02": {
+"group": "Weather"
+},
+"sun-cloud-fast-wind-01": {
+"group": "Weather"
+},
+"sun-cloud-fast-wind-02": {
+"group": "Weather"
+},
+"sun-cloud-hailstone-01": {
+"group": "Weather"
+},
+"sun-cloud-hailstone-02": {
+"group": "Weather"
+},
+"sun-cloud-little-rain-01": {
+"group": "Weather"
+},
+"sun-cloud-little-rain-02": {
+"group": "Weather"
+},
+"sun-cloud-little-snow-01": {
+"group": "Weather"
+},
+"sun-cloud-little-snow-02": {
+"group": "Weather"
+},
+"sun-cloud-mid-rain-01": {
+"group": "Weather"
+},
+"sun-cloud-mid-rain-02": {
+"group": "Weather"
+},
+"sun-cloud-mid-snow-01": {
+"group": "Weather"
+},
+"sun-cloud-mid-snow-02": {
+"group": "Weather"
+},
+"sun-cloud-slow-wind-01": {
+"group": "Weather"
+},
+"sun-cloud-slow-wind-02": {
+"group": "Weather"
+},
+"sun-cloud-snow-01": {
+"group": "Weather"
+},
+"sun-cloud-snow-02": {
+"group": "Weather"
+},
+"sunglasses": {
+"group": "Emojis"
+},
+"sunrise": {
+"group": "Weather"
+},
+"sunset": {
+"group": "Weather"
+},
+"super-mario": {
+"group": "Games & Sports"
+},
+"super-mario-toad": {
+"group": "Games & Sports"
+},
+"surfboard": {
+"group": "Games & Sports"
+},
+"surprise": {
+"group": "Emojis"
+},
+"sushi-01": {
+"group": "Food & Beverage"
+},
+"sushi-02": {
+"group": "Food & Beverage"
+},
+"sushi-03": {
+"group": "Food & Beverage"
+},
+"suspicious": {
+"group": "Emojis"
+},
+"sustainable-energy": {
+"group": "Power"
+},
+"svg-01": {
+"group": "Files"
+},
+"svg-02": {
+"group": "Files"
+},
+"swarm": {
+"group": "Brands"
+},
+"swatch": {
+"group": "Editing"
+},
+"swimming": {
+"group": "Games & Sports"
+},
+"swimming-cap": {
+"group": "Games & Sports"
+},
+"swipe-down-01": {
+"group": "Gestures"
+},
+"swipe-down-02": {
+"group": "Gestures"
+},
+"swipe-down-03": {
+"group": "Gestures"
+},
+"swipe-down-04": {
+"group": "Gestures"
+},
+"swipe-down-05": {
+"group": "Gestures"
+},
+"swipe-down-06": {
+"group": "Gestures"
+},
+"swipe-down-07": {
+"group": "Gestures"
+},
+"swipe-down-08": {
+"group": "Gestures"
+},
+"swipe-left-01": {
+"group": "Gestures"
+},
+"swipe-left-02": {
+"group": "Gestures"
+},
+"swipe-left-03": {
+"group": "Gestures"
+},
+"swipe-left-04": {
+"group": "Gestures"
+},
+"swipe-left-05": {
+"group": "Gestures"
+},
+"swipe-left-06": {
+"group": "Gestures"
+},
+"swipe-left-07": {
+"group": "Gestures"
+},
+"swipe-left-08": {
+"group": "Gestures"
+},
+"swipe-left-09": {
+"group": "Gestures"
+},
+"swipe-right-01": {
+"group": "Gestures"
+},
+"swipe-right-02": {
+"group": "Gestures"
+},
+"swipe-right-03": {
+"group": "Gestures"
+},
+"swipe-right-04": {
+"group": "Gestures"
+},
+"swipe-right-05": {
+"group": "Gestures"
+},
+"swipe-right-06": {
+"group": "Gestures"
+},
+"swipe-right-07": {
+"group": "Gestures"
+},
+"swipe-right-08": {
+"group": "Gestures"
+},
+"swipe-right-09": {
+"group": "Gestures"
+},
+"swipe-up-01": {
+"group": "Gestures"
+},
+"swipe-up-02": {
+"group": "Gestures"
+},
+"swipe-up-03": {
+"group": "Gestures"
+},
+"swipe-up-04": {
+"group": "Gestures"
+},
+"swipe-up-05": {
+"group": "Gestures"
+},
+"swipe-up-06": {
+"group": "Gestures"
+},
+"swipe-up-07": {
+"group": "Gestures"
+},
+"swipe-up-08": {
+"group": "Gestures"
+},
+"sword-01": {
+"group": "Games & Sports"
+},
+"sword-02": {
+"group": "Games & Sports"
+},
+"sword-03": {
+"group": "Games & Sports"
+},
+"system-update-01": {
+"group": "Preferences"
+},
+"system-update-02": {
+"group": "Preferences"
+},
+"t-shirt": {
+"group": "Fashion"
+},
+"table": {
+"group": "Layout"
+},
+"table-01": {
+"group": "Furniture"
+},
+"table-02": {
+"group": "Furniture"
+},
+"table-03": {
+"group": "Furniture"
+},
+"table-lamp-01": {
+"group": "Furniture"
+},
+"table-lamp-02": {
+"group": "Furniture"
+},
+"table-round": {
+"group": "Furniture"
+},
+"table-tennis-bat": {
+"group": "Games & Sports"
+},
+"tablet-01": {
+"group": "Electronics"
+},
+"tablet-02": {
+"group": "Electronics"
+},
+"tablet-connected-bluetooth": {
+"group": "Electronics"
+},
+"tablet-connected-usb": {
+"group": "Electronics"
+},
+"tablet-connected-wifi": {
+"group": "Electronics"
+},
+"tablet-pen": {
+"group": "Electronics"
+},
+"taco-01": {
+"group": "Food & Beverage"
+},
+"taco-02": {
+"group": "Food & Beverage"
+},
+"tafsha": {
+"group": "Saudi Culture"
+},
+"tag-01": {
+"group": "Saved"
+},
+"tag-02": {
+"group": "Saved"
+},
+"tags": {
+"group": "Shopping"
+},
+"taj-mahal": {
+"group": "Places"
+},
+"tan": {
+"group": "Math"
+},
+"tanker-truck": {
+"group": "Travel"
+},
+"tap-01": {
+"group": "Gestures"
+},
+"tap-02": {
+"group": "Gestures"
+},
+"tap-03": {
+"group": "Gestures"
+},
+"tap-04": {
+"group": "Gestures"
+},
+"tap-05": {
+"group": "Gestures"
+},
+"tap-06": {
+"group": "Gestures"
+},
+"tap-07": {
+"group": "Gestures"
+},
+"tap-08": {
+"group": "Gestures"
+},
+"tape-measure": {
+"group": "Fitness"
+},
+"target-01": {
+"group": "Business"
+},
+"target-02": {
+"group": "Business"
+},
+"target-03": {
+"group": "Business"
+},
+"target-dollar": {
+"group": "Business"
+},
+"tasbih": {
+"group": "Religion"
+},
+"task-01": {
+"group": "Notes & Tasks"
+},
+"task-02": {
+"group": "Notes & Tasks"
+},
+"task-add-01": {
+"group": "Notes & Tasks"
+},
+"task-add-02": {
+"group": "Notes & Tasks"
+},
+"task-daily-01": {
+"group": "Notes & Tasks"
+},
+"task-daily-02": {
+"group": "Notes & Tasks"
+},
+"task-done-01": {
+"group": "Notes & Tasks"
+},
+"task-done-02": {
+"group": "Notes & Tasks"
+},
+"task-edit-01": {
+"group": "Notes & Tasks"
+},
+"task-edit-02": {
+"group": "Notes & Tasks"
+},
+"task-remove-01": {
+"group": "Notes & Tasks"
+},
+"task-remove-02": {
+"group": "Notes & Tasks"
+},
+"taxes": {
+"group": "Business"
+},
+"taxi": {
+"group": "Travel"
+},
+"taxi-02": {
+"group": "Travel"
+},
+"tea": {
+"group": "Food & Beverage"
+},
+"tea-pod": {
+"group": "Food & Beverage"
+},
+"teacher": {
+"group": "Learning"
+},
+"teaching": {
+"group": "Learning"
+},
+"teamviewer": {
+"group": "Brands"
+},
+"telegram": {
+"group": "Brands"
+},
+"telephone": {
+"group": "Communication"
+},
+"telescope-01": {
+"group": "Learning"
+},
+"telescope-02": {
+"group": "Learning"
+},
+"television-table": {
+"group": "Furniture"
+},
+"television-tower": {
+"group": "Saudi Culture"
+},
+"temperature": {
+"group": "Power"
+},
+"tennis-ball": {
+"group": "Games & Sports"
+},
+"tent": {
+"group": "Saudi Culture"
+},
+"terrace": {
+"group": "Furniture"
+},
+"test-tube": {
+"group": "Tech"
+},
+"test-tube-01": {
+"group": "Learning"
+},
+"test-tube-02": {
+"group": "Learning"
+},
+"test-tube-03": {
+"group": "Learning"
+},
+"tetris": {
+"group": "Games & Sports"
+},
+"text": {
+"group": "Editing"
+},
+"text-align-center": {
+"group": "Editing"
+},
+"text-align-justify-center": {
+"group": "Editing"
+},
+"text-align-justify-left": {
+"group": "Editing"
+},
+"text-align-justify-right": {
+"group": "Editing"
+},
+"text-align-left": {
+"group": "Editing"
+},
+"text-align-left-01": {
+"group": "Editing"
+},
+"text-align-right": {
+"group": "Editing"
+},
+"text-align-right-01": {
+"group": "Editing"
+},
+"text-all-caps": {
+"group": "Editing"
+},
+"text-bold": {
+"group": "Editing"
+},
+"text-centerline-center-top": {
+"group": "Editing"
+},
+"text-centerline-left": {
+"group": "Editing"
+},
+"text-centerline-middle": {
+"group": "Editing"
+},
+"text-centerline-right": {
+"group": "Editing"
+},
+"text-check": {
+"group": "Editing"
+},
+"text-circle": {
+"group": "Editing"
+},
+"text-clear": {
+"group": "Editing"
+},
+"text-color": {
+"group": "Editing"
+},
+"text-creation": {
+"group": "Editing"
+},
+"text-firstline-left": {
+"group": "Editing"
+},
+"text-firstline-right": {
+"group": "Editing"
+},
+"text-font": {
+"group": "Editing"
+},
+"text-footnote": {
+"group": "Editing"
+},
+"text-indent": {
+"group": "Editing"
+},
+"text-indent-01": {
+"group": "Editing"
+},
+"text-indent-less": {
+"group": "Editing"
+},
+"text-indent-more": {
+"group": "Editing"
+},
+"text-italic": {
+"group": "Editing"
+},
+"text-italic-slash": {
+"group": "Editing"
+},
+"text-kerning": {
+"group": "Editing"
+},
+"text-number-sign": {
+"group": "Editing"
+},
+"text-selection": {
+"group": "Editing"
+},
+"text-smallcaps": {
+"group": "Editing"
+},
+"text-square": {
+"group": "Editing"
+},
+"text-strikethrough": {
+"group": "Editing"
+},
+"text-subscript": {
+"group": "Editing"
+},
+"text-superscript": {
+"group": "Editing"
+},
+"text-tracking": {
+"group": "Editing"
+},
+"text-underline": {
+"group": "Editing"
+},
+"text-variable-front": {
+"group": "Editing"
+},
+"text-vertical-alignment": {
+"group": "Editing"
+},
+"text-wrap": {
+"group": "Editing"
+},
+"the-prophets-mosque": {
+"group": "Places"
+},
+"thermometer": {
+"group": "Healthcare"
+},
+"thermometer-cold": {
+"group": "Weather"
+},
+"thermometer-warm": {
+"group": "Weather"
+},
+"thread": {
+"group": "Healthcare"
+},
+"threads": {
+"group": "Brands"
+},
+"threads-ellipse": {
+"group": "Brands"
+},
+"threads-rectangle": {
+"group": "Brands"
+},
+"three-finger-01": {
+"group": "Gestures"
+},
+"three-finger-02": {
+"group": "Gestures"
+},
+"three-finger-03": {
+"group": "Gestures"
+},
+"three-finger-04": {
+"group": "Gestures"
+},
+"three-finger-05": {
+"group": "Gestures"
+},
+"thumbs-down": {
+"group": "Saved"
+},
+"thumbs-down-ellipse": {
+"group": "Saved"
+},
+"thumbs-down-rectangle": {
+"group": "Saved"
+},
+"thumbs-up": {
+"group": "Saved"
+},
+"thumbs-up-down": {
+"group": "Saved"
+},
+"thumbs-up-ellipse": {
+"group": "Saved"
+},
+"thumbs-up-rectangle": {
+"group": "Saved"
+},
+"tic-tac-toe": {
+"group": "Games & Sports"
+},
+"tick-01": {
+"group": "Verification"
+},
+"tick-02": {
+"group": "Verification"
+},
+"tick-03": {
+"group": "Verification"
+},
+"tick-04": {
+"group": "Verification"
+},
+"tick-double-01": {
+"group": "Verification"
+},
+"tick-double-02": {
+"group": "Verification"
+},
+"tick-double-03": {
+"group": "Verification"
+},
+"tick-double-04": {
+"group": "Verification"
+},
+"ticket-01": {
+"group": "Shopping"
+},
+"ticket-02": {
+"group": "Shopping"
+},
+"ticket-03": {
+"group": "Shopping"
+},
+"ticket-star": {
+"group": "Shopping"
+},
+"tie": {
+"group": "Business"
+},
+"tiff-01": {
+"group": "Files"
+},
+"tiff-02": {
+"group": "Files"
+},
+"tiktok": {
+"group": "Brands"
+},
+"tiktok-square": {
+"group": "Brands"
+},
+"tiltify": {
+"group": "Brands"
+},
+"time-01": {
+"group": "Calendar & Time"
+},
+"time-02": {
+"group": "Calendar & Time"
+},
+"time-03": {
+"group": "Calendar & Time"
+},
+"time-04": {
+"group": "Calendar & Time"
+},
+"time-half-pass": {
+"group": "Calendar & Time"
+},
+"time-management": {
+"group": "Structure"
+},
+"time-management-circle": {
+"group": "Structure"
+},
+"time-quarter": {
+"group": "Calendar & Time"
+},
+"time-quarter-02": {
+"group": "Calendar & Time"
+},
+"time-quarter-pass": {
+"group": "Calendar & Time"
+},
+"time-schedule": {
+"group": "Calendar & Time"
+},
+"time-setting-01": {
+"group": "Preferences"
+},
+"time-setting-02": {
+"group": "Preferences"
+},
+"time-setting-03": {
+"group": "Preferences"
+},
+"timer-01": {
+"group": "Calendar & Time"
+},
+"timer-02": {
+"group": "Calendar & Time"
+},
+"tips": {
+"group": "Business"
+},
+"tire": {
+"group": "Preferences"
+},
+"tired-01": {
+"group": "Emojis"
+},
+"tired-02": {
+"group": "Emojis"
+},
+"tissue-paper": {
+"group": "Healthcare"
+},
+"toggle-off": {
+"group": "Preferences"
+},
+"toggle-on": {
+"group": "Preferences"
+},
+"toilet-01": {
+"group": "Furniture"
+},
+"toilet-02": {
+"group": "Furniture"
+},
+"token-circle": {
+"group": "AI"
+},
+"token-square": {
+"group": "AI"
+},
+"tongue": {
+"group": "Healthcare"
+},
+"tongue-01": {
+"group": "Emojis"
+},
+"tongue-wink-left": {
+"group": "Emojis"
+},
+"tongue-wink-right": {
+"group": "Emojis"
+},
+"tools": {
+"group": "Preferences"
+},
+"tornado-01": {
+"group": "Weather"
+},
+"tornado-02": {
+"group": "Weather"
+},
+"torri-gate": {
+"group": "Places"
+},
+"touch-01": {
+"group": "Gestures"
+},
+"touch-02": {
+"group": "Gestures"
+},
+"touch-03": {
+"group": "Gestures"
+},
+"touch-04": {
+"group": "Gestures"
+},
+"touch-05": {
+"group": "Gestures"
+},
+"touch-06": {
+"group": "Gestures"
+},
+"touch-07": {
+"group": "Gestures"
+},
+"touch-08": {
+"group": "Gestures"
+},
+"touch-09": {
+"group": "Gestures"
+},
+"touch-10": {
+"group": "Gestures"
+},
+"touch-interaction-01": {
+"group": "Gestures"
+},
+"touch-interaction-02": {
+"group": "Gestures"
+},
+"touch-interaction-03": {
+"group": "Gestures"
+},
+"touch-interaction-04": {
+"group": "Gestures"
+},
+"touch-locked-01": {
+"group": "Gestures"
+},
+"touch-locked-02": {
+"group": "Gestures"
+},
+"touch-locked-03": {
+"group": "Gestures"
+},
+"touch-locked-04": {
+"group": "Gestures"
+},
+"touchpad-01": {
+"group": "Gestures"
+},
+"touchpad-02": {
+"group": "Gestures"
+},
+"touchpad-03": {
+"group": "Gestures"
+},
+"touchpad-04": {
+"group": "Gestures"
+},
+"tow-truck": {
+"group": "Travel"
+},
+"towels": {
+"group": "Fitness"
+},
+"toy-train": {
+"group": "Travel"
+},
+"tractor": {
+"group": "Travel"
+},
+"trade-down": {
+"group": "Business"
+},
+"trade-mark": {
+"group": "Law"
+},
+"trade-up": {
+"group": "Business"
+},
+"trademark": {
+"group": "Business"
+},
+"traffic-incident": {
+"group": "Travel"
+},
+"traffic-jam-01": {
+"group": "Travel"
+},
+"traffic-jam-02": {
+"group": "Travel"
+},
+"traffic-light": {
+"group": "Travel"
+},
+"train-01": {
+"group": "Travel"
+},
+"train-02": {
+"group": "Travel"
+},
+"tram": {
+"group": "Travel"
+},
+"trampoline": {
+"group": "Games & Sports"
+},
+"transaction": {
+"group": "Shopping"
+},
+"transition-bottom": {
+"group": "Motion"
+},
+"transition-left": {
+"group": "Motion"
+},
+"transition-right": {
+"group": "Motion"
+},
+"transition-top": {
+"group": "Motion"
+},
+"translate": {
+"group": "Code"
+},
+"translation": {
+"group": "Code"
+},
+"transmission": {
+"group": "Electronics"
+},
+"transparency": {
+"group": "Editing"
+},
+"trapezoid-line-horizontal": {
+"group": "Editing"
+},
+"trapezoid-line-vertical": {
+"group": "Editing"
+},
+"travel-bag": {
+"group": "Business"
+},
+"treadmill-01": {
+"group": "Fitness"
+},
+"treadmill-02": {
+"group": "Fitness"
+},
+"treatment": {
+"group": "Healthcare"
+},
+"tree-01": {
+"group": "Power"
+},
+"tree-02": {
+"group": "Power"
+},
+"tree-03": {
+"group": "Power"
+},
+"tree-04": {
+"group": "Power"
+},
+"tree-05": {
+"group": "Power"
+},
+"tree-06": {
+"group": "Power"
+},
+"tree-07": {
+"group": "Power"
+},
+"trello": {
+"group": "Brands"
+},
+"triangle": {
+"group": "Shapes"
+},
+"triangle-01": {
+"group": "Math"
+},
+"triangle-02": {
+"group": "Math"
+},
+"triangle-03": {
+"group": "Tech"
+},
+"trolley-01": {
+"group": "Shopping"
+},
+"trolley-02": {
+"group": "Shopping"
+},
+"tropical-storm": {
+"group": "Weather"
+},
+"tropical-storm-tracks-01": {
+"group": "Weather"
+},
+"tropical-storm-tracks-02": {
+"group": "Weather"
+},
+"truck": {
+"group": "Travel"
+},
+"truck-delivery": {
+"group": "Travel"
+},
+"truck-monster": {
+"group": "Travel"
+},
+"truck-return": {
+"group": "Travel"
+},
+"trulli": {
+"group": "Places"
+},
+"tsunami": {
+"group": "Weather"
+},
+"tulip": {
+"group": "Power"
+},
+"tumblr": {
+"group": "Brands"
+},
+"turtle-neck": {
+"group": "Fashion"
+},
+"tv-01": {
+"group": "Electronics"
+},
+"tv-02": {
+"group": "Electronics"
+},
+"tv-fix": {
+"group": "Electronics"
+},
+"tv-issue": {
+"group": "Electronics"
+},
+"tv-smart": {
+"group": "Electronics"
+},
+"twin-tower": {
+"group": "Places"
+},
+"twitch": {
+"group": "Brands"
+},
+"twitter": {
+"group": "Brands"
+},
+"twitter-square": {
+"group": "Brands"
+},
+"two-factor-access": {
+"group": "Protection"
+},
+"two-finger-01": {
+"group": "Gestures"
+},
+"two-finger-02": {
+"group": "Gestures"
+},
+"two-finger-03": {
+"group": "Gestures"
+},
+"two-finger-04": {
+"group": "Gestures"
+},
+"two-finger-05": {
+"group": "Gestures"
+},
+"txt-01": {
+"group": "Files"
+},
+"txt-02": {
+"group": "Files"
+},
+"type-cursor": {
+"group": "Editing"
+},
+"typescript-01": {
+"group": "Brands"
+},
+"typescript-02": {
+"group": "Files"
+},
+"typescript-03": {
+"group": "Files"
+},
+"uber": {
+"group": "Brands"
+},
+"ufo": {
+"group": "Travel"
+},
+"ufo-01": {
+"group": "Tech"
+},
+"umbrella": {
+"group": "Business"
+},
+"umbrella-dollar": {
+"group": "Business"
+},
+"unamused": {
+"group": "Emojis"
+},
+"unavailable": {
+"group": "Actions"
+},
+"undo": {
+"group": "Editing"
+},
+"undo-02": {
+"group": "Editing"
+},
+"undo-03": {
+"group": "Editing"
+},
+"unfold-less": {
+"group": "Arrows"
+},
+"unfold-more": {
+"group": "Arrows"
+},
+"ungroup-items": {
+"group": "Editing"
+},
+"ungroup-layers": {
+"group": "Editing"
+},
+"unhappy": {
+"group": "Emojis"
+},
+"universal-access": {
+"group": "Protection"
+},
+"universal-access-circle": {
+"group": "Protection"
+},
+"university": {
+"group": "Places"
+},
+"unlink-01": {
+"group": "Links"
+},
+"unlink-02": {
+"group": "Links"
+},
+"unlink-03": {
+"group": "Links"
+},
+"unlink-04": {
+"group": "Links"
+},
+"unlink-05": {
+"group": "Links"
+},
+"unlink-06": {
+"group": "Links"
+},
+"unsplash": {
+"group": "Brands"
+},
+"upload-01": {
+"group": "Transfer"
+},
+"upload-02": {
+"group": "Transfer"
+},
+"upload-03": {
+"group": "Transfer"
+},
+"upload-04": {
+"group": "Transfer"
+},
+"upload-05": {
+"group": "Transfer"
+},
+"upload-circle-01": {
+"group": "Transfer"
+},
+"upload-circle-02": {
+"group": "Transfer"
+},
+"upload-square-01": {
+"group": "Transfer"
+},
+"upload-square-02": {
+"group": "Transfer"
+},
+"upwork": {
+"group": "Brands"
+},
+"usb": {
+"group": "Electronics"
+},
+"usb-bugs": {
+"group": "Electronics"
+},
+"usb-connected-01": {
+"group": "Electronics"
+},
+"usb-connected-02": {
+"group": "Electronics"
+},
+"usb-connected-03": {
+"group": "Electronics"
+},
+"usb-error": {
+"group": "Electronics"
+},
+"usb-memory-01": {
+"group": "Electronics"
+},
+"usb-memory-02": {
+"group": "Electronics"
+},
+"usb-not-connected-01": {
+"group": "Electronics"
+},
+"usb-not-connected-02": {
+"group": "Electronics"
+},
+"user": {
+"group": "People"
+},
+"user-02": {
+"group": "People"
+},
+"user-03": {
+"group": "People"
+},
+"user-account": {
+"group": "People"
+},
+"user-add-01": {
+"group": "People"
+},
+"user-add-02": {
+"group": "People"
+},
+"user-arrow-left-right": {
+"group": "People"
+},
+"user-block-01": {
+"group": "People"
+},
+"user-block-02": {
+"group": "People"
+},
+"user-check-01": {
+"group": "People"
+},
+"user-check-02": {
+"group": "People"
+},
+"user-circle": {
+"group": "People"
+},
+"user-circle-02": {
+"group": "People"
+},
+"user-edit-01": {
+"group": "People"
+},
+"user-full-view": {
+"group": "People"
+},
+"user-group": {
+"group": "People"
+},
+"user-group-02": {
+"group": "People"
+},
+"user-group-03": {
+"group": "People"
+},
+"user-id-verification": {
+"group": "People"
+},
+"user-list": {
+"group": "People"
+},
+"user-lock-01": {
+"group": "People"
+},
+"user-lock-02": {
+"group": "People"
+},
+"user-love-01": {
+"group": "People"
+},
+"user-love-02": {
+"group": "People"
+},
+"user-minus-01": {
+"group": "People"
+},
+"user-minus-02": {
+"group": "People"
+},
+"user-multiple": {
+"group": "People"
+},
+"user-multiple-02": {
+"group": "People"
+},
+"user-multiple-03": {
+"group": "People"
+},
+"user-question-01": {
+"group": "People"
+},
+"user-question-02": {
+"group": "People"
+},
+"user-remove-01": {
+"group": "People"
+},
+"user-remove-02": {
+"group": "People"
+},
+"user-roadside": {
+"group": "Maps"
+},
+"user-search-01": {
+"group": "People"
+},
+"user-search-02": {
+"group": "People"
+},
+"user-settings-01": {
+"group": "People"
+},
+"user-settings-02": {
+"group": "People"
+},
+"user-sharing": {
+"group": "People"
+},
+"user-shield-01": {
+"group": "People"
+},
+"user-shield-02": {
+"group": "People"
+},
+"user-square": {
+"group": "People"
+},
+"user-star-01": {
+"group": "People"
+},
+"user-star-02": {
+"group": "People"
+},
+"user-status": {
+"group": "People"
+},
+"user-story": {
+"group": "People"
+},
+"user-switch": {
+"group": "People"
+},
+"user-unlock-01": {
+"group": "People"
+},
+"user-unlock-02": {
+"group": "People"
+},
+"uv-01": {
+"group": "Weather"
+},
+"uv-02": {
+"group": "Weather"
+},
+"uv-03": {
+"group": "Weather"
+},
+"vaccine": {
+"group": "Healthcare"
+},
+"validation": {
+"group": "Verification"
+},
+"validation-approval": {
+"group": "Verification"
+},
+"van": {
+"group": "Travel"
+},
+"variable": {
+"group": "Code"
+},
+"vegetarian-food": {
+"group": "Food & Beverage"
+},
+"versus": {
+"group": "Games & Sports"
+},
+"vertical-resize": {
+"group": "Cursor"
+},
+"vertical-scroll-point": {
+"group": "Arrows"
+},
+"vest": {
+"group": "Fashion"
+},
+"victory-finger-01": {
+"group": "Gestures"
+},
+"victory-finger-02": {
+"group": "Gestures"
+},
+"victory-finger-03": {
+"group": "Gestures"
+},
+"video-01": {
+"group": "Media Capture"
+},
+"video-02": {
+"group": "Media Capture"
+},
+"video-console": {
+"group": "Games & Sports"
+},
+"video-off": {
+"group": "Media Capture"
+},
+"video-replay": {
+"group": "Media Capture"
+},
+"view": {
+"group": "Editing"
+},
+"view-off": {
+"group": "Editing"
+},
+"view-off-slash": {
+"group": "Editing"
+},
+"vimeo": {
+"group": "Brands"
+},
+"vine": {
+"group": "Brands"
+},
+"vine-square": {
+"group": "Brands"
+},
+"vintage-clock": {
+"group": "Furniture"
+},
+"virtual-reality-vr-01": {
+"group": "Electronics"
+},
+"virtual-reality-vr-02": {
+"group": "Electronics"
+},
+"vision": {
+"group": "Business"
+},
+"vk": {
+"group": "Brands"
+},
+"vk-square": {
+"group": "Brands"
+},
+"voice": {
+"group": "Playback"
+},
+"voice-id": {
+"group": "Protection"
+},
+"volleyball": {
+"group": "Games & Sports"
+},
+"volume-high": {
+"group": "Playback"
+},
+"volume-low": {
+"group": "Playback"
+},
+"volume-minus": {
+"group": "Playback"
+},
+"volume-mute-01": {
+"group": "Playback"
+},
+"volume-mute-02": {
+"group": "Playback"
+},
+"volume-off": {
+"group": "Playback"
+},
+"volume-up": {
+"group": "Playback"
+},
+"vomiting": {
+"group": "Emojis"
+},
+"voucher": {
+"group": "Shopping"
+},
+"vr": {
+"group": "Games & Sports"
+},
+"vr-glasses": {
+"group": "Games & Sports"
+},
+"vynil-01": {
+"group": "Playback"
+},
+"vynil-02": {
+"group": "Playback"
+},
+"vynil-03": {
+"group": "Playback"
+},
+"waiter": {
+"group": "Business"
+},
+"waiters": {
+"group": "Business"
+},
+"wall-lamp": {
+"group": "Furniture"
+},
+"wallet-01": {
+"group": "Business"
+},
+"wallet-02": {
+"group": "Business"
+},
+"wallet-03": {
+"group": "Business"
+},
+"wallet-04": {
+"group": "Business"
+},
+"wallet-05": {
+"group": "Business"
+},
+"wallet-add-01": {
+"group": "Business"
+},
+"wallet-add-02": {
+"group": "Business"
+},
+"wallet-done-01": {
+"group": "Business"
+},
+"wallet-done-02": {
+"group": "Business"
+},
+"wallet-not-found-01": {
+"group": "Business"
+},
+"wallet-not-found-02": {
+"group": "Business"
+},
+"wallet-remove-01": {
+"group": "Business"
+},
+"wallet-remove-02": {
+"group": "Business"
+},
+"wanted": {
+"group": "Law"
+},
+"wardrobe-01": {
+"group": "Furniture"
+},
+"wardrobe-02": {
+"group": "Furniture"
+},
+"wardrobe-03": {
+"group": "Furniture"
+},
+"wardrobe-04": {
+"group": "Furniture"
+},
+"warehouse": {
+"group": "Shopping"
+},
+"washington-monument": {
+"group": "Places"
+},
+"waste": {
+"group": "Actions"
+},
+"waste-restore": {
+"group": "Actions"
+},
+"watch-01": {
+"group": "Calendar & Time"
+},
+"watch-02": {
+"group": "Calendar & Time"
+},
+"water-energy": {
+"group": "Power"
+},
+"water-polo": {
+"group": "Games & Sports"
+},
+"water-pump": {
+"group": "Power"
+},
+"waterfall-down-01": {
+"group": "Business"
+},
+"waterfall-down-03": {
+"group": "Business"
+},
+"waterfall-up-01": {
+"group": "Business"
+},
+"waterfall-up-02": {
+"group": "Business"
+},
+"watermelon": {
+"group": "Food & Beverage"
+},
+"wattpad": {
+"group": "Brands"
+},
+"wattpad-square": {
+"group": "Brands"
+},
+"wav-01": {
+"group": "Files"
+},
+"wav-02": {
+"group": "Files"
+},
+"waving-hand-01": {
+"group": "Gestures"
+},
+"waving-hand-02": {
+"group": "Gestures"
+},
+"waze": {
+"group": "Brands"
+},
+"web-design-01": {
+"group": "Code"
+},
+"web-design-02": {
+"group": "Code"
+},
+"web-programming": {
+"group": "Code"
+},
+"web-protection": {
+"group": "Protection"
+},
+"web-security": {
+"group": "Protection"
+},
+"web-validation": {
+"group": "Verification"
+},
+"webflow": {
+"group": "Brands"
+},
+"webhook": {
+"group": "Brands"
+},
+"wechat": {
+"group": "Brands"
+},
+"wedding": {
+"group": "Business"
+},
+"weight-scale": {
+"group": "Fitness"
+},
+"weight-scale-01": {
+"group": "Cooking"
+},
+"wellness": {
+"group": "Fitness"
+},
+"whatsapp": {
+"group": "Brands"
+},
+"whatsapp-business": {
+"group": "Brands"
+},
+"wheelchair": {
+"group": "Healthcare"
+},
+"whisk": {
+"group": "Cooking"
+},
+"whistle": {
+"group": "Games & Sports"
+},
+"whiteboard": {
+"group": "Business"
+},
+"wifi-01": {
+"group": "Connectivity"
+},
+"wifi-02": {
+"group": "Connectivity"
+},
+"wifi-circle": {
+"group": "Connectivity"
+},
+"wifi-connected-01": {
+"group": "Connectivity"
+},
+"wifi-connected-02": {
+"group": "Connectivity"
+},
+"wifi-connected-03": {
+"group": "Connectivity"
+},
+"wifi-disconnected-01": {
+"group": "Connectivity"
+},
+"wifi-disconnected-02": {
+"group": "Connectivity"
+},
+"wifi-disconnected-03": {
+"group": "Connectivity"
+},
+"wifi-disconnected-04": {
+"group": "Connectivity"
+},
+"wifi-error-01": {
+"group": "Connectivity"
+},
+"wifi-error-02": {
+"group": "Connectivity"
+},
+"wifi-full-signal": {
+"group": "Connectivity"
+},
+"wifi-location": {
+"group": "Connectivity"
+},
+"wifi-lock": {
+"group": "Connectivity"
+},
+"wifi-low-signal": {
+"group": "Connectivity"
+},
+"wifi-medium-signal": {
+"group": "Connectivity"
+},
+"wifi-no-signal": {
+"group": "Connectivity"
+},
+"wifi-off-01": {
+"group": "Connectivity"
+},
+"wifi-off-02": {
+"group": "Connectivity"
+},
+"wifi-square": {
+"group": "Connectivity"
+},
+"wifi-unlock": {
+"group": "Connectivity"
+},
+"wikipedia": {
+"group": "Brands"
+},
+"wind-power": {
+"group": "Weather"
+},
+"wind-power-01": {
+"group": "Power"
+},
+"wind-power-02": {
+"group": "Power"
+},
+"wind-power-03": {
+"group": "Power"
+},
+"wind-surf": {
+"group": "Games & Sports"
+},
+"wind-turbine": {
+"group": "Tech"
+},
+"windows-new": {
+"group": "Brands"
+},
+"windows-old": {
+"group": "Brands"
+},
+"wink": {
+"group": "Emojis"
+},
+"winking": {
+"group": "Emojis"
+},
+"wireless": {
+"group": "Connectivity"
+},
+"wireless-cloud-access": {
+"group": "Connectivity"
+},
+"wise": {
+"group": "Brands"
+},
+"woman": {
+"group": "People"
+},
+"wordpress": {
+"group": "Brands"
+},
+"work": {
+"group": "Business"
+},
+"work-alert": {
+"group": "Business"
+},
+"work-history": {
+"group": "Business"
+},
+"work-update": {
+"group": "Business"
+},
+"workflow-circle-01": {
+"group": "Structure"
+},
+"workflow-circle-02": {
+"group": "Structure"
+},
+"workflow-circle-03": {
+"group": "Structure"
+},
+"workflow-circle-04": {
+"group": "Structure"
+},
+"workflow-circle-05": {
+"group": "Structure"
+},
+"workflow-circle-06": {
+"group": "Structure"
+},
+"workflow-square-01": {
+"group": "Structure"
+},
+"workflow-square-02": {
+"group": "Structure"
+},
+"workflow-square-03": {
+"group": "Structure"
+},
+"workflow-square-04": {
+"group": "Structure"
+},
+"workflow-square-05": {
+"group": "Structure"
+},
+"workflow-square-06": {
+"group": "Structure"
+},
+"workflow-square-07": {
+"group": "Structure"
+},
+"workflow-square-08": {
+"group": "Structure"
+},
+"workflow-square-09": {
+"group": "Structure"
+},
+"workflow-square-10": {
+"group": "Structure"
+},
+"workout-battle-ropes": {
+"group": "Fitness"
+},
+"workout-gymnastics": {
+"group": "Fitness"
+},
+"workout-kicking": {
+"group": "Fitness"
+},
+"workout-run": {
+"group": "Fitness"
+},
+"workout-sport": {
+"group": "Fitness"
+},
+"workout-squats": {
+"group": "Fitness"
+},
+"workout-stretching": {
+"group": "Fitness"
+},
+"workout-warm-up": {
+"group": "Fitness"
+},
+"worry": {
+"group": "Emojis"
+},
+"wps-office": {
+"group": "Brands"
+},
+"wps-office-rectangle": {
+"group": "Brands"
+},
+"wrench-01": {
+"group": "Preferences"
+},
+"wrench-02": {
+"group": "Preferences"
+},
+"wudu": {
+"group": "Religion"
+},
+"x-ray": {
+"group": "Healthcare"
+},
+"x-variable": {
+"group": "Math"
+},
+"x-variable-circle": {
+"group": "Math"
+},
+"x-variable-square": {
+"group": "Math"
+},
+"xing": {
+"group": "Brands"
+},
+"xls-01": {
+"group": "Files"
+},
+"xls-02": {
+"group": "Files"
+},
+"xml-01": {
+"group": "Files"
+},
+"xml-02": {
+"group": "Files"
+},
+"xsl-01": {
+"group": "Files"
+},
+"xsl-02": {
+"group": "Files"
+},
+"yelp": {
+"group": "Brands"
+},
+"yen": {
+"group": "Business"
+},
+"yen-circle": {
+"group": "Business"
+},
+"yen-receive": {
+"group": "Business"
+},
+"yen-send": {
+"group": "Business"
+},
+"yen-square": {
+"group": "Business"
+},
+"yoga-01": {
+"group": "Fitness"
+},
+"yoga-02": {
+"group": "Fitness"
+},
+"yoga-03": {
+"group": "Fitness"
+},
+"yoga-ball": {
+"group": "Fitness"
+},
+"yoga-mat": {
+"group": "Fitness"
+},
+"yogurt": {
+"group": "Food & Beverage"
+},
+"youtube": {
+"group": "Brands"
+},
+"yurt": {
+"group": "Places"
+},
+"zakat": {
+"group": "Religion"
+},
+"zakat-bag-closed": {
+"group": "Community Icons",
+"figma": "Zakat-bag-closed"
+},
+"zakat-bag-open": {
+"group": "Community Icons"
+},
+"zap": {
+"group": "Weather"
+},
+"zeppelin": {
+"group": "Travel"
+},
+"zip-01": {
+"group": "Files"
+},
+"zip-02": {
+"group": "Files"
+},
+"zoom": {
+"group": "Brands"
+},
+"zoom-circle": {
+"group": "Brands"
+},
+"zoom-in-area": {
+"group": "Find"
+},
+"zoom-out-area": {
+"group": "Find"
+},
+"zoom-square": {
+"group": "Brands"
+},
+"zsh": {
+"group": "Code"
+},
+"zubairi-footwear": {
+"group": "Saudi Culture"
+},
+"zzz": {
+"group": "Emojis"
+}
+}
+}
